@@ -643250,7 +643250,50 @@
 		"buildId": "a8e3fd3460c40abacbd77c317dbefbd8be6e223d1683e80f7c893a702673a78d",
 		"build": {
 			"img": "oisupport/staging-riscv64:a8e3fd3460c40abacbd77c317dbefbd8be6e223d1683e80f7c893a702673a78d",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:b76ce06acf9e40a9dd5e8f5268478f3f4a9fe6d32a3c51f4a53cf7fe7d592742",
+						"size": 4979,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:bd6b049b5e493766058febf4912f94453c5074ff3107ebab39a029afff1ff62a",
+							"org.opencontainers.image.base.name": "php:8.4-apache-trixie",
+							"org.opencontainers.image.created": "2026-12-03T10:02:38Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:a8e3fd3460c40abacbd77c317dbefbd8be6e223d1683e80f7c893a702673a78d@sha256:b76ce06acf9e40a9dd5e8f5268478f3f4a9fe6d32a3c51f4a53cf7fe7d592742",
+							"org.opencontainers.image.revision": "c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3",
+							"org.opencontainers.image.source": "https://github.com/joomla-docker/docker-joomla.git#c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3:images/6.2/stable/php8.4/apache",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/joomla",
+							"org.opencontainers.image.version": "6.2.2"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:8fd7867e8451290ac1d15260ca2b509f55d6f47dfa9138221b17cd44d6afc3bf",
+						"size": 567,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:a8e3fd3460c40abacbd77c317dbefbd8be6e223d1683e80f7c893a702673a78d@sha256:8fd7867e8451290ac1d15260ca2b509f55d6f47dfa9138221b17cd44d6afc3bf",
+							"vnd.docker.reference.digest": "sha256:b76ce06acf9e40a9dd5e8f5268478f3f4a9fe6d32a3c51f4a53cf7fe7d592742",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:a8e3fd3460c40abacbd77c317dbefbd8be6e223d1683e80f7c893a702673a78d@sha256:54f98aef2c59468f6fdedb2864f241226db74fa9699f9d00c7d4ca2f667437e7"
+				}
+			},
 			"sourceId": "2e5b66d2ff753b1a76e474aa7f48a3ae422c97795435ee16ea8f5fbc44b6adff",
 			"arch": "riscv64",
 			"parents": {
@@ -644556,6 +644599,132 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"joomla:6.2.2-php8.4-apache": {
+							"sourceId": "2e5b66d2ff753b1a76e474aa7f48a3ae422c97795435ee16ea8f5fbc44b6adff",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"6ed0a48626fb46a14ea99addcd238175fa17607923429348eba1bbd394a65834": {
+		"buildId": "6ed0a48626fb46a14ea99addcd238175fa17607923429348eba1bbd394a65834",
+		"build": {
+			"img": "oisupport/staging-riscv64:6ed0a48626fb46a14ea99addcd238175fa17607923429348eba1bbd394a65834",
+			"resolved": null,
+			"sourceId": "b16ad9e31b7c0eb5bf0e5216c3b36632bfb9083cad2f6da954b4f97edc9ee7a9",
+			"arch": "riscv64",
+			"parents": {
+				"joomla:6.2.2-php8.4-apache": "sha256:b76ce06acf9e40a9dd5e8f5268478f3f4a9fe6d32a3c51f4a53cf7fe7d592742"
+			},
+			"resolvedParents": {
+				"joomla:6.2.2-php8.4-apache": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:b76ce06acf9e40a9dd5e8f5268478f3f4a9fe6d32a3c51f4a53cf7fe7d592742",
+							"size": 4979,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:bd6b049b5e493766058febf4912f94453c5074ff3107ebab39a029afff1ff62a",
+								"org.opencontainers.image.base.name": "php:8.4-apache-trixie",
+								"org.opencontainers.image.created": "2026-12-03T10:02:38Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:a8e3fd3460c40abacbd77c317dbefbd8be6e223d1683e80f7c893a702673a78d@sha256:b76ce06acf9e40a9dd5e8f5268478f3f4a9fe6d32a3c51f4a53cf7fe7d592742",
+								"org.opencontainers.image.revision": "c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3",
+								"org.opencontainers.image.source": "https://github.com/joomla-docker/docker-joomla.git#c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3:images/6.2/stable/php8.4/apache",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/joomla",
+								"org.opencontainers.image.version": "6.2.2"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:8fd7867e8451290ac1d15260ca2b509f55d6f47dfa9138221b17cd44d6afc3bf",
+							"size": 567,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:a8e3fd3460c40abacbd77c317dbefbd8be6e223d1683e80f7c893a702673a78d@sha256:8fd7867e8451290ac1d15260ca2b509f55d6f47dfa9138221b17cd44d6afc3bf",
+								"vnd.docker.reference.digest": "sha256:b76ce06acf9e40a9dd5e8f5268478f3f4a9fe6d32a3c51f4a53cf7fe7d592742",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:a8e3fd3460c40abacbd77c317dbefbd8be6e223d1683e80f7c893a702673a78d@sha256:54f98aef2c59468f6fdedb2864f241226db74fa9699f9d00c7d4ca2f667437e7"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "b16ad9e31b7c0eb5bf0e5216c3b36632bfb9083cad2f6da954b4f97edc9ee7a9",
+			"reproducibleGitChecksum": "726e836890f9f99ae93f35d63f4ac4815075e3bd3d3e2d8510f333ed2b79ee0a",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/joomla-docker/docker-joomla.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "c2f1309aed84e0a04d2c9e2ee6cb4e81fd21d0c3",
+					"Directory": "images/6.2/stable/php8.4/apache-dev",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796157445
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"joomla:6.2.2-dev",
+						"joomla:6.2-dev",
+						"joomla:6-dev",
+						"joomla:6.2.2-apache-dev",
+						"joomla:6.2-apache-dev",
+						"joomla:6-apache-dev",
+						"joomla:apache-dev",
+						"joomla:6.2.2-php8.4-dev",
+						"joomla:6.2-php8.4-dev",
+						"joomla:6-php8.4-dev",
+						"joomla:php8.4-dev",
+						"joomla:6.2.2-php8.4-apache-dev",
+						"joomla:6.2-php8.4-apache-dev",
+						"joomla:6-php8.4-apache-dev",
+						"joomla:php8.4-apache-dev"
+					],
+					"archTags": [
+						"riscv64/joomla:6.2.2-dev",
+						"riscv64/joomla:6.2-dev",
+						"riscv64/joomla:6-dev",
+						"riscv64/joomla:6.2.2-apache-dev",
+						"riscv64/joomla:6.2-apache-dev",
+						"riscv64/joomla:6-apache-dev",
+						"riscv64/joomla:apache-dev",
+						"riscv64/joomla:6.2.2-php8.4-dev",
+						"riscv64/joomla:6.2-php8.4-dev",
+						"riscv64/joomla:6-php8.4-dev",
+						"riscv64/joomla:php8.4-dev",
+						"riscv64/joomla:6.2.2-php8.4-apache-dev",
+						"riscv64/joomla:6.2-php8.4-apache-dev",
+						"riscv64/joomla:6-php8.4-apache-dev",
+						"riscv64/joomla:php8.4-apache-dev"
+					],
+					"froms": [
+						"joomla:6.2.2-php8.4-apache"
+					],
+					"lastStageFrom": "joomla:6.2.2-php8.4-apache",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
