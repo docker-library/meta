@@ -860048,7 +860048,50 @@
 		"buildId": "8f28a261d40205e38e8a3aaa4a2866244ad40bb61696484e503b2be36f989f21",
 		"build": {
 			"img": "oisupport/staging-riscv64:8f28a261d40205e38e8a3aaa4a2866244ad40bb61696484e503b2be36f989f21",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:35fd528a82b4b4cd09840610a55b2ea769e82af3503c9c2daf8a039f76e5a52f",
+						"size": 2673,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:262a1c079a812edcb96f5738ba57f17406caf433a8ea9c473440b4b61608cd24",
+							"org.opencontainers.image.base.name": "ubuntu:24.04",
+							"org.opencontainers.image.created": "2026-12-04T06:33:04Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:8f28a261d40205e38e8a3aaa4a2866244ad40bb61696484e503b2be36f989f21@sha256:35fd528a82b4b4cd09840610a55b2ea769e82af3503c9c2daf8a039f76e5a52f",
+							"org.opencontainers.image.revision": "cdee6518a4b474f38f27083c58d16b8802ee60fb",
+							"org.opencontainers.image.source": "https://github.com/docker-library/rabbitmq.git#cdee6518a4b474f38f27083c58d16b8802ee60fb:4.3/ubuntu",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/rabbitmq",
+							"org.opencontainers.image.version": "4.3.8"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:dda8b48a8f80a5a842aa7036b0913a990dc31eee794e45c8545f7601304e35ac",
+						"size": 1663,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:8f28a261d40205e38e8a3aaa4a2866244ad40bb61696484e503b2be36f989f21@sha256:dda8b48a8f80a5a842aa7036b0913a990dc31eee794e45c8545f7601304e35ac",
+							"vnd.docker.reference.digest": "sha256:35fd528a82b4b4cd09840610a55b2ea769e82af3503c9c2daf8a039f76e5a52f",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:8f28a261d40205e38e8a3aaa4a2866244ad40bb61696484e503b2be36f989f21@sha256:edf97dc98281c21aedf120332540c3be21e3b9282c972328205b38dad558e231"
+				}
+			},
 			"sourceId": "577a8c4fd309483f2a1d2397059be54e6232ec8a22fcca7209e7e5a252bda969",
 			"arch": "riscv64",
 			"parents": {
@@ -860861,6 +860904,106 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"rabbitmq:4.3": {
+							"sourceId": "577a8c4fd309483f2a1d2397059be54e6232ec8a22fcca7209e7e5a252bda969",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"1684fa8a769734176fe5b78b381fd8b7f6e76a8e4294a944fc7e8f25330f0eab": {
+		"buildId": "1684fa8a769734176fe5b78b381fd8b7f6e76a8e4294a944fc7e8f25330f0eab",
+		"build": {
+			"img": "oisupport/staging-riscv64:1684fa8a769734176fe5b78b381fd8b7f6e76a8e4294a944fc7e8f25330f0eab",
+			"resolved": null,
+			"sourceId": "35518652d44785d2f99f8ed605f1ccf67f6ae351d077c077050be6313b0000ac",
+			"arch": "riscv64",
+			"parents": {
+				"rabbitmq:4.3": "sha256:35fd528a82b4b4cd09840610a55b2ea769e82af3503c9c2daf8a039f76e5a52f"
+			},
+			"resolvedParents": {
+				"rabbitmq:4.3": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:35fd528a82b4b4cd09840610a55b2ea769e82af3503c9c2daf8a039f76e5a52f",
+							"size": 2673,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:262a1c079a812edcb96f5738ba57f17406caf433a8ea9c473440b4b61608cd24",
+								"org.opencontainers.image.base.name": "ubuntu:24.04",
+								"org.opencontainers.image.created": "2026-12-04T06:33:04Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:8f28a261d40205e38e8a3aaa4a2866244ad40bb61696484e503b2be36f989f21@sha256:35fd528a82b4b4cd09840610a55b2ea769e82af3503c9c2daf8a039f76e5a52f",
+								"org.opencontainers.image.revision": "cdee6518a4b474f38f27083c58d16b8802ee60fb",
+								"org.opencontainers.image.source": "https://github.com/docker-library/rabbitmq.git#cdee6518a4b474f38f27083c58d16b8802ee60fb:4.3/ubuntu",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/rabbitmq",
+								"org.opencontainers.image.version": "4.3.8"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:dda8b48a8f80a5a842aa7036b0913a990dc31eee794e45c8545f7601304e35ac",
+							"size": 1663,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:8f28a261d40205e38e8a3aaa4a2866244ad40bb61696484e503b2be36f989f21@sha256:dda8b48a8f80a5a842aa7036b0913a990dc31eee794e45c8545f7601304e35ac",
+								"vnd.docker.reference.digest": "sha256:35fd528a82b4b4cd09840610a55b2ea769e82af3503c9c2daf8a039f76e5a52f",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:8f28a261d40205e38e8a3aaa4a2866244ad40bb61696484e503b2be36f989f21@sha256:edf97dc98281c21aedf120332540c3be21e3b9282c972328205b38dad558e231"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "35518652d44785d2f99f8ed605f1ccf67f6ae351d077c077050be6313b0000ac",
+			"reproducibleGitChecksum": "013bdc082f7f15aaad0b7e6a930895eaddb25f0af131e0c0357749e41eb29188",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/docker-library/rabbitmq.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "a2d49841fbcf81713cf0e1c279facbce545e2292",
+					"Directory": "4.3/ubuntu/management",
+					"File": "Dockerfile",
+					"Builder": "buildkit",
+					"SOURCE_DATE_EPOCH": 1788928340
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"rabbitmq:4.3.8-management",
+						"rabbitmq:4.3-management"
+					],
+					"archTags": [
+						"riscv64/rabbitmq:4.3.8-management",
+						"riscv64/rabbitmq:4.3-management"
+					],
+					"froms": [
+						"rabbitmq:4.3"
+					],
+					"lastStageFrom": "rabbitmq:4.3",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
@@ -863072,7 +863215,50 @@
 		"buildId": "df21331a9a79f2297bd3f7d168db25f05039dcf12d9a6cff7d4328cbe3f30fe5",
 		"build": {
 			"img": "oisupport/staging-riscv64:df21331a9a79f2297bd3f7d168db25f05039dcf12d9a6cff7d4328cbe3f30fe5",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:4a6d1fcbc0bc0bbce0277a6c64ee32584534194a4b7f03de74180bfe83eb1e05",
+						"size": 3087,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:63c3c0c27a846025e66646757c0b54d1b403ab112fe94762f529b1d8d411eacb",
+							"org.opencontainers.image.base.name": "rabbitmq:4.3-alpine",
+							"org.opencontainers.image.created": "2026-12-04T07:52:07Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:df21331a9a79f2297bd3f7d168db25f05039dcf12d9a6cff7d4328cbe3f30fe5@sha256:4a6d1fcbc0bc0bbce0277a6c64ee32584534194a4b7f03de74180bfe83eb1e05",
+							"org.opencontainers.image.revision": "a2d49841fbcf81713cf0e1c279facbce545e2292",
+							"org.opencontainers.image.source": "https://github.com/docker-library/rabbitmq.git#a2d49841fbcf81713cf0e1c279facbce545e2292:4.3/alpine/management",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/rabbitmq",
+							"org.opencontainers.image.version": "4.3.8-management-alpine"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:9adf4a5e37e50044e721c0ed4dfb2ff9713c3e4750699744923195912f6f1c0f",
+						"size": 840,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:df21331a9a79f2297bd3f7d168db25f05039dcf12d9a6cff7d4328cbe3f30fe5@sha256:9adf4a5e37e50044e721c0ed4dfb2ff9713c3e4750699744923195912f6f1c0f",
+							"vnd.docker.reference.digest": "sha256:4a6d1fcbc0bc0bbce0277a6c64ee32584534194a4b7f03de74180bfe83eb1e05",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:df21331a9a79f2297bd3f7d168db25f05039dcf12d9a6cff7d4328cbe3f30fe5@sha256:412f7102c85e5ec78e3bf0cb127c319e7ab5602330f278bbb9a6ac8efae6dada"
+				}
+			},
 			"sourceId": "1c4df327f1d042fb0546f678bfcce728eebf66f0c91bb39f016a9ca933970ad4",
 			"arch": "riscv64",
 			"parents": {
