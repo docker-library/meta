@@ -118394,7 +118394,50 @@
 		"buildId": "df86b2685141a14d77f26b582ab5f1989af63ac38dcaf727a472c22fea475b20",
 		"build": {
 			"img": "oisupport/staging-amd64:df86b2685141a14d77f26b582ab5f1989af63ac38dcaf727a472c22fea475b20",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:b268fa34d953c5b2e4786022352556344c8784184d2f122596a84f841baa1c42",
+						"size": 2316,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.base.digest": "sha256:ad46a275b07f104fed21342bb7c84928d966aaf1d3dd280e384f734b6db8ad8d",
+							"org.opencontainers.image.base.name": "redhat/ubi9-minimal:latest",
+							"org.opencontainers.image.created": "2026-12-07T20:01:25Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-amd64:df86b2685141a14d77f26b582ab5f1989af63ac38dcaf727a472c22fea475b20@sha256:b268fa34d953c5b2e4786022352556344c8784184d2f122596a84f841baa1c42",
+							"org.opencontainers.image.revision": "552e990ea9a77115b02d0d9252e9ff70fa12fce6",
+							"org.opencontainers.image.source": "https://github.com/percona/percona-docker.git#552e990ea9a77115b02d0d9252e9ff70fa12fce6:percona-server-9.x",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/percona",
+							"org.opencontainers.image.version": "9.7.4-4"
+						},
+						"platform": {
+							"architecture": "amd64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:dc387ed5389cad7006f4f323c7769598ff69d2b060fc967f9aa21add89784606",
+						"size": 567,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-amd64:df86b2685141a14d77f26b582ab5f1989af63ac38dcaf727a472c22fea475b20@sha256:dc387ed5389cad7006f4f323c7769598ff69d2b060fc967f9aa21add89784606",
+							"vnd.docker.reference.digest": "sha256:b268fa34d953c5b2e4786022352556344c8784184d2f122596a84f841baa1c42",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-amd64:df86b2685141a14d77f26b582ab5f1989af63ac38dcaf727a472c22fea475b20@sha256:09f9f0bfa753dab77fd91284a28c4e5abdeca3a98d59e05b0872dee8fc76fd1e"
+				}
+			},
 			"sourceId": "3141a134baae17a2f444939ff02ac3b38bbae0e391785010422aacef82a564e9",
 			"arch": "amd64",
 			"parents": {
@@ -248834,7 +248877,29 @@
 		"buildId": "75bed176fde9b1ce58991247297e7d1a78735b4add57e5e15bbcb247ac79b555",
 		"build": {
 			"img": "oisupport/staging-windows-amd64:75bed176fde9b1ce58991247297e7d1a78735b4add57e5e15bbcb247ac79b555",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+						"digest": "sha256:54adf516556f33e8bc81eecef7c541bd72884eced5e0b0dde6dd7f55dbe478bd",
+						"size": 1788,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "windows-amd64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-windows-amd64:75bed176fde9b1ce58991247297e7d1a78735b4add57e5e15bbcb247ac79b555@sha256:54adf516556f33e8bc81eecef7c541bd72884eced5e0b0dde6dd7f55dbe478bd"
+						},
+						"platform": {
+							"architecture": "amd64",
+							"os": "windows",
+							"os.version": "10.0.26100.33828"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-windows-amd64:75bed176fde9b1ce58991247297e7d1a78735b4add57e5e15bbcb247ac79b555@sha256:54adf516556f33e8bc81eecef7c541bd72884eced5e0b0dde6dd7f55dbe478bd"
+				}
+			},
 			"sourceId": "83d2ef54dfe7ba301cbd5d119ed97b2012b78b24b330dbc32e2f6b89267ca53f",
 			"arch": "windows-amd64",
 			"parents": {
@@ -249008,6 +249073,124 @@
 						"mcr.microsoft.com/windows/servercore:ltsc2022": {
 							"sourceId": null,
 							"pin": "sha256:f1a914079973258061ddbc95a9af579eab2ee252a6fddb254b1be5d769761acd"
+						}
+					}
+				}
+			}
+		}
+	},
+	"9954f76de36eab895eee778dfb04a7682456dab5b544b4f5484faac8445b87c4": {
+		"buildId": "9954f76de36eab895eee778dfb04a7682456dab5b544b4f5484faac8445b87c4",
+		"build": {
+			"img": "oisupport/staging-windows-amd64:9954f76de36eab895eee778dfb04a7682456dab5b544b4f5484faac8445b87c4",
+			"resolved": null,
+			"sourceId": "7573b8b478e617c09c04d320486f5c10dd56a48119c27f9fe94553e5cfd34ca1",
+			"arch": "windows-amd64",
+			"parents": {
+				"mcr.microsoft.com/windows/nanoserver:ltsc2025": "sha256:2c6fc384de19a486358dc1d78d95ad3b25adaf4393ea96654437e18615391fe8",
+				"traefik:v2.11.65-windowsservercore-ltsc2025": "sha256:54adf516556f33e8bc81eecef7c541bd72884eced5e0b0dde6dd7f55dbe478bd"
+			},
+			"resolvedParents": {
+				"mcr.microsoft.com/windows/nanoserver:ltsc2025": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+							"digest": "sha256:2c6fc384de19a486358dc1d78d95ad3b25adaf4393ea96654437e18615391fe8",
+							"size": 429,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "windows-amd64",
+								"org.opencontainers.image.ref.name": "mcr.microsoft.com/windows/nanoserver@sha256:2c6fc384de19a486358dc1d78d95ad3b25adaf4393ea96654437e18615391fe8"
+							},
+							"platform": {
+								"architecture": "amd64",
+								"os": "windows",
+								"os.version": "10.0.26100.33828"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "mcr.microsoft.com/windows/nanoserver@sha256:5c42e42b31816a3a7619cb71b4f14353793a47293e198dbde8fe4fce2c8935cb"
+					}
+				},
+				"traefik:v2.11.65-windowsservercore-ltsc2025": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+							"digest": "sha256:54adf516556f33e8bc81eecef7c541bd72884eced5e0b0dde6dd7f55dbe478bd",
+							"size": 1788,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "windows-amd64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-windows-amd64:75bed176fde9b1ce58991247297e7d1a78735b4add57e5e15bbcb247ac79b555@sha256:54adf516556f33e8bc81eecef7c541bd72884eced5e0b0dde6dd7f55dbe478bd"
+							},
+							"platform": {
+								"architecture": "amd64",
+								"os": "windows",
+								"os.version": "10.0.26100.33828"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-windows-amd64:75bed176fde9b1ce58991247297e7d1a78735b4add57e5e15bbcb247ac79b555@sha256:54adf516556f33e8bc81eecef7c541bd72884eced5e0b0dde6dd7f55dbe478bd"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "7573b8b478e617c09c04d320486f5c10dd56a48119c27f9fe94553e5cfd34ca1",
+			"reproducibleGitChecksum": "050c66dce593bad2ca063e2546957aae55673835b718d5d2e679b9e15e5b59eb",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/traefik/traefik-library-image.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "b76ebe96d231b5b634521e780aaf51e91361d2e7",
+					"Directory": "v2.11/windows/nanoserver-ltsc2025",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796629528
+				}
+			],
+			"arches": {
+				"windows-amd64": {
+					"tags": [
+						"traefik:v2.11.65-nanoserver-ltsc2025",
+						"traefik:2.11.65-nanoserver-ltsc2025",
+						"traefik:v2.11-nanoserver-ltsc2025",
+						"traefik:2.11-nanoserver-ltsc2025",
+						"traefik:mimolette-nanoserver-ltsc2025",
+						"traefik:v2-nanoserver-ltsc2025",
+						"traefik:2-nanoserver-ltsc2025"
+					],
+					"archTags": [
+						"winamd64/traefik:v2.11.65-nanoserver-ltsc2025",
+						"winamd64/traefik:2.11.65-nanoserver-ltsc2025",
+						"winamd64/traefik:v2.11-nanoserver-ltsc2025",
+						"winamd64/traefik:2.11-nanoserver-ltsc2025",
+						"winamd64/traefik:mimolette-nanoserver-ltsc2025",
+						"winamd64/traefik:v2-nanoserver-ltsc2025",
+						"winamd64/traefik:2-nanoserver-ltsc2025"
+					],
+					"froms": [
+						"mcr.microsoft.com/windows/nanoserver:ltsc2025",
+						"traefik:v2.11.65-windowsservercore-ltsc2025"
+					],
+					"lastStageFrom": "mcr.microsoft.com/windows/nanoserver:ltsc2025",
+					"platformString": "windows/amd64",
+					"platform": {
+						"architecture": "amd64",
+						"os": "windows"
+					},
+					"parents": {
+						"mcr.microsoft.com/windows/nanoserver:ltsc2025": {
+							"sourceId": null,
+							"pin": "sha256:5c42e42b31816a3a7619cb71b4f14353793a47293e198dbde8fe4fce2c8935cb"
+						},
+						"traefik:v2.11.65-windowsservercore-ltsc2025": {
+							"sourceId": "83d2ef54dfe7ba301cbd5d119ed97b2012b78b24b330dbc32e2f6b89267ca53f",
+							"pin": null
 						}
 					}
 				}
