@@ -105734,32 +105734,32 @@
 			}
 		}
 	},
-	"48ae100b3c33aa74002646ba4e05bdbb188be9b1706e1ce91fac2e2b067abdff": {
-		"sourceId": "48ae100b3c33aa74002646ba4e05bdbb188be9b1706e1ce91fac2e2b067abdff",
-		"reproducibleGitChecksum": "753a5f27cb2895655857bd6943cd5c04399b0fcb7c32459ebb36d851191d7504",
+	"1639e4fe1728df90ce0666b293d61c463b092cb180cc5a7180d9d587dab37910": {
+		"sourceId": "1639e4fe1728df90ce0666b293d61c463b092cb180cc5a7180d9d587dab37910",
+		"reproducibleGitChecksum": "874acd2945af2bedf4a9c8f3b55b7f5c389cfc50d23d0aba8d02740037f9a1fd",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/couchbase/docker",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "ae41ba51eb0e4a6e520b1bcc9894e245cda10c91",
-				"Directory": "enterprise/couchbase-server/8.0.3",
+				"GitCommit": "9a53f4a7ac9bfa2013d87f0dc556ac0f759690a3",
+				"Directory": "enterprise/couchbase-server/8.0.4",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1788300137
+				"SOURCE_DATE_EPOCH": 1795213736
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"couchbase:8.0.3",
+					"couchbase:8.0.4",
 					"couchbase:enterprise",
-					"couchbase:enterprise-8.0.3",
+					"couchbase:enterprise-8.0.4",
 					"couchbase:latest"
 				],
 				"archTags": [
-					"amd64/couchbase:8.0.3",
+					"amd64/couchbase:8.0.4",
 					"amd64/couchbase:enterprise",
-					"amd64/couchbase:enterprise-8.0.3",
+					"amd64/couchbase:enterprise-8.0.4",
 					"amd64/couchbase:latest"
 				],
 				"froms": [
@@ -105780,16 +105780,84 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"couchbase:8.0.3",
+					"couchbase:8.0.4",
 					"couchbase:enterprise",
-					"couchbase:enterprise-8.0.3",
+					"couchbase:enterprise-8.0.4",
 					"couchbase:latest"
 				],
 				"archTags": [
-					"arm64v8/couchbase:8.0.3",
+					"arm64v8/couchbase:8.0.4",
 					"arm64v8/couchbase:enterprise",
-					"arm64v8/couchbase:enterprise-8.0.3",
+					"arm64v8/couchbase:enterprise-8.0.4",
 					"arm64v8/couchbase:latest"
+				],
+				"froms": [
+					"ubuntu:24.04"
+				],
+				"lastStageFrom": "ubuntu:24.04",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"ubuntu:24.04": {
+						"sourceId": "97b747662a1bdda3c8f51925dc73a33341436fdc8146f6df143dff0746c41665",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"48ae100b3c33aa74002646ba4e05bdbb188be9b1706e1ce91fac2e2b067abdff": {
+		"sourceId": "48ae100b3c33aa74002646ba4e05bdbb188be9b1706e1ce91fac2e2b067abdff",
+		"reproducibleGitChecksum": "753a5f27cb2895655857bd6943cd5c04399b0fcb7c32459ebb36d851191d7504",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/couchbase/docker",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "ae41ba51eb0e4a6e520b1bcc9894e245cda10c91",
+				"Directory": "enterprise/couchbase-server/8.0.3",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1788300137
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"couchbase:8.0.3",
+					"couchbase:enterprise-8.0.3"
+				],
+				"archTags": [
+					"amd64/couchbase:8.0.3",
+					"amd64/couchbase:enterprise-8.0.3"
+				],
+				"froms": [
+					"ubuntu:24.04"
+				],
+				"lastStageFrom": "ubuntu:24.04",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"ubuntu:24.04": {
+						"sourceId": "9ddf3c8722ebe8df687392afee42d669edd1af5c1e615f793ced79bde5631b03",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"couchbase:8.0.3",
+					"couchbase:enterprise-8.0.3"
+				],
+				"archTags": [
+					"arm64v8/couchbase:8.0.3",
+					"arm64v8/couchbase:enterprise-8.0.3"
 				],
 				"froms": [
 					"ubuntu:24.04"
@@ -106798,6 +106866,74 @@
 				],
 				"archTags": [
 					"arm64v8/couchbase:community-7.6.2"
+				],
+				"froms": [
+					"ubuntu:24.04"
+				],
+				"lastStageFrom": "ubuntu:24.04",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"ubuntu:24.04": {
+						"sourceId": "97b747662a1bdda3c8f51925dc73a33341436fdc8146f6df143dff0746c41665",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"c009789c18ff76a07b5070a35f0b5236f4e836dabf018cfd82c239299e8a387c": {
+		"sourceId": "c009789c18ff76a07b5070a35f0b5236f4e836dabf018cfd82c239299e8a387c",
+		"reproducibleGitChecksum": "7d4b6940b419938dd4b67284cbede86e34372df33a49b72d806926d03e0a29da",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/couchbase/docker",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "2e836a916a76887ce88402226f29b738720fbe36",
+				"Directory": "enterprise/couchbase-server/7.6.13",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1795211288
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"couchbase:7.6.13",
+					"couchbase:enterprise-7.6.13"
+				],
+				"archTags": [
+					"amd64/couchbase:7.6.13",
+					"amd64/couchbase:enterprise-7.6.13"
+				],
+				"froms": [
+					"ubuntu:24.04"
+				],
+				"lastStageFrom": "ubuntu:24.04",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"ubuntu:24.04": {
+						"sourceId": "9ddf3c8722ebe8df687392afee42d669edd1af5c1e615f793ced79bde5631b03",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"couchbase:7.6.13",
+					"couchbase:enterprise-7.6.13"
+				],
+				"archTags": [
+					"arm64v8/couchbase:7.6.13",
+					"arm64v8/couchbase:enterprise-7.6.13"
 				],
 				"froms": [
 					"ubuntu:24.04"
