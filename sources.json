@@ -208904,18 +208904,18 @@
 			}
 		}
 	},
-	"3d2dcb80f620516c25d0d4b03f7066dcd4e17dfe2eec82324b23b2c644fd2d78": {
-		"sourceId": "3d2dcb80f620516c25d0d4b03f7066dcd4e17dfe2eec82324b23b2c644fd2d78",
-		"reproducibleGitChecksum": "9be92eefeff2df15392cf75ed6b3670e2106b0fb1f4c7cda09050abe778ab372",
+	"6f97a82e20400525355b7b39783932087398774fae11ba5b6e82990cb849468d": {
+		"sourceId": "6f97a82e20400525355b7b39783932087398774fae11ba5b6e82990cb849468d",
+		"reproducibleGitChecksum": "dcf27b0beb9fedd29c4911a6da7c9de01e908943a6ee4f268a70a53a027ec1ee",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/docker-library/pypy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "15793f8d34c711ee7173fd7a157c4ceed484cc21",
+				"GitCommit": "7f50f551e84015bc2c26560e651409828be43e20",
 				"Directory": "3.12/trixie",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796310541
+				"SOURCE_DATE_EPOCH": 1796504832
 			}
 		],
 		"arches": {
@@ -208925,629 +208925,37 @@
 					"pypy:3.12-8.1-trixie",
 					"pypy:3.12-8-trixie",
 					"pypy:3.12-trixie",
+					"pypy:3-8.1.1-trixie",
+					"pypy:3-8.1-trixie",
+					"pypy:3-8-trixie",
+					"pypy:3-trixie",
+					"pypy:trixie",
 					"pypy:3.12-8.1.1",
 					"pypy:3.12-8.1",
 					"pypy:3.12-8",
-					"pypy:3.12"
+					"pypy:3.12",
+					"pypy:3-8.1.1",
+					"pypy:3-8.1",
+					"pypy:3-8",
+					"pypy:3",
+					"pypy:latest"
 				],
 				"archTags": [
 					"amd64/pypy:3.12-8.1.1-trixie",
 					"amd64/pypy:3.12-8.1-trixie",
 					"amd64/pypy:3.12-8-trixie",
 					"amd64/pypy:3.12-trixie",
-					"amd64/pypy:3.12-8.1.1",
-					"amd64/pypy:3.12-8.1",
-					"amd64/pypy:3.12-8",
-					"amd64/pypy:3.12"
-				],
-				"froms": [
-					"buildpack-deps:trixie"
-				],
-				"lastStageFrom": "buildpack-deps:trixie",
-				"platformString": "linux/amd64",
-				"platform": {
-					"architecture": "amd64",
-					"os": "linux"
-				},
-				"parents": {
-					"buildpack-deps:trixie": {
-						"sourceId": "b4eb7c901cd9fec8f50cad30077c63898792b7a3d0fcfc9e6d85322348dace48",
-						"pin": null
-					}
-				}
-			},
-			"arm64v8": {
-				"tags": [
-					"pypy:3.12-8.1.1-trixie",
-					"pypy:3.12-8.1-trixie",
-					"pypy:3.12-8-trixie",
-					"pypy:3.12-trixie",
-					"pypy:3.12-8.1.1",
-					"pypy:3.12-8.1",
-					"pypy:3.12-8",
-					"pypy:3.12"
-				],
-				"archTags": [
-					"arm64v8/pypy:3.12-8.1.1-trixie",
-					"arm64v8/pypy:3.12-8.1-trixie",
-					"arm64v8/pypy:3.12-8-trixie",
-					"arm64v8/pypy:3.12-trixie",
-					"arm64v8/pypy:3.12-8.1.1",
-					"arm64v8/pypy:3.12-8.1",
-					"arm64v8/pypy:3.12-8",
-					"arm64v8/pypy:3.12"
-				],
-				"froms": [
-					"buildpack-deps:trixie"
-				],
-				"lastStageFrom": "buildpack-deps:trixie",
-				"platformString": "linux/arm64/v8",
-				"platform": {
-					"architecture": "arm64",
-					"os": "linux",
-					"variant": "v8"
-				},
-				"parents": {
-					"buildpack-deps:trixie": {
-						"sourceId": "b4eb7c901cd9fec8f50cad30077c63898792b7a3d0fcfc9e6d85322348dace48",
-						"pin": null
-					}
-				}
-			},
-			"i386": {
-				"tags": [
-					"pypy:3.12-8.1.1-trixie",
-					"pypy:3.12-8.1-trixie",
-					"pypy:3.12-8-trixie",
-					"pypy:3.12-trixie",
-					"pypy:3.12-8.1.1",
-					"pypy:3.12-8.1",
-					"pypy:3.12-8",
-					"pypy:3.12"
-				],
-				"archTags": [
-					"i386/pypy:3.12-8.1.1-trixie",
-					"i386/pypy:3.12-8.1-trixie",
-					"i386/pypy:3.12-8-trixie",
-					"i386/pypy:3.12-trixie",
-					"i386/pypy:3.12-8.1.1",
-					"i386/pypy:3.12-8.1",
-					"i386/pypy:3.12-8",
-					"i386/pypy:3.12"
-				],
-				"froms": [
-					"buildpack-deps:trixie"
-				],
-				"lastStageFrom": "buildpack-deps:trixie",
-				"platformString": "linux/386",
-				"platform": {
-					"architecture": "386",
-					"os": "linux"
-				},
-				"parents": {
-					"buildpack-deps:trixie": {
-						"sourceId": "b4eb7c901cd9fec8f50cad30077c63898792b7a3d0fcfc9e6d85322348dace48",
-						"pin": null
-					}
-				}
-			}
-		}
-	},
-	"7fef55a067d0a2bea3030073972f3c2c7eab738dcf26d12bb6f86553a34d6e02": {
-		"sourceId": "7fef55a067d0a2bea3030073972f3c2c7eab738dcf26d12bb6f86553a34d6e02",
-		"reproducibleGitChecksum": "fc3c1e6943c421b65ceff92e7c1b0bd9f47f940c6c8e1f141365a2494973864a",
-		"entries": [
-			{
-				"GitRepo": "https://github.com/docker-library/pypy.git",
-				"GitFetch": "refs/heads/master",
-				"GitCommit": "15793f8d34c711ee7173fd7a157c4ceed484cc21",
-				"Directory": "3.12/slim-trixie",
-				"File": "Dockerfile",
-				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796310541
-			}
-		],
-		"arches": {
-			"amd64": {
-				"tags": [
-					"pypy:3.12-8.1.1-slim",
-					"pypy:3.12-8.1-slim",
-					"pypy:3.12-8-slim",
-					"pypy:3.12-slim",
-					"pypy:3.12-8.1.1-slim-trixie",
-					"pypy:3.12-8.1-slim-trixie",
-					"pypy:3.12-8-slim-trixie",
-					"pypy:3.12-slim-trixie"
-				],
-				"archTags": [
-					"amd64/pypy:3.12-8.1.1-slim",
-					"amd64/pypy:3.12-8.1-slim",
-					"amd64/pypy:3.12-8-slim",
-					"amd64/pypy:3.12-slim",
-					"amd64/pypy:3.12-8.1.1-slim-trixie",
-					"amd64/pypy:3.12-8.1-slim-trixie",
-					"amd64/pypy:3.12-8-slim-trixie",
-					"amd64/pypy:3.12-slim-trixie"
-				],
-				"froms": [
-					"debian:trixie-slim"
-				],
-				"lastStageFrom": "debian:trixie-slim",
-				"platformString": "linux/amd64",
-				"platform": {
-					"architecture": "amd64",
-					"os": "linux"
-				},
-				"parents": {
-					"debian:trixie-slim": {
-						"sourceId": "b9e79759a313d35c76ab01fd4dcfe13f962f494b3f4be6fac1c4ee776dfda018",
-						"pin": null
-					}
-				}
-			},
-			"arm64v8": {
-				"tags": [
-					"pypy:3.12-8.1.1-slim",
-					"pypy:3.12-8.1-slim",
-					"pypy:3.12-8-slim",
-					"pypy:3.12-slim",
-					"pypy:3.12-8.1.1-slim-trixie",
-					"pypy:3.12-8.1-slim-trixie",
-					"pypy:3.12-8-slim-trixie",
-					"pypy:3.12-slim-trixie"
-				],
-				"archTags": [
-					"arm64v8/pypy:3.12-8.1.1-slim",
-					"arm64v8/pypy:3.12-8.1-slim",
-					"arm64v8/pypy:3.12-8-slim",
-					"arm64v8/pypy:3.12-slim",
-					"arm64v8/pypy:3.12-8.1.1-slim-trixie",
-					"arm64v8/pypy:3.12-8.1-slim-trixie",
-					"arm64v8/pypy:3.12-8-slim-trixie",
-					"arm64v8/pypy:3.12-slim-trixie"
-				],
-				"froms": [
-					"debian:trixie-slim"
-				],
-				"lastStageFrom": "debian:trixie-slim",
-				"platformString": "linux/arm64/v8",
-				"platform": {
-					"architecture": "arm64",
-					"os": "linux",
-					"variant": "v8"
-				},
-				"parents": {
-					"debian:trixie-slim": {
-						"sourceId": "4e321fbcdfe287821ba4fd31bc3f8560eb84485eaeeec087a51fa487d3a0024a",
-						"pin": null
-					}
-				}
-			},
-			"i386": {
-				"tags": [
-					"pypy:3.12-8.1.1-slim",
-					"pypy:3.12-8.1-slim",
-					"pypy:3.12-8-slim",
-					"pypy:3.12-slim",
-					"pypy:3.12-8.1.1-slim-trixie",
-					"pypy:3.12-8.1-slim-trixie",
-					"pypy:3.12-8-slim-trixie",
-					"pypy:3.12-slim-trixie"
-				],
-				"archTags": [
-					"i386/pypy:3.12-8.1.1-slim",
-					"i386/pypy:3.12-8.1-slim",
-					"i386/pypy:3.12-8-slim",
-					"i386/pypy:3.12-slim",
-					"i386/pypy:3.12-8.1.1-slim-trixie",
-					"i386/pypy:3.12-8.1-slim-trixie",
-					"i386/pypy:3.12-8-slim-trixie",
-					"i386/pypy:3.12-slim-trixie"
-				],
-				"froms": [
-					"debian:trixie-slim"
-				],
-				"lastStageFrom": "debian:trixie-slim",
-				"platformString": "linux/386",
-				"platform": {
-					"architecture": "386",
-					"os": "linux"
-				},
-				"parents": {
-					"debian:trixie-slim": {
-						"sourceId": "4ee76103d99662fca766fd838d55aa91920f595a145802e6704c9e0340cffea8",
-						"pin": null
-					}
-				}
-			}
-		}
-	},
-	"e232566f63dd3187988f5415f3cc2e0cdc91bfe529e717160eae6266ddf8c70a": {
-		"sourceId": "e232566f63dd3187988f5415f3cc2e0cdc91bfe529e717160eae6266ddf8c70a",
-		"reproducibleGitChecksum": "683144f2a6006a3db22e6adad8c36bfbaf95f86e1b1220f823c606ff552c9146",
-		"entries": [
-			{
-				"GitRepo": "https://github.com/docker-library/pypy.git",
-				"GitFetch": "refs/heads/master",
-				"GitCommit": "15793f8d34c711ee7173fd7a157c4ceed484cc21",
-				"Directory": "3.12/bookworm",
-				"File": "Dockerfile",
-				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796310541
-			}
-		],
-		"arches": {
-			"amd64": {
-				"tags": [
-					"pypy:3.12-8.1.1-bookworm",
-					"pypy:3.12-8.1-bookworm",
-					"pypy:3.12-8-bookworm",
-					"pypy:3.12-bookworm"
-				],
-				"archTags": [
-					"amd64/pypy:3.12-8.1.1-bookworm",
-					"amd64/pypy:3.12-8.1-bookworm",
-					"amd64/pypy:3.12-8-bookworm",
-					"amd64/pypy:3.12-bookworm"
-				],
-				"froms": [
-					"buildpack-deps:bookworm"
-				],
-				"lastStageFrom": "buildpack-deps:bookworm",
-				"platformString": "linux/amd64",
-				"platform": {
-					"architecture": "amd64",
-					"os": "linux"
-				},
-				"parents": {
-					"buildpack-deps:bookworm": {
-						"sourceId": "b03ab1a237d0b2e3e21c2af6e5ee7ce00cef2f058f78d598e02a497e1e41ed77",
-						"pin": null
-					}
-				}
-			},
-			"arm64v8": {
-				"tags": [
-					"pypy:3.12-8.1.1-bookworm",
-					"pypy:3.12-8.1-bookworm",
-					"pypy:3.12-8-bookworm",
-					"pypy:3.12-bookworm"
-				],
-				"archTags": [
-					"arm64v8/pypy:3.12-8.1.1-bookworm",
-					"arm64v8/pypy:3.12-8.1-bookworm",
-					"arm64v8/pypy:3.12-8-bookworm",
-					"arm64v8/pypy:3.12-bookworm"
-				],
-				"froms": [
-					"buildpack-deps:bookworm"
-				],
-				"lastStageFrom": "buildpack-deps:bookworm",
-				"platformString": "linux/arm64/v8",
-				"platform": {
-					"architecture": "arm64",
-					"os": "linux",
-					"variant": "v8"
-				},
-				"parents": {
-					"buildpack-deps:bookworm": {
-						"sourceId": "b03ab1a237d0b2e3e21c2af6e5ee7ce00cef2f058f78d598e02a497e1e41ed77",
-						"pin": null
-					}
-				}
-			},
-			"i386": {
-				"tags": [
-					"pypy:3.12-8.1.1-bookworm",
-					"pypy:3.12-8.1-bookworm",
-					"pypy:3.12-8-bookworm",
-					"pypy:3.12-bookworm"
-				],
-				"archTags": [
-					"i386/pypy:3.12-8.1.1-bookworm",
-					"i386/pypy:3.12-8.1-bookworm",
-					"i386/pypy:3.12-8-bookworm",
-					"i386/pypy:3.12-bookworm"
-				],
-				"froms": [
-					"buildpack-deps:bookworm"
-				],
-				"lastStageFrom": "buildpack-deps:bookworm",
-				"platformString": "linux/386",
-				"platform": {
-					"architecture": "386",
-					"os": "linux"
-				},
-				"parents": {
-					"buildpack-deps:bookworm": {
-						"sourceId": "b03ab1a237d0b2e3e21c2af6e5ee7ce00cef2f058f78d598e02a497e1e41ed77",
-						"pin": null
-					}
-				}
-			}
-		}
-	},
-	"34871ee5b25d1fbb3c75bd500b9a79233ba3c2b893b984d76e67d63fd1110497": {
-		"sourceId": "34871ee5b25d1fbb3c75bd500b9a79233ba3c2b893b984d76e67d63fd1110497",
-		"reproducibleGitChecksum": "4b69657627d5a6fe4066a77b7772d195d86654b2af715d7875b2ca003eee0405",
-		"entries": [
-			{
-				"GitRepo": "https://github.com/docker-library/pypy.git",
-				"GitFetch": "refs/heads/master",
-				"GitCommit": "15793f8d34c711ee7173fd7a157c4ceed484cc21",
-				"Directory": "3.12/slim-bookworm",
-				"File": "Dockerfile",
-				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796310541
-			}
-		],
-		"arches": {
-			"amd64": {
-				"tags": [
-					"pypy:3.12-8.1.1-slim-bookworm",
-					"pypy:3.12-8.1-slim-bookworm",
-					"pypy:3.12-8-slim-bookworm",
-					"pypy:3.12-slim-bookworm"
-				],
-				"archTags": [
-					"amd64/pypy:3.12-8.1.1-slim-bookworm",
-					"amd64/pypy:3.12-8.1-slim-bookworm",
-					"amd64/pypy:3.12-8-slim-bookworm",
-					"amd64/pypy:3.12-slim-bookworm"
-				],
-				"froms": [
-					"debian:bookworm-slim"
-				],
-				"lastStageFrom": "debian:bookworm-slim",
-				"platformString": "linux/amd64",
-				"platform": {
-					"architecture": "amd64",
-					"os": "linux"
-				},
-				"parents": {
-					"debian:bookworm-slim": {
-						"sourceId": "a0aa6192dfd28237ad7ae917953f1473a49d74b357a27fb95388dfc970802f27",
-						"pin": null
-					}
-				}
-			},
-			"arm64v8": {
-				"tags": [
-					"pypy:3.12-8.1.1-slim-bookworm",
-					"pypy:3.12-8.1-slim-bookworm",
-					"pypy:3.12-8-slim-bookworm",
-					"pypy:3.12-slim-bookworm"
-				],
-				"archTags": [
-					"arm64v8/pypy:3.12-8.1.1-slim-bookworm",
-					"arm64v8/pypy:3.12-8.1-slim-bookworm",
-					"arm64v8/pypy:3.12-8-slim-bookworm",
-					"arm64v8/pypy:3.12-slim-bookworm"
-				],
-				"froms": [
-					"debian:bookworm-slim"
-				],
-				"lastStageFrom": "debian:bookworm-slim",
-				"platformString": "linux/arm64/v8",
-				"platform": {
-					"architecture": "arm64",
-					"os": "linux",
-					"variant": "v8"
-				},
-				"parents": {
-					"debian:bookworm-slim": {
-						"sourceId": "8940f2891ca180beddf469c9a8824e925f2628c63c2f9fbb59e94c749faeb096",
-						"pin": null
-					}
-				}
-			},
-			"i386": {
-				"tags": [
-					"pypy:3.12-8.1.1-slim-bookworm",
-					"pypy:3.12-8.1-slim-bookworm",
-					"pypy:3.12-8-slim-bookworm",
-					"pypy:3.12-slim-bookworm"
-				],
-				"archTags": [
-					"i386/pypy:3.12-8.1.1-slim-bookworm",
-					"i386/pypy:3.12-8.1-slim-bookworm",
-					"i386/pypy:3.12-8-slim-bookworm",
-					"i386/pypy:3.12-slim-bookworm"
-				],
-				"froms": [
-					"debian:bookworm-slim"
-				],
-				"lastStageFrom": "debian:bookworm-slim",
-				"platformString": "linux/386",
-				"platform": {
-					"architecture": "386",
-					"os": "linux"
-				},
-				"parents": {
-					"debian:bookworm-slim": {
-						"sourceId": "b3b20fc29a89b726b30ba3d3ab2fba822e86b76866d38956f0450ba049f0efc5",
-						"pin": null
-					}
-				}
-			}
-		}
-	},
-	"f66d6c2e2dd20787c62ddce923def6d3dc92dd959dbfc32b296d7f83af3361f2": {
-		"sourceId": "f66d6c2e2dd20787c62ddce923def6d3dc92dd959dbfc32b296d7f83af3361f2",
-		"reproducibleGitChecksum": "3d61d7fb58c3e2691d4007c44d94d3cc743f37126a0d5c700304a5a11e9d0ed3",
-		"entries": [
-			{
-				"GitRepo": "https://github.com/docker-library/pypy.git",
-				"GitFetch": "refs/heads/master",
-				"GitCommit": "15793f8d34c711ee7173fd7a157c4ceed484cc21",
-				"Directory": "3.12/windows/windowsservercore-ltsc2025",
-				"File": "Dockerfile",
-				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796310541
-			}
-		],
-		"arches": {
-			"windows-amd64": {
-				"tags": [
-					"pypy:3.12-8.1.1-windowsservercore-ltsc2025",
-					"pypy:3.12-8.1-windowsservercore-ltsc2025",
-					"pypy:3.12-8-windowsservercore-ltsc2025",
-					"pypy:3.12-windowsservercore-ltsc2025",
-					"pypy:3.12-8.1.1",
-					"pypy:3.12-8.1",
-					"pypy:3.12-8",
-					"pypy:3.12",
-					"pypy:3.12-8.1.1-windowsservercore",
-					"pypy:3.12-8.1-windowsservercore",
-					"pypy:3.12-8-windowsservercore",
-					"pypy:3.12-windowsservercore"
-				],
-				"archTags": [
-					"winamd64/pypy:3.12-8.1.1-windowsservercore-ltsc2025",
-					"winamd64/pypy:3.12-8.1-windowsservercore-ltsc2025",
-					"winamd64/pypy:3.12-8-windowsservercore-ltsc2025",
-					"winamd64/pypy:3.12-windowsservercore-ltsc2025",
-					"winamd64/pypy:3.12-8.1.1",
-					"winamd64/pypy:3.12-8.1",
-					"winamd64/pypy:3.12-8",
-					"winamd64/pypy:3.12",
-					"winamd64/pypy:3.12-8.1.1-windowsservercore",
-					"winamd64/pypy:3.12-8.1-windowsservercore",
-					"winamd64/pypy:3.12-8-windowsservercore",
-					"winamd64/pypy:3.12-windowsservercore"
-				],
-				"froms": [
-					"mcr.microsoft.com/windows/servercore:ltsc2025"
-				],
-				"lastStageFrom": "mcr.microsoft.com/windows/servercore:ltsc2025",
-				"platformString": "windows/amd64",
-				"platform": {
-					"architecture": "amd64",
-					"os": "windows"
-				},
-				"parents": {
-					"mcr.microsoft.com/windows/servercore:ltsc2025": {
-						"sourceId": null,
-						"pin": "sha256:a43c2d41a3d6e940dec865731e2f5db5c3e03f705f5300ef0b5817d3e01ecfb1"
-					}
-				}
-			}
-		}
-	},
-	"f9c23b11933d28c1105d8984505ed1d216326c08ec777dd5bb8c1cb1c8e3f65f": {
-		"sourceId": "f9c23b11933d28c1105d8984505ed1d216326c08ec777dd5bb8c1cb1c8e3f65f",
-		"reproducibleGitChecksum": "0776e5ff1eeeef97732de47af6b4e597e454877ae93dcf9bd6fc0f6940625f45",
-		"entries": [
-			{
-				"GitRepo": "https://github.com/docker-library/pypy.git",
-				"GitFetch": "refs/heads/master",
-				"GitCommit": "15793f8d34c711ee7173fd7a157c4ceed484cc21",
-				"Directory": "3.12/windows/windowsservercore-ltsc2022",
-				"File": "Dockerfile",
-				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796310541
-			}
-		],
-		"arches": {
-			"windows-amd64": {
-				"tags": [
-					"pypy:3.12-8.1.1-windowsservercore-ltsc2022",
-					"pypy:3.12-8.1-windowsservercore-ltsc2022",
-					"pypy:3.12-8-windowsservercore-ltsc2022",
-					"pypy:3.12-windowsservercore-ltsc2022",
-					"pypy:3.12-8.1.1",
-					"pypy:3.12-8.1",
-					"pypy:3.12-8",
-					"pypy:3.12",
-					"pypy:3.12-8.1.1-windowsservercore",
-					"pypy:3.12-8.1-windowsservercore",
-					"pypy:3.12-8-windowsservercore",
-					"pypy:3.12-windowsservercore"
-				],
-				"archTags": [
-					"winamd64/pypy:3.12-8.1.1-windowsservercore-ltsc2022",
-					"winamd64/pypy:3.12-8.1-windowsservercore-ltsc2022",
-					"winamd64/pypy:3.12-8-windowsservercore-ltsc2022",
-					"winamd64/pypy:3.12-windowsservercore-ltsc2022",
-					"winamd64/pypy:3.12-8.1.1",
-					"winamd64/pypy:3.12-8.1",
-					"winamd64/pypy:3.12-8",
-					"winamd64/pypy:3.12",
-					"winamd64/pypy:3.12-8.1.1-windowsservercore",
-					"winamd64/pypy:3.12-8.1-windowsservercore",
-					"winamd64/pypy:3.12-8-windowsservercore",
-					"winamd64/pypy:3.12-windowsservercore"
-				],
-				"froms": [
-					"mcr.microsoft.com/windows/servercore:ltsc2022"
-				],
-				"lastStageFrom": "mcr.microsoft.com/windows/servercore:ltsc2022",
-				"platformString": "windows/amd64",
-				"platform": {
-					"architecture": "amd64",
-					"os": "windows"
-				},
-				"parents": {
-					"mcr.microsoft.com/windows/servercore:ltsc2022": {
-						"sourceId": null,
-						"pin": "sha256:f1a914079973258061ddbc95a9af579eab2ee252a6fddb254b1be5d769761acd"
-					}
-				}
-			}
-		}
-	},
-	"fe57be96541858126bab0698b7114786fe43ee31a3a98504184b0f5074cacca9": {
-		"sourceId": "fe57be96541858126bab0698b7114786fe43ee31a3a98504184b0f5074cacca9",
-		"reproducibleGitChecksum": "020325631a4e0b3dd377dcac4840b13f0ea83eee911701d4ff86597791269a24",
-		"entries": [
-			{
-				"GitRepo": "https://github.com/docker-library/pypy.git",
-				"GitFetch": "refs/heads/master",
-				"GitCommit": "2c7af8afc32830c7080986c6120a58c08cfc29ba",
-				"Directory": "3.11/trixie",
-				"File": "Dockerfile",
-				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1791969110
-			}
-		],
-		"arches": {
-			"amd64": {
-				"tags": [
-					"pypy:3.11-8.0.1-trixie",
-					"pypy:3.11-8.0-trixie",
-					"pypy:3.11-8-trixie",
-					"pypy:3.11-trixie",
-					"pypy:3-8.0.1-trixie",
-					"pypy:3-8.0-trixie",
-					"pypy:3-8-trixie",
-					"pypy:3-trixie",
-					"pypy:trixie",
-					"pypy:3.11-8.0.1",
-					"pypy:3.11-8.0",
-					"pypy:3.11-8",
-					"pypy:3.11",
-					"pypy:3-8.0.1",
-					"pypy:3-8.0",
-					"pypy:3-8",
-					"pypy:3",
-					"pypy:latest"
-				],
-				"archTags": [
-					"amd64/pypy:3.11-8.0.1-trixie",
-					"amd64/pypy:3.11-8.0-trixie",
-					"amd64/pypy:3.11-8-trixie",
-					"amd64/pypy:3.11-trixie",
-					"amd64/pypy:3-8.0.1-trixie",
-					"amd64/pypy:3-8.0-trixie",
+					"amd64/pypy:3-8.1.1-trixie",
+					"amd64/pypy:3-8.1-trixie",
 					"amd64/pypy:3-8-trixie",
 					"amd64/pypy:3-trixie",
 					"amd64/pypy:trixie",
-					"amd64/pypy:3.11-8.0.1",
-					"amd64/pypy:3.11-8.0",
-					"amd64/pypy:3.11-8",
-					"amd64/pypy:3.11",
-					"amd64/pypy:3-8.0.1",
-					"amd64/pypy:3-8.0",
+					"amd64/pypy:3.12-8.1.1",
+					"amd64/pypy:3.12-8.1",
+					"amd64/pypy:3.12-8",
+					"amd64/pypy:3.12",
+					"amd64/pypy:3-8.1.1",
+					"amd64/pypy:3-8.1",
 					"amd64/pypy:3-8",
 					"amd64/pypy:3",
 					"amd64/pypy:latest"
@@ -209570,41 +208978,41 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"pypy:3.11-8.0.1-trixie",
-					"pypy:3.11-8.0-trixie",
-					"pypy:3.11-8-trixie",
-					"pypy:3.11-trixie",
-					"pypy:3-8.0.1-trixie",
-					"pypy:3-8.0-trixie",
+					"pypy:3.12-8.1.1-trixie",
+					"pypy:3.12-8.1-trixie",
+					"pypy:3.12-8-trixie",
+					"pypy:3.12-trixie",
+					"pypy:3-8.1.1-trixie",
+					"pypy:3-8.1-trixie",
 					"pypy:3-8-trixie",
 					"pypy:3-trixie",
 					"pypy:trixie",
-					"pypy:3.11-8.0.1",
-					"pypy:3.11-8.0",
-					"pypy:3.11-8",
-					"pypy:3.11",
-					"pypy:3-8.0.1",
-					"pypy:3-8.0",
+					"pypy:3.12-8.1.1",
+					"pypy:3.12-8.1",
+					"pypy:3.12-8",
+					"pypy:3.12",
+					"pypy:3-8.1.1",
+					"pypy:3-8.1",
 					"pypy:3-8",
 					"pypy:3",
 					"pypy:latest"
 				],
 				"archTags": [
-					"arm64v8/pypy:3.11-8.0.1-trixie",
-					"arm64v8/pypy:3.11-8.0-trixie",
-					"arm64v8/pypy:3.11-8-trixie",
-					"arm64v8/pypy:3.11-trixie",
-					"arm64v8/pypy:3-8.0.1-trixie",
-					"arm64v8/pypy:3-8.0-trixie",
+					"arm64v8/pypy:3.12-8.1.1-trixie",
+					"arm64v8/pypy:3.12-8.1-trixie",
+					"arm64v8/pypy:3.12-8-trixie",
+					"arm64v8/pypy:3.12-trixie",
+					"arm64v8/pypy:3-8.1.1-trixie",
+					"arm64v8/pypy:3-8.1-trixie",
 					"arm64v8/pypy:3-8-trixie",
 					"arm64v8/pypy:3-trixie",
 					"arm64v8/pypy:trixie",
-					"arm64v8/pypy:3.11-8.0.1",
-					"arm64v8/pypy:3.11-8.0",
-					"arm64v8/pypy:3.11-8",
-					"arm64v8/pypy:3.11",
-					"arm64v8/pypy:3-8.0.1",
-					"arm64v8/pypy:3-8.0",
+					"arm64v8/pypy:3.12-8.1.1",
+					"arm64v8/pypy:3.12-8.1",
+					"arm64v8/pypy:3.12-8",
+					"arm64v8/pypy:3.12",
+					"arm64v8/pypy:3-8.1.1",
+					"arm64v8/pypy:3-8.1",
 					"arm64v8/pypy:3-8",
 					"arm64v8/pypy:3",
 					"arm64v8/pypy:latest"
@@ -209628,41 +209036,41 @@
 			},
 			"i386": {
 				"tags": [
-					"pypy:3.11-8.0.1-trixie",
-					"pypy:3.11-8.0-trixie",
-					"pypy:3.11-8-trixie",
-					"pypy:3.11-trixie",
-					"pypy:3-8.0.1-trixie",
-					"pypy:3-8.0-trixie",
+					"pypy:3.12-8.1.1-trixie",
+					"pypy:3.12-8.1-trixie",
+					"pypy:3.12-8-trixie",
+					"pypy:3.12-trixie",
+					"pypy:3-8.1.1-trixie",
+					"pypy:3-8.1-trixie",
 					"pypy:3-8-trixie",
 					"pypy:3-trixie",
 					"pypy:trixie",
-					"pypy:3.11-8.0.1",
-					"pypy:3.11-8.0",
-					"pypy:3.11-8",
-					"pypy:3.11",
-					"pypy:3-8.0.1",
-					"pypy:3-8.0",
+					"pypy:3.12-8.1.1",
+					"pypy:3.12-8.1",
+					"pypy:3.12-8",
+					"pypy:3.12",
+					"pypy:3-8.1.1",
+					"pypy:3-8.1",
 					"pypy:3-8",
 					"pypy:3",
 					"pypy:latest"
 				],
 				"archTags": [
-					"i386/pypy:3.11-8.0.1-trixie",
-					"i386/pypy:3.11-8.0-trixie",
-					"i386/pypy:3.11-8-trixie",
-					"i386/pypy:3.11-trixie",
-					"i386/pypy:3-8.0.1-trixie",
-					"i386/pypy:3-8.0-trixie",
+					"i386/pypy:3.12-8.1.1-trixie",
+					"i386/pypy:3.12-8.1-trixie",
+					"i386/pypy:3.12-8-trixie",
+					"i386/pypy:3.12-trixie",
+					"i386/pypy:3-8.1.1-trixie",
+					"i386/pypy:3-8.1-trixie",
 					"i386/pypy:3-8-trixie",
 					"i386/pypy:3-trixie",
 					"i386/pypy:trixie",
-					"i386/pypy:3.11-8.0.1",
-					"i386/pypy:3.11-8.0",
-					"i386/pypy:3.11-8",
-					"i386/pypy:3.11",
-					"i386/pypy:3-8.0.1",
-					"i386/pypy:3-8.0",
+					"i386/pypy:3.12-8.1.1",
+					"i386/pypy:3.12-8.1",
+					"i386/pypy:3.12-8",
+					"i386/pypy:3.12",
+					"i386/pypy:3-8.1.1",
+					"i386/pypy:3-8.1",
 					"i386/pypy:3-8",
 					"i386/pypy:3",
 					"i386/pypy:latest"
@@ -209685,58 +209093,58 @@
 			}
 		}
 	},
-	"a181488c52003f14fd6168a124dc44fb23058ac952ca8e3b5b4bac7a06594803": {
-		"sourceId": "a181488c52003f14fd6168a124dc44fb23058ac952ca8e3b5b4bac7a06594803",
-		"reproducibleGitChecksum": "23220dad0d9fc5e013a75efc2b86af4529b226e84f566c239a8ab54175957303",
+	"962453982fcf90bc94546bafb5181d76dc23a37a20acea1f930849cb04ab4653": {
+		"sourceId": "962453982fcf90bc94546bafb5181d76dc23a37a20acea1f930849cb04ab4653",
+		"reproducibleGitChecksum": "c014593537d7d8fbe2f2a07ac62f6ae8f5c224b65b9acc49b0a753a769c9125e",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/docker-library/pypy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "2c7af8afc32830c7080986c6120a58c08cfc29ba",
-				"Directory": "3.11/slim-trixie",
+				"GitCommit": "7f50f551e84015bc2c26560e651409828be43e20",
+				"Directory": "3.12/slim-trixie",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1791969110
+				"SOURCE_DATE_EPOCH": 1796504832
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"pypy:3.11-8.0.1-slim",
-					"pypy:3.11-8.0-slim",
-					"pypy:3.11-8-slim",
-					"pypy:3.11-slim",
-					"pypy:3-8.0.1-slim",
-					"pypy:3-8.0-slim",
+					"pypy:3.12-8.1.1-slim",
+					"pypy:3.12-8.1-slim",
+					"pypy:3.12-8-slim",
+					"pypy:3.12-slim",
+					"pypy:3-8.1.1-slim",
+					"pypy:3-8.1-slim",
 					"pypy:3-8-slim",
 					"pypy:3-slim",
 					"pypy:slim",
-					"pypy:3.11-8.0.1-slim-trixie",
-					"pypy:3.11-8.0-slim-trixie",
-					"pypy:3.11-8-slim-trixie",
-					"pypy:3.11-slim-trixie",
-					"pypy:3-8.0.1-slim-trixie",
-					"pypy:3-8.0-slim-trixie",
+					"pypy:3.12-8.1.1-slim-trixie",
+					"pypy:3.12-8.1-slim-trixie",
+					"pypy:3.12-8-slim-trixie",
+					"pypy:3.12-slim-trixie",
+					"pypy:3-8.1.1-slim-trixie",
+					"pypy:3-8.1-slim-trixie",
 					"pypy:3-8-slim-trixie",
 					"pypy:3-slim-trixie",
 					"pypy:slim-trixie"
 				],
 				"archTags": [
-					"amd64/pypy:3.11-8.0.1-slim",
-					"amd64/pypy:3.11-8.0-slim",
-					"amd64/pypy:3.11-8-slim",
-					"amd64/pypy:3.11-slim",
-					"amd64/pypy:3-8.0.1-slim",
-					"amd64/pypy:3-8.0-slim",
+					"amd64/pypy:3.12-8.1.1-slim",
+					"amd64/pypy:3.12-8.1-slim",
+					"amd64/pypy:3.12-8-slim",
+					"amd64/pypy:3.12-slim",
+					"amd64/pypy:3-8.1.1-slim",
+					"amd64/pypy:3-8.1-slim",
 					"amd64/pypy:3-8-slim",
 					"amd64/pypy:3-slim",
 					"amd64/pypy:slim",
-					"amd64/pypy:3.11-8.0.1-slim-trixie",
-					"amd64/pypy:3.11-8.0-slim-trixie",
-					"amd64/pypy:3.11-8-slim-trixie",
-					"amd64/pypy:3.11-slim-trixie",
-					"amd64/pypy:3-8.0.1-slim-trixie",
-					"amd64/pypy:3-8.0-slim-trixie",
+					"amd64/pypy:3.12-8.1.1-slim-trixie",
+					"amd64/pypy:3.12-8.1-slim-trixie",
+					"amd64/pypy:3.12-8-slim-trixie",
+					"amd64/pypy:3.12-slim-trixie",
+					"amd64/pypy:3-8.1.1-slim-trixie",
+					"amd64/pypy:3-8.1-slim-trixie",
 					"amd64/pypy:3-8-slim-trixie",
 					"amd64/pypy:3-slim-trixie",
 					"amd64/pypy:slim-trixie"
@@ -209759,41 +209167,41 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"pypy:3.11-8.0.1-slim",
-					"pypy:3.11-8.0-slim",
-					"pypy:3.11-8-slim",
-					"pypy:3.11-slim",
-					"pypy:3-8.0.1-slim",
-					"pypy:3-8.0-slim",
+					"pypy:3.12-8.1.1-slim",
+					"pypy:3.12-8.1-slim",
+					"pypy:3.12-8-slim",
+					"pypy:3.12-slim",
+					"pypy:3-8.1.1-slim",
+					"pypy:3-8.1-slim",
 					"pypy:3-8-slim",
 					"pypy:3-slim",
 					"pypy:slim",
-					"pypy:3.11-8.0.1-slim-trixie",
-					"pypy:3.11-8.0-slim-trixie",
-					"pypy:3.11-8-slim-trixie",
-					"pypy:3.11-slim-trixie",
-					"pypy:3-8.0.1-slim-trixie",
-					"pypy:3-8.0-slim-trixie",
+					"pypy:3.12-8.1.1-slim-trixie",
+					"pypy:3.12-8.1-slim-trixie",
+					"pypy:3.12-8-slim-trixie",
+					"pypy:3.12-slim-trixie",
+					"pypy:3-8.1.1-slim-trixie",
+					"pypy:3-8.1-slim-trixie",
 					"pypy:3-8-slim-trixie",
 					"pypy:3-slim-trixie",
 					"pypy:slim-trixie"
 				],
 				"archTags": [
-					"arm64v8/pypy:3.11-8.0.1-slim",
-					"arm64v8/pypy:3.11-8.0-slim",
-					"arm64v8/pypy:3.11-8-slim",
-					"arm64v8/pypy:3.11-slim",
-					"arm64v8/pypy:3-8.0.1-slim",
-					"arm64v8/pypy:3-8.0-slim",
+					"arm64v8/pypy:3.12-8.1.1-slim",
+					"arm64v8/pypy:3.12-8.1-slim",
+					"arm64v8/pypy:3.12-8-slim",
+					"arm64v8/pypy:3.12-slim",
+					"arm64v8/pypy:3-8.1.1-slim",
+					"arm64v8/pypy:3-8.1-slim",
 					"arm64v8/pypy:3-8-slim",
 					"arm64v8/pypy:3-slim",
 					"arm64v8/pypy:slim",
-					"arm64v8/pypy:3.11-8.0.1-slim-trixie",
-					"arm64v8/pypy:3.11-8.0-slim-trixie",
-					"arm64v8/pypy:3.11-8-slim-trixie",
-					"arm64v8/pypy:3.11-slim-trixie",
-					"arm64v8/pypy:3-8.0.1-slim-trixie",
-					"arm64v8/pypy:3-8.0-slim-trixie",
+					"arm64v8/pypy:3.12-8.1.1-slim-trixie",
+					"arm64v8/pypy:3.12-8.1-slim-trixie",
+					"arm64v8/pypy:3.12-8-slim-trixie",
+					"arm64v8/pypy:3.12-slim-trixie",
+					"arm64v8/pypy:3-8.1.1-slim-trixie",
+					"arm64v8/pypy:3-8.1-slim-trixie",
 					"arm64v8/pypy:3-8-slim-trixie",
 					"arm64v8/pypy:3-slim-trixie",
 					"arm64v8/pypy:slim-trixie"
@@ -209817,41 +209225,41 @@
 			},
 			"i386": {
 				"tags": [
-					"pypy:3.11-8.0.1-slim",
-					"pypy:3.11-8.0-slim",
-					"pypy:3.11-8-slim",
-					"pypy:3.11-slim",
-					"pypy:3-8.0.1-slim",
-					"pypy:3-8.0-slim",
+					"pypy:3.12-8.1.1-slim",
+					"pypy:3.12-8.1-slim",
+					"pypy:3.12-8-slim",
+					"pypy:3.12-slim",
+					"pypy:3-8.1.1-slim",
+					"pypy:3-8.1-slim",
 					"pypy:3-8-slim",
 					"pypy:3-slim",
 					"pypy:slim",
-					"pypy:3.11-8.0.1-slim-trixie",
-					"pypy:3.11-8.0-slim-trixie",
-					"pypy:3.11-8-slim-trixie",
-					"pypy:3.11-slim-trixie",
-					"pypy:3-8.0.1-slim-trixie",
-					"pypy:3-8.0-slim-trixie",
+					"pypy:3.12-8.1.1-slim-trixie",
+					"pypy:3.12-8.1-slim-trixie",
+					"pypy:3.12-8-slim-trixie",
+					"pypy:3.12-slim-trixie",
+					"pypy:3-8.1.1-slim-trixie",
+					"pypy:3-8.1-slim-trixie",
 					"pypy:3-8-slim-trixie",
 					"pypy:3-slim-trixie",
 					"pypy:slim-trixie"
 				],
 				"archTags": [
-					"i386/pypy:3.11-8.0.1-slim",
-					"i386/pypy:3.11-8.0-slim",
-					"i386/pypy:3.11-8-slim",
-					"i386/pypy:3.11-slim",
-					"i386/pypy:3-8.0.1-slim",
-					"i386/pypy:3-8.0-slim",
+					"i386/pypy:3.12-8.1.1-slim",
+					"i386/pypy:3.12-8.1-slim",
+					"i386/pypy:3.12-8-slim",
+					"i386/pypy:3.12-slim",
+					"i386/pypy:3-8.1.1-slim",
+					"i386/pypy:3-8.1-slim",
 					"i386/pypy:3-8-slim",
 					"i386/pypy:3-slim",
 					"i386/pypy:slim",
-					"i386/pypy:3.11-8.0.1-slim-trixie",
-					"i386/pypy:3.11-8.0-slim-trixie",
-					"i386/pypy:3.11-8-slim-trixie",
-					"i386/pypy:3.11-slim-trixie",
-					"i386/pypy:3-8.0.1-slim-trixie",
-					"i386/pypy:3-8.0-slim-trixie",
+					"i386/pypy:3.12-8.1.1-slim-trixie",
+					"i386/pypy:3.12-8.1-slim-trixie",
+					"i386/pypy:3.12-8-slim-trixie",
+					"i386/pypy:3.12-slim-trixie",
+					"i386/pypy:3-8.1.1-slim-trixie",
+					"i386/pypy:3-8.1-slim-trixie",
 					"i386/pypy:3-8-slim-trixie",
 					"i386/pypy:3-slim-trixie",
 					"i386/pypy:slim-trixie"
@@ -209874,40 +209282,40 @@
 			}
 		}
 	},
-	"c445b4ad4403dcb2f128ea73572f9061ec29aabb0c9f8b03319984c1f96b99cf": {
-		"sourceId": "c445b4ad4403dcb2f128ea73572f9061ec29aabb0c9f8b03319984c1f96b99cf",
-		"reproducibleGitChecksum": "43f3260d764c7c0bcc08c1fd84dfef66d4ff00f160d8b3281c22560b0c697c1d",
+	"18c0640052bbb25c4b0fe5b72a3fc39070980201c294e6d9e5b7bddcca00289c": {
+		"sourceId": "18c0640052bbb25c4b0fe5b72a3fc39070980201c294e6d9e5b7bddcca00289c",
+		"reproducibleGitChecksum": "64b998f9f0b59f6f7b877141dc53561b7ed3d9424c0e116af94580e6fbe562e1",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/docker-library/pypy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "2c7af8afc32830c7080986c6120a58c08cfc29ba",
-				"Directory": "3.11/bookworm",
+				"GitCommit": "7f50f551e84015bc2c26560e651409828be43e20",
+				"Directory": "3.12/bookworm",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1791969110
+				"SOURCE_DATE_EPOCH": 1796504832
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"pypy:3.11-8.0.1-bookworm",
-					"pypy:3.11-8.0-bookworm",
-					"pypy:3.11-8-bookworm",
-					"pypy:3.11-bookworm",
-					"pypy:3-8.0.1-bookworm",
-					"pypy:3-8.0-bookworm",
+					"pypy:3.12-8.1.1-bookworm",
+					"pypy:3.12-8.1-bookworm",
+					"pypy:3.12-8-bookworm",
+					"pypy:3.12-bookworm",
+					"pypy:3-8.1.1-bookworm",
+					"pypy:3-8.1-bookworm",
 					"pypy:3-8-bookworm",
 					"pypy:3-bookworm",
 					"pypy:bookworm"
 				],
 				"archTags": [
-					"amd64/pypy:3.11-8.0.1-bookworm",
-					"amd64/pypy:3.11-8.0-bookworm",
-					"amd64/pypy:3.11-8-bookworm",
-					"amd64/pypy:3.11-bookworm",
-					"amd64/pypy:3-8.0.1-bookworm",
-					"amd64/pypy:3-8.0-bookworm",
+					"amd64/pypy:3.12-8.1.1-bookworm",
+					"amd64/pypy:3.12-8.1-bookworm",
+					"amd64/pypy:3.12-8-bookworm",
+					"amd64/pypy:3.12-bookworm",
+					"amd64/pypy:3-8.1.1-bookworm",
+					"amd64/pypy:3-8.1-bookworm",
 					"amd64/pypy:3-8-bookworm",
 					"amd64/pypy:3-bookworm",
 					"amd64/pypy:bookworm"
@@ -209930,23 +209338,23 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"pypy:3.11-8.0.1-bookworm",
-					"pypy:3.11-8.0-bookworm",
-					"pypy:3.11-8-bookworm",
-					"pypy:3.11-bookworm",
-					"pypy:3-8.0.1-bookworm",
-					"pypy:3-8.0-bookworm",
+					"pypy:3.12-8.1.1-bookworm",
+					"pypy:3.12-8.1-bookworm",
+					"pypy:3.12-8-bookworm",
+					"pypy:3.12-bookworm",
+					"pypy:3-8.1.1-bookworm",
+					"pypy:3-8.1-bookworm",
 					"pypy:3-8-bookworm",
 					"pypy:3-bookworm",
 					"pypy:bookworm"
 				],
 				"archTags": [
-					"arm64v8/pypy:3.11-8.0.1-bookworm",
-					"arm64v8/pypy:3.11-8.0-bookworm",
-					"arm64v8/pypy:3.11-8-bookworm",
-					"arm64v8/pypy:3.11-bookworm",
-					"arm64v8/pypy:3-8.0.1-bookworm",
-					"arm64v8/pypy:3-8.0-bookworm",
+					"arm64v8/pypy:3.12-8.1.1-bookworm",
+					"arm64v8/pypy:3.12-8.1-bookworm",
+					"arm64v8/pypy:3.12-8-bookworm",
+					"arm64v8/pypy:3.12-bookworm",
+					"arm64v8/pypy:3-8.1.1-bookworm",
+					"arm64v8/pypy:3-8.1-bookworm",
 					"arm64v8/pypy:3-8-bookworm",
 					"arm64v8/pypy:3-bookworm",
 					"arm64v8/pypy:bookworm"
@@ -209970,23 +209378,23 @@
 			},
 			"i386": {
 				"tags": [
-					"pypy:3.11-8.0.1-bookworm",
-					"pypy:3.11-8.0-bookworm",
-					"pypy:3.11-8-bookworm",
-					"pypy:3.11-bookworm",
-					"pypy:3-8.0.1-bookworm",
-					"pypy:3-8.0-bookworm",
+					"pypy:3.12-8.1.1-bookworm",
+					"pypy:3.12-8.1-bookworm",
+					"pypy:3.12-8-bookworm",
+					"pypy:3.12-bookworm",
+					"pypy:3-8.1.1-bookworm",
+					"pypy:3-8.1-bookworm",
 					"pypy:3-8-bookworm",
 					"pypy:3-bookworm",
 					"pypy:bookworm"
 				],
 				"archTags": [
-					"i386/pypy:3.11-8.0.1-bookworm",
-					"i386/pypy:3.11-8.0-bookworm",
-					"i386/pypy:3.11-8-bookworm",
-					"i386/pypy:3.11-bookworm",
-					"i386/pypy:3-8.0.1-bookworm",
-					"i386/pypy:3-8.0-bookworm",
+					"i386/pypy:3.12-8.1.1-bookworm",
+					"i386/pypy:3.12-8.1-bookworm",
+					"i386/pypy:3.12-8-bookworm",
+					"i386/pypy:3.12-bookworm",
+					"i386/pypy:3-8.1.1-bookworm",
+					"i386/pypy:3-8.1-bookworm",
 					"i386/pypy:3-8-bookworm",
 					"i386/pypy:3-bookworm",
 					"i386/pypy:bookworm"
@@ -210009,40 +209417,40 @@
 			}
 		}
 	},
-	"627dd75f9ac80b1b1e946ea347f8ba0aa9b8ebafa9c6464b305da98d9d2ca83f": {
-		"sourceId": "627dd75f9ac80b1b1e946ea347f8ba0aa9b8ebafa9c6464b305da98d9d2ca83f",
-		"reproducibleGitChecksum": "22b64ff9b3cab04af5b4f2551b9b031719a89298fdadbb0b86e0829a1be535c1",
+	"cf9d4e9b7ab24ce50cd1b3002c9f0bd7e6185bb463232ecf9ba40f404d80dfeb": {
+		"sourceId": "cf9d4e9b7ab24ce50cd1b3002c9f0bd7e6185bb463232ecf9ba40f404d80dfeb",
+		"reproducibleGitChecksum": "ba7295442c929bfcb90f14a7f743c9f727ca295d307d716d698ff63631b74d64",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/docker-library/pypy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "2c7af8afc32830c7080986c6120a58c08cfc29ba",
-				"Directory": "3.11/slim-bookworm",
+				"GitCommit": "7f50f551e84015bc2c26560e651409828be43e20",
+				"Directory": "3.12/slim-bookworm",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1791969110
+				"SOURCE_DATE_EPOCH": 1796504832
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"pypy:3.11-8.0.1-slim-bookworm",
-					"pypy:3.11-8.0-slim-bookworm",
-					"pypy:3.11-8-slim-bookworm",
-					"pypy:3.11-slim-bookworm",
-					"pypy:3-8.0.1-slim-bookworm",
-					"pypy:3-8.0-slim-bookworm",
+					"pypy:3.12-8.1.1-slim-bookworm",
+					"pypy:3.12-8.1-slim-bookworm",
+					"pypy:3.12-8-slim-bookworm",
+					"pypy:3.12-slim-bookworm",
+					"pypy:3-8.1.1-slim-bookworm",
+					"pypy:3-8.1-slim-bookworm",
 					"pypy:3-8-slim-bookworm",
 					"pypy:3-slim-bookworm",
 					"pypy:slim-bookworm"
 				],
 				"archTags": [
-					"amd64/pypy:3.11-8.0.1-slim-bookworm",
-					"amd64/pypy:3.11-8.0-slim-bookworm",
-					"amd64/pypy:3.11-8-slim-bookworm",
-					"amd64/pypy:3.11-slim-bookworm",
-					"amd64/pypy:3-8.0.1-slim-bookworm",
-					"amd64/pypy:3-8.0-slim-bookworm",
+					"amd64/pypy:3.12-8.1.1-slim-bookworm",
+					"amd64/pypy:3.12-8.1-slim-bookworm",
+					"amd64/pypy:3.12-8-slim-bookworm",
+					"amd64/pypy:3.12-slim-bookworm",
+					"amd64/pypy:3-8.1.1-slim-bookworm",
+					"amd64/pypy:3-8.1-slim-bookworm",
 					"amd64/pypy:3-8-slim-bookworm",
 					"amd64/pypy:3-slim-bookworm",
 					"amd64/pypy:slim-bookworm"
@@ -210065,23 +209473,23 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"pypy:3.11-8.0.1-slim-bookworm",
-					"pypy:3.11-8.0-slim-bookworm",
-					"pypy:3.11-8-slim-bookworm",
-					"pypy:3.11-slim-bookworm",
-					"pypy:3-8.0.1-slim-bookworm",
-					"pypy:3-8.0-slim-bookworm",
+					"pypy:3.12-8.1.1-slim-bookworm",
+					"pypy:3.12-8.1-slim-bookworm",
+					"pypy:3.12-8-slim-bookworm",
+					"pypy:3.12-slim-bookworm",
+					"pypy:3-8.1.1-slim-bookworm",
+					"pypy:3-8.1-slim-bookworm",
 					"pypy:3-8-slim-bookworm",
 					"pypy:3-slim-bookworm",
 					"pypy:slim-bookworm"
 				],
 				"archTags": [
-					"arm64v8/pypy:3.11-8.0.1-slim-bookworm",
-					"arm64v8/pypy:3.11-8.0-slim-bookworm",
-					"arm64v8/pypy:3.11-8-slim-bookworm",
-					"arm64v8/pypy:3.11-slim-bookworm",
-					"arm64v8/pypy:3-8.0.1-slim-bookworm",
-					"arm64v8/pypy:3-8.0-slim-bookworm",
+					"arm64v8/pypy:3.12-8.1.1-slim-bookworm",
+					"arm64v8/pypy:3.12-8.1-slim-bookworm",
+					"arm64v8/pypy:3.12-8-slim-bookworm",
+					"arm64v8/pypy:3.12-slim-bookworm",
+					"arm64v8/pypy:3-8.1.1-slim-bookworm",
+					"arm64v8/pypy:3-8.1-slim-bookworm",
 					"arm64v8/pypy:3-8-slim-bookworm",
 					"arm64v8/pypy:3-slim-bookworm",
 					"arm64v8/pypy:slim-bookworm"
@@ -210105,23 +209513,23 @@
 			},
 			"i386": {
 				"tags": [
-					"pypy:3.11-8.0.1-slim-bookworm",
-					"pypy:3.11-8.0-slim-bookworm",
-					"pypy:3.11-8-slim-bookworm",
-					"pypy:3.11-slim-bookworm",
-					"pypy:3-8.0.1-slim-bookworm",
-					"pypy:3-8.0-slim-bookworm",
+					"pypy:3.12-8.1.1-slim-bookworm",
+					"pypy:3.12-8.1-slim-bookworm",
+					"pypy:3.12-8-slim-bookworm",
+					"pypy:3.12-slim-bookworm",
+					"pypy:3-8.1.1-slim-bookworm",
+					"pypy:3-8.1-slim-bookworm",
 					"pypy:3-8-slim-bookworm",
 					"pypy:3-slim-bookworm",
 					"pypy:slim-bookworm"
 				],
 				"archTags": [
-					"i386/pypy:3.11-8.0.1-slim-bookworm",
-					"i386/pypy:3.11-8.0-slim-bookworm",
-					"i386/pypy:3.11-8-slim-bookworm",
-					"i386/pypy:3.11-slim-bookworm",
-					"i386/pypy:3-8.0.1-slim-bookworm",
-					"i386/pypy:3-8.0-slim-bookworm",
+					"i386/pypy:3.12-8.1.1-slim-bookworm",
+					"i386/pypy:3.12-8.1-slim-bookworm",
+					"i386/pypy:3.12-8-slim-bookworm",
+					"i386/pypy:3.12-slim-bookworm",
+					"i386/pypy:3-8.1.1-slim-bookworm",
+					"i386/pypy:3-8.1-slim-bookworm",
 					"i386/pypy:3-8-slim-bookworm",
 					"i386/pypy:3-slim-bookworm",
 					"i386/pypy:slim-bookworm"
@@ -210144,76 +209552,76 @@
 			}
 		}
 	},
-	"93b1e04989b8f8bf84cf5da255c3045e28b6e3bdbf4ef3576bbf583c20953757": {
-		"sourceId": "93b1e04989b8f8bf84cf5da255c3045e28b6e3bdbf4ef3576bbf583c20953757",
-		"reproducibleGitChecksum": "10d687b99ca76ef3b1cdc4c309e71ce0cea92ec495b04a2a752d3c38c187ab9c",
+	"7899c90a231b864cec4cf2af7ee93241098c151675e4b482333aaae131f07a6f": {
+		"sourceId": "7899c90a231b864cec4cf2af7ee93241098c151675e4b482333aaae131f07a6f",
+		"reproducibleGitChecksum": "74e16cacbac460400bdffe64de9276bc08cc1131b70f477b3077496409d6b9a5",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/docker-library/pypy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "2c7af8afc32830c7080986c6120a58c08cfc29ba",
-				"Directory": "3.11/windows/windowsservercore-ltsc2025",
+				"GitCommit": "7f50f551e84015bc2c26560e651409828be43e20",
+				"Directory": "3.12/windows/windowsservercore-ltsc2025",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1791969110
+				"SOURCE_DATE_EPOCH": 1796504832
 			}
 		],
 		"arches": {
 			"windows-amd64": {
 				"tags": [
-					"pypy:3.11-8.0.1-windowsservercore-ltsc2025",
-					"pypy:3.11-8.0-windowsservercore-ltsc2025",
-					"pypy:3.11-8-windowsservercore-ltsc2025",
-					"pypy:3.11-windowsservercore-ltsc2025",
-					"pypy:3-8.0.1-windowsservercore-ltsc2025",
-					"pypy:3-8.0-windowsservercore-ltsc2025",
+					"pypy:3.12-8.1.1-windowsservercore-ltsc2025",
+					"pypy:3.12-8.1-windowsservercore-ltsc2025",
+					"pypy:3.12-8-windowsservercore-ltsc2025",
+					"pypy:3.12-windowsservercore-ltsc2025",
+					"pypy:3-8.1.1-windowsservercore-ltsc2025",
+					"pypy:3-8.1-windowsservercore-ltsc2025",
 					"pypy:3-8-windowsservercore-ltsc2025",
 					"pypy:3-windowsservercore-ltsc2025",
 					"pypy:windowsservercore-ltsc2025",
-					"pypy:3.11-8.0.1",
-					"pypy:3.11-8.0",
-					"pypy:3.11-8",
-					"pypy:3.11",
-					"pypy:3-8.0.1",
-					"pypy:3-8.0",
+					"pypy:3.12-8.1.1",
+					"pypy:3.12-8.1",
+					"pypy:3.12-8",
+					"pypy:3.12",
+					"pypy:3-8.1.1",
+					"pypy:3-8.1",
 					"pypy:3-8",
 					"pypy:3",
 					"pypy:latest",
-					"pypy:3.11-8.0.1-windowsservercore",
-					"pypy:3.11-8.0-windowsservercore",
-					"pypy:3.11-8-windowsservercore",
-					"pypy:3.11-windowsservercore",
-					"pypy:3-8.0.1-windowsservercore",
-					"pypy:3-8.0-windowsservercore",
+					"pypy:3.12-8.1.1-windowsservercore",
+					"pypy:3.12-8.1-windowsservercore",
+					"pypy:3.12-8-windowsservercore",
+					"pypy:3.12-windowsservercore",
+					"pypy:3-8.1.1-windowsservercore",
+					"pypy:3-8.1-windowsservercore",
 					"pypy:3-8-windowsservercore",
 					"pypy:3-windowsservercore",
 					"pypy:windowsservercore"
 				],
 				"archTags": [
-					"winamd64/pypy:3.11-8.0.1-windowsservercore-ltsc2025",
-					"winamd64/pypy:3.11-8.0-windowsservercore-ltsc2025",
-					"winamd64/pypy:3.11-8-windowsservercore-ltsc2025",
-					"winamd64/pypy:3.11-windowsservercore-ltsc2025",
-					"winamd64/pypy:3-8.0.1-windowsservercore-ltsc2025",
-					"winamd64/pypy:3-8.0-windowsservercore-ltsc2025",
+					"winamd64/pypy:3.12-8.1.1-windowsservercore-ltsc2025",
+					"winamd64/pypy:3.12-8.1-windowsservercore-ltsc2025",
+					"winamd64/pypy:3.12-8-windowsservercore-ltsc2025",
+					"winamd64/pypy:3.12-windowsservercore-ltsc2025",
+					"winamd64/pypy:3-8.1.1-windowsservercore-ltsc2025",
+					"winamd64/pypy:3-8.1-windowsservercore-ltsc2025",
 					"winamd64/pypy:3-8-windowsservercore-ltsc2025",
 					"winamd64/pypy:3-windowsservercore-ltsc2025",
 					"winamd64/pypy:windowsservercore-ltsc2025",
-					"winamd64/pypy:3.11-8.0.1",
-					"winamd64/pypy:3.11-8.0",
-					"winamd64/pypy:3.11-8",
-					"winamd64/pypy:3.11",
-					"winamd64/pypy:3-8.0.1",
-					"winamd64/pypy:3-8.0",
+					"winamd64/pypy:3.12-8.1.1",
+					"winamd64/pypy:3.12-8.1",
+					"winamd64/pypy:3.12-8",
+					"winamd64/pypy:3.12",
+					"winamd64/pypy:3-8.1.1",
+					"winamd64/pypy:3-8.1",
 					"winamd64/pypy:3-8",
 					"winamd64/pypy:3",
 					"winamd64/pypy:latest",
-					"winamd64/pypy:3.11-8.0.1-windowsservercore",
-					"winamd64/pypy:3.11-8.0-windowsservercore",
-					"winamd64/pypy:3.11-8-windowsservercore",
-					"winamd64/pypy:3.11-windowsservercore",
-					"winamd64/pypy:3-8.0.1-windowsservercore",
-					"winamd64/pypy:3-8.0-windowsservercore",
+					"winamd64/pypy:3.12-8.1.1-windowsservercore",
+					"winamd64/pypy:3.12-8.1-windowsservercore",
+					"winamd64/pypy:3.12-8-windowsservercore",
+					"winamd64/pypy:3.12-windowsservercore",
+					"winamd64/pypy:3-8.1.1-windowsservercore",
+					"winamd64/pypy:3-8.1-windowsservercore",
 					"winamd64/pypy:3-8-windowsservercore",
 					"winamd64/pypy:3-windowsservercore",
 					"winamd64/pypy:windowsservercore"
@@ -210236,76 +209644,76 @@
 			}
 		}
 	},
-	"e590c986155c95d01cd1434c0ca3f68891ddd22aa279ce65d4e4af6c40af7988": {
-		"sourceId": "e590c986155c95d01cd1434c0ca3f68891ddd22aa279ce65d4e4af6c40af7988",
-		"reproducibleGitChecksum": "98e6eebcd5f3e236f6dc884995c8800273b128f9c51777f5c685f5c1ed36c0ae",
+	"ee268798ef56f13d93d0e2b2666bd2b4398cd338412cb9df9a5ddb92550d42dd": {
+		"sourceId": "ee268798ef56f13d93d0e2b2666bd2b4398cd338412cb9df9a5ddb92550d42dd",
+		"reproducibleGitChecksum": "24c91a6567bcf3677a7a1ab52d92cb6033a9e474b6229216ebe090b310644b0d",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/docker-library/pypy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "2c7af8afc32830c7080986c6120a58c08cfc29ba",
-				"Directory": "3.11/windows/windowsservercore-ltsc2022",
+				"GitCommit": "7f50f551e84015bc2c26560e651409828be43e20",
+				"Directory": "3.12/windows/windowsservercore-ltsc2022",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1791969110
+				"SOURCE_DATE_EPOCH": 1796504832
 			}
 		],
 		"arches": {
 			"windows-amd64": {
 				"tags": [
-					"pypy:3.11-8.0.1-windowsservercore-ltsc2022",
-					"pypy:3.11-8.0-windowsservercore-ltsc2022",
-					"pypy:3.11-8-windowsservercore-ltsc2022",
-					"pypy:3.11-windowsservercore-ltsc2022",
-					"pypy:3-8.0.1-windowsservercore-ltsc2022",
-					"pypy:3-8.0-windowsservercore-ltsc2022",
+					"pypy:3.12-8.1.1-windowsservercore-ltsc2022",
+					"pypy:3.12-8.1-windowsservercore-ltsc2022",
+					"pypy:3.12-8-windowsservercore-ltsc2022",
+					"pypy:3.12-windowsservercore-ltsc2022",
+					"pypy:3-8.1.1-windowsservercore-ltsc2022",
+					"pypy:3-8.1-windowsservercore-ltsc2022",
 					"pypy:3-8-windowsservercore-ltsc2022",
 					"pypy:3-windowsservercore-ltsc2022",
 					"pypy:windowsservercore-ltsc2022",
-					"pypy:3.11-8.0.1",
-					"pypy:3.11-8.0",
-					"pypy:3.11-8",
-					"pypy:3.11",
-					"pypy:3-8.0.1",
-					"pypy:3-8.0",
+					"pypy:3.12-8.1.1",
+					"pypy:3.12-8.1",
+					"pypy:3.12-8",
+					"pypy:3.12",
+					"pypy:3-8.1.1",
+					"pypy:3-8.1",
 					"pypy:3-8",
 					"pypy:3",
 					"pypy:latest",
-					"pypy:3.11-8.0.1-windowsservercore",
-					"pypy:3.11-8.0-windowsservercore",
-					"pypy:3.11-8-windowsservercore",
-					"pypy:3.11-windowsservercore",
-					"pypy:3-8.0.1-windowsservercore",
-					"pypy:3-8.0-windowsservercore",
+					"pypy:3.12-8.1.1-windowsservercore",
+					"pypy:3.12-8.1-windowsservercore",
+					"pypy:3.12-8-windowsservercore",
+					"pypy:3.12-windowsservercore",
+					"pypy:3-8.1.1-windowsservercore",
+					"pypy:3-8.1-windowsservercore",
 					"pypy:3-8-windowsservercore",
 					"pypy:3-windowsservercore",
 					"pypy:windowsservercore"
 				],
 				"archTags": [
-					"winamd64/pypy:3.11-8.0.1-windowsservercore-ltsc2022",
-					"winamd64/pypy:3.11-8.0-windowsservercore-ltsc2022",
-					"winamd64/pypy:3.11-8-windowsservercore-ltsc2022",
-					"winamd64/pypy:3.11-windowsservercore-ltsc2022",
-					"winamd64/pypy:3-8.0.1-windowsservercore-ltsc2022",
-					"winamd64/pypy:3-8.0-windowsservercore-ltsc2022",
+					"winamd64/pypy:3.12-8.1.1-windowsservercore-ltsc2022",
+					"winamd64/pypy:3.12-8.1-windowsservercore-ltsc2022",
+					"winamd64/pypy:3.12-8-windowsservercore-ltsc2022",
+					"winamd64/pypy:3.12-windowsservercore-ltsc2022",
+					"winamd64/pypy:3-8.1.1-windowsservercore-ltsc2022",
+					"winamd64/pypy:3-8.1-windowsservercore-ltsc2022",
 					"winamd64/pypy:3-8-windowsservercore-ltsc2022",
 					"winamd64/pypy:3-windowsservercore-ltsc2022",
 					"winamd64/pypy:windowsservercore-ltsc2022",
-					"winamd64/pypy:3.11-8.0.1",
-					"winamd64/pypy:3.11-8.0",
-					"winamd64/pypy:3.11-8",
-					"winamd64/pypy:3.11",
-					"winamd64/pypy:3-8.0.1",
-					"winamd64/pypy:3-8.0",
+					"winamd64/pypy:3.12-8.1.1",
+					"winamd64/pypy:3.12-8.1",
+					"winamd64/pypy:3.12-8",
+					"winamd64/pypy:3.12",
+					"winamd64/pypy:3-8.1.1",
+					"winamd64/pypy:3-8.1",
 					"winamd64/pypy:3-8",
 					"winamd64/pypy:3",
 					"winamd64/pypy:latest",
-					"winamd64/pypy:3.11-8.0.1-windowsservercore",
-					"winamd64/pypy:3.11-8.0-windowsservercore",
-					"winamd64/pypy:3.11-8-windowsservercore",
-					"winamd64/pypy:3.11-windowsservercore",
-					"winamd64/pypy:3-8.0.1-windowsservercore",
-					"winamd64/pypy:3-8.0-windowsservercore",
+					"winamd64/pypy:3.12-8.1.1-windowsservercore",
+					"winamd64/pypy:3.12-8.1-windowsservercore",
+					"winamd64/pypy:3.12-8-windowsservercore",
+					"winamd64/pypy:3.12-windowsservercore",
+					"winamd64/pypy:3-8.1.1-windowsservercore",
+					"winamd64/pypy:3-8.1-windowsservercore",
 					"winamd64/pypy:3-8-windowsservercore",
 					"winamd64/pypy:3-windowsservercore",
 					"winamd64/pypy:windowsservercore"
@@ -295260,7 +294668,7 @@
 				},
 				"parents": {
 					"pypy:3.12-slim-trixie": {
-						"sourceId": "7fef55a067d0a2bea3030073972f3c2c7eab738dcf26d12bb6f86553a34d6e02",
+						"sourceId": "962453982fcf90bc94546bafb5181d76dc23a37a20acea1f930849cb04ab4653",
 						"pin": null
 					}
 				}
@@ -295298,7 +294706,7 @@
 				},
 				"parents": {
 					"pypy:3.12-slim-trixie": {
-						"sourceId": "7fef55a067d0a2bea3030073972f3c2c7eab738dcf26d12bb6f86553a34d6e02",
+						"sourceId": "962453982fcf90bc94546bafb5181d76dc23a37a20acea1f930849cb04ab4653",
 						"pin": null
 					}
 				}
@@ -295335,7 +294743,7 @@
 				},
 				"parents": {
 					"pypy:3.12-slim-trixie": {
-						"sourceId": "7fef55a067d0a2bea3030073972f3c2c7eab738dcf26d12bb6f86553a34d6e02",
+						"sourceId": "962453982fcf90bc94546bafb5181d76dc23a37a20acea1f930849cb04ab4653",
 						"pin": null
 					}
 				}
@@ -295381,7 +294789,7 @@
 				},
 				"parents": {
 					"pypy:3.12-slim-bookworm": {
-						"sourceId": "34871ee5b25d1fbb3c75bd500b9a79233ba3c2b893b984d76e67d63fd1110497",
+						"sourceId": "cf9d4e9b7ab24ce50cd1b3002c9f0bd7e6185bb463232ecf9ba40f404d80dfeb",
 						"pin": null
 					}
 				}
@@ -295411,7 +294819,7 @@
 				},
 				"parents": {
 					"pypy:3.12-slim-bookworm": {
-						"sourceId": "34871ee5b25d1fbb3c75bd500b9a79233ba3c2b893b984d76e67d63fd1110497",
+						"sourceId": "cf9d4e9b7ab24ce50cd1b3002c9f0bd7e6185bb463232ecf9ba40f404d80dfeb",
 						"pin": null
 					}
 				}
@@ -295440,7 +294848,7 @@
 				},
 				"parents": {
 					"pypy:3.12-slim-bookworm": {
-						"sourceId": "34871ee5b25d1fbb3c75bd500b9a79233ba3c2b893b984d76e67d63fd1110497",
+						"sourceId": "cf9d4e9b7ab24ce50cd1b3002c9f0bd7e6185bb463232ecf9ba40f404d80dfeb",
 						"pin": null
 					}
 				}
@@ -295502,7 +294910,7 @@
 				},
 				"parents": {
 					"pypy:3.12-windowsservercore-ltsc2025": {
-						"sourceId": "f66d6c2e2dd20787c62ddce923def6d3dc92dd959dbfc32b296d7f83af3361f2",
+						"sourceId": "7899c90a231b864cec4cf2af7ee93241098c151675e4b482333aaae131f07a6f",
 						"pin": null
 					}
 				}
@@ -295564,7 +294972,7 @@
 				},
 				"parents": {
 					"pypy:3.12-windowsservercore-ltsc2022": {
-						"sourceId": "f9c23b11933d28c1105d8984505ed1d216326c08ec777dd5bb8c1cb1c8e3f65f",
+						"sourceId": "ee268798ef56f13d93d0e2b2666bd2b4398cd338412cb9df9a5ddb92550d42dd",
 						"pin": null
 					}
 				}
@@ -295634,7 +295042,7 @@
 				},
 				"parents": {
 					"pypy:3.11-slim-trixie": {
-						"sourceId": "a181488c52003f14fd6168a124dc44fb23058ac952ca8e3b5b4bac7a06594803",
+						"sourceId": null,
 						"pin": null
 					}
 				}
@@ -295688,7 +295096,7 @@
 				},
 				"parents": {
 					"pypy:3.11-slim-trixie": {
-						"sourceId": "a181488c52003f14fd6168a124dc44fb23058ac952ca8e3b5b4bac7a06594803",
+						"sourceId": null,
 						"pin": null
 					}
 				}
@@ -295741,7 +295149,7 @@
 				},
 				"parents": {
 					"pypy:3.11-slim-trixie": {
-						"sourceId": "a181488c52003f14fd6168a124dc44fb23058ac952ca8e3b5b4bac7a06594803",
+						"sourceId": null,
 						"pin": null
 					}
 				}
@@ -295795,7 +295203,7 @@
 				},
 				"parents": {
 					"pypy:3.11-slim-bookworm": {
-						"sourceId": "627dd75f9ac80b1b1e946ea347f8ba0aa9b8ebafa9c6464b305da98d9d2ca83f",
+						"sourceId": null,
 						"pin": null
 					}
 				}
@@ -295833,7 +295241,7 @@
 				},
 				"parents": {
 					"pypy:3.11-slim-bookworm": {
-						"sourceId": "627dd75f9ac80b1b1e946ea347f8ba0aa9b8ebafa9c6464b305da98d9d2ca83f",
+						"sourceId": null,
 						"pin": null
 					}
 				}
@@ -295870,7 +295278,7 @@
 				},
 				"parents": {
 					"pypy:3.11-slim-bookworm": {
-						"sourceId": "627dd75f9ac80b1b1e946ea347f8ba0aa9b8ebafa9c6464b305da98d9d2ca83f",
+						"sourceId": null,
 						"pin": null
 					}
 				}
@@ -295948,7 +295356,7 @@
 				},
 				"parents": {
 					"pypy:3.11-windowsservercore-ltsc2025": {
-						"sourceId": "93b1e04989b8f8bf84cf5da255c3045e28b6e3bdbf4ef3576bbf583c20953757",
+						"sourceId": null,
 						"pin": null
 					}
 				}
@@ -296026,7 +295434,7 @@
 				},
 				"parents": {
 					"pypy:3.11-windowsservercore-ltsc2022": {
-						"sourceId": "e590c986155c95d01cd1434c0ca3f68891ddd22aa279ce65d4e4af6c40af7988",
+						"sourceId": null,
 						"pin": null
 					}
 				}
