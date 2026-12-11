@@ -853552,7 +853552,50 @@
 		"buildId": "5b055b1283cecc081c6ef34e2d32cde7f2960524ae724c3dcd6c56127a9b7ceb",
 		"build": {
 			"img": "oisupport/staging-riscv64:5b055b1283cecc081c6ef34e2d32cde7f2960524ae724c3dcd6c56127a9b7ceb",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:f0069bb6b1c3edaffc00778e14ff80afe0959297f32dacfb9c7595243207f013",
+						"size": 1736,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:73e451a4baad87e552641066294eb699c9bcbf1f5cd21bd7c00b66182092386e",
+							"org.opencontainers.image.base.name": "alpine:3.24",
+							"org.opencontainers.image.created": "2026-12-11T13:03:34Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:5b055b1283cecc081c6ef34e2d32cde7f2960524ae724c3dcd6c56127a9b7ceb@sha256:f0069bb6b1c3edaffc00778e14ff80afe0959297f32dacfb9c7595243207f013",
+							"org.opencontainers.image.revision": "f1fcb08066ab2a5cddd2de42570e6e7d737d0488",
+							"org.opencontainers.image.source": "https://github.com/docker-library/python.git#f1fcb08066ab2a5cddd2de42570e6e7d737d0488:3.15/alpine3.24",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/python",
+							"org.opencontainers.image.version": "3.15.3-alpine3.24"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:901c1760c6643fb84d154a730702a5138dd38ff1e805a622f7765ba2aebd5f5c",
+						"size": 840,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:5b055b1283cecc081c6ef34e2d32cde7f2960524ae724c3dcd6c56127a9b7ceb@sha256:901c1760c6643fb84d154a730702a5138dd38ff1e805a622f7765ba2aebd5f5c",
+							"vnd.docker.reference.digest": "sha256:f0069bb6b1c3edaffc00778e14ff80afe0959297f32dacfb9c7595243207f013",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:5b055b1283cecc081c6ef34e2d32cde7f2960524ae724c3dcd6c56127a9b7ceb@sha256:1ef6de8b126c66b4adf4cd6949055ebb8762be19afd8e0591852bf886d56aff9"
+				}
+			},
 			"sourceId": "f1568a4edd5583cd4a3be700bdc24ad9128794f10fac053b0dad51659a929078",
 			"arch": "riscv64",
 			"parents": {
@@ -1170850,6 +1170893,118 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"python:3.15-alpine3.24": {
+							"sourceId": "f1568a4edd5583cd4a3be700bdc24ad9128794f10fac053b0dad51659a929078",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"29bd0dae4c4f69ad75ffaf709270007c70710b15b74e95ccd2454e92dfacf788": {
+		"buildId": "29bd0dae4c4f69ad75ffaf709270007c70710b15b74e95ccd2454e92dfacf788",
+		"build": {
+			"img": "oisupport/staging-riscv64:29bd0dae4c4f69ad75ffaf709270007c70710b15b74e95ccd2454e92dfacf788",
+			"resolved": null,
+			"sourceId": "f236dd4c2d63a8d6d7285e7bec7f48dfcf3c47d1392b393bdf05d8958f051c02",
+			"arch": "riscv64",
+			"parents": {
+				"python:3.15-alpine3.24": "sha256:f0069bb6b1c3edaffc00778e14ff80afe0959297f32dacfb9c7595243207f013"
+			},
+			"resolvedParents": {
+				"python:3.15-alpine3.24": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:f0069bb6b1c3edaffc00778e14ff80afe0959297f32dacfb9c7595243207f013",
+							"size": 1736,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:73e451a4baad87e552641066294eb699c9bcbf1f5cd21bd7c00b66182092386e",
+								"org.opencontainers.image.base.name": "alpine:3.24",
+								"org.opencontainers.image.created": "2026-12-11T13:03:34Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:5b055b1283cecc081c6ef34e2d32cde7f2960524ae724c3dcd6c56127a9b7ceb@sha256:f0069bb6b1c3edaffc00778e14ff80afe0959297f32dacfb9c7595243207f013",
+								"org.opencontainers.image.revision": "f1fcb08066ab2a5cddd2de42570e6e7d737d0488",
+								"org.opencontainers.image.source": "https://github.com/docker-library/python.git#f1fcb08066ab2a5cddd2de42570e6e7d737d0488:3.15/alpine3.24",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/python",
+								"org.opencontainers.image.version": "3.15.3-alpine3.24"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:901c1760c6643fb84d154a730702a5138dd38ff1e805a622f7765ba2aebd5f5c",
+							"size": 840,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:5b055b1283cecc081c6ef34e2d32cde7f2960524ae724c3dcd6c56127a9b7ceb@sha256:901c1760c6643fb84d154a730702a5138dd38ff1e805a622f7765ba2aebd5f5c",
+								"vnd.docker.reference.digest": "sha256:f0069bb6b1c3edaffc00778e14ff80afe0959297f32dacfb9c7595243207f013",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:5b055b1283cecc081c6ef34e2d32cde7f2960524ae724c3dcd6c56127a9b7ceb@sha256:1ef6de8b126c66b4adf4cd6949055ebb8762be19afd8e0591852bf886d56aff9"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "f236dd4c2d63a8d6d7285e7bec7f48dfcf3c47d1392b393bdf05d8958f051c02",
+			"reproducibleGitChecksum": "d523c30c1fdb29787fefb79509bd0b391d6f6228f9d3d3656154f123e0038a93",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/hylang/docker-hylang.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "0da209cc0fa6dc06c58d4d85a662f3ec40f1cdab",
+					"Directory": "latest/python3.15-alpine3.24",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796766970
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"hylang:1.3.1-python3.15-alpine3.24",
+						"hylang:1.3-python3.15-alpine3.24",
+						"hylang:1-python3.15-alpine3.24",
+						"hylang:python3.15-alpine3.24",
+						"hylang:1.3.1-alpine3.24",
+						"hylang:1.3-alpine3.24",
+						"hylang:1-alpine3.24",
+						"hylang:alpine3.24"
+					],
+					"archTags": [
+						"riscv64/hylang:1.3.1-python3.15-alpine3.24",
+						"riscv64/hylang:1.3-python3.15-alpine3.24",
+						"riscv64/hylang:1-python3.15-alpine3.24",
+						"riscv64/hylang:python3.15-alpine3.24",
+						"riscv64/hylang:1.3.1-alpine3.24",
+						"riscv64/hylang:1.3-alpine3.24",
+						"riscv64/hylang:1-alpine3.24",
+						"riscv64/hylang:alpine3.24"
+					],
+					"froms": [
+						"python:3.15-alpine3.24"
+					],
+					"lastStageFrom": "python:3.15-alpine3.24",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
