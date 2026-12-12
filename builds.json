@@ -53806,7 +53806,50 @@
 		"buildId": "bc0d778c24b259643e688d63703bcf7c01480fe15e249f05ec011f87de1d4f17",
 		"build": {
 			"img": "oisupport/staging-riscv64:bc0d778c24b259643e688d63703bcf7c01480fe15e249f05ec011f87de1d4f17",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:9d2a4ad1f9c8a147af0e5737e832909108356910a74a9dc8f0d353bb65190bfe",
+						"size": 2860,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:080660c3b2fed47b182bba56da3be7b2156ec1551c1d79c5cfcfc27c7c3ca219",
+							"org.opencontainers.image.base.name": "alpine:3.25",
+							"org.opencontainers.image.created": "2026-12-12T06:48:17Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:bc0d778c24b259643e688d63703bcf7c01480fe15e249f05ec011f87de1d4f17@sha256:9d2a4ad1f9c8a147af0e5737e832909108356910a74a9dc8f0d353bb65190bfe",
+							"org.opencontainers.image.revision": "90774488b04653cefb94796cfed39eba4b65386a",
+							"org.opencontainers.image.source": "https://github.com/docker-library/docker.git#90774488b04653cefb94796cfed39eba4b65386a:29/cli",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/docker",
+							"org.opencontainers.image.version": "29.10.2-cli"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:b19acdb893da0ce57af8272b043d9d533a09b51c98407624c92ee1671373a2c7",
+						"size": 567,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:bc0d778c24b259643e688d63703bcf7c01480fe15e249f05ec011f87de1d4f17@sha256:b19acdb893da0ce57af8272b043d9d533a09b51c98407624c92ee1671373a2c7",
+							"vnd.docker.reference.digest": "sha256:9d2a4ad1f9c8a147af0e5737e832909108356910a74a9dc8f0d353bb65190bfe",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:bc0d778c24b259643e688d63703bcf7c01480fe15e249f05ec011f87de1d4f17@sha256:802578374434c0bb0d9c8a5f9859a9daead39cba4a73a1cf27b4cbf8997c0c89"
+				}
+			},
 			"sourceId": "68fa150795e1db359bea150e10e7fa642cb8ce5f549794cd4cd07b265cf8c1f4",
 			"arch": "riscv64",
 			"parents": {
@@ -54847,6 +54890,122 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"docker:29-cli": {
+							"sourceId": "68fa150795e1db359bea150e10e7fa642cb8ce5f549794cd4cd07b265cf8c1f4",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"dbaec26900653c56dfc09562a7d0ed0c5f85a65da33e32139c9ff43d6021362f": {
+		"buildId": "dbaec26900653c56dfc09562a7d0ed0c5f85a65da33e32139c9ff43d6021362f",
+		"build": {
+			"img": "oisupport/staging-riscv64:dbaec26900653c56dfc09562a7d0ed0c5f85a65da33e32139c9ff43d6021362f",
+			"resolved": null,
+			"sourceId": "b20db0f7befd974c40b2454391b8621ef2f8736ca364036a5e0008988c3e817c",
+			"arch": "riscv64",
+			"parents": {
+				"docker:29-cli": "sha256:9d2a4ad1f9c8a147af0e5737e832909108356910a74a9dc8f0d353bb65190bfe"
+			},
+			"resolvedParents": {
+				"docker:29-cli": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:9d2a4ad1f9c8a147af0e5737e832909108356910a74a9dc8f0d353bb65190bfe",
+							"size": 2860,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:080660c3b2fed47b182bba56da3be7b2156ec1551c1d79c5cfcfc27c7c3ca219",
+								"org.opencontainers.image.base.name": "alpine:3.25",
+								"org.opencontainers.image.created": "2026-12-12T06:48:17Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:bc0d778c24b259643e688d63703bcf7c01480fe15e249f05ec011f87de1d4f17@sha256:9d2a4ad1f9c8a147af0e5737e832909108356910a74a9dc8f0d353bb65190bfe",
+								"org.opencontainers.image.revision": "90774488b04653cefb94796cfed39eba4b65386a",
+								"org.opencontainers.image.source": "https://github.com/docker-library/docker.git#90774488b04653cefb94796cfed39eba4b65386a:29/cli",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/docker",
+								"org.opencontainers.image.version": "29.10.2-cli"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:b19acdb893da0ce57af8272b043d9d533a09b51c98407624c92ee1671373a2c7",
+							"size": 567,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:bc0d778c24b259643e688d63703bcf7c01480fe15e249f05ec011f87de1d4f17@sha256:b19acdb893da0ce57af8272b043d9d533a09b51c98407624c92ee1671373a2c7",
+								"vnd.docker.reference.digest": "sha256:9d2a4ad1f9c8a147af0e5737e832909108356910a74a9dc8f0d353bb65190bfe",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:bc0d778c24b259643e688d63703bcf7c01480fe15e249f05ec011f87de1d4f17@sha256:802578374434c0bb0d9c8a5f9859a9daead39cba4a73a1cf27b4cbf8997c0c89"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "b20db0f7befd974c40b2454391b8621ef2f8736ca364036a5e0008988c3e817c",
+			"reproducibleGitChecksum": "7b948b794afbd8cb4ccad90545abb1f43dd50a57e9ecaf0ab290d8eab0ac55c9",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/docker-library/docker.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "90774488b04653cefb94796cfed39eba4b65386a",
+					"Directory": "29/dind",
+					"File": "Dockerfile",
+					"Builder": "buildkit",
+					"SOURCE_DATE_EPOCH": 1796940255
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"docker:29.10.2-dind",
+						"docker:29.10-dind",
+						"docker:29-dind",
+						"docker:dind",
+						"docker:29.10.2-dind-alpine3.25",
+						"docker:29.10.2",
+						"docker:29.10",
+						"docker:29",
+						"docker:latest",
+						"docker:29.10.2-alpine3.25"
+					],
+					"archTags": [
+						"riscv64/docker:29.10.2-dind",
+						"riscv64/docker:29.10-dind",
+						"riscv64/docker:29-dind",
+						"riscv64/docker:dind",
+						"riscv64/docker:29.10.2-dind-alpine3.25",
+						"riscv64/docker:29.10.2",
+						"riscv64/docker:29.10",
+						"riscv64/docker:29",
+						"riscv64/docker:latest",
+						"riscv64/docker:29.10.2-alpine3.25"
+					],
+					"froms": [
+						"docker:29-cli"
+					],
+					"lastStageFrom": "docker:29-cli",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
@@ -966821,7 +966980,50 @@
 		"buildId": "47b5a037fb87d57bcb9308aa6b28746d6bbcc7783ab39975536865f641bcc31b",
 		"build": {
 			"img": "oisupport/staging-riscv64:47b5a037fb87d57bcb9308aa6b28746d6bbcc7783ab39975536865f641bcc31b",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:952eceaae455cb1fe8756f66478b812f0fc9c9bed00f0b84a640d4bebfcf567a",
+						"size": 2721,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:5a1086429c8cebccd7b2b6980c5df82c9a1c8eef7ec724e28f60784f0bcda5da",
+							"org.opencontainers.image.base.name": "eclipse-temurin:21-jdk-noble",
+							"org.opencontainers.image.created": "2026-12-12T06:02:53Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:47b5a037fb87d57bcb9308aa6b28746d6bbcc7783ab39975536865f641bcc31b@sha256:952eceaae455cb1fe8756f66478b812f0fc9c9bed00f0b84a640d4bebfcf567a",
+							"org.opencontainers.image.revision": "052bebb24e84760dea0f6877280701c80e07151c",
+							"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#052bebb24e84760dea0f6877280701c80e07151c:11.0/jdk21/temurin-noble",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+							"org.opencontainers.image.version": "11.0.30-jdk21-temurin-noble"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:0ca794b31309551bddbce30e0e4266f0b46b531f7bc46ad712b49840c81ab6bf",
+						"size": 841,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:47b5a037fb87d57bcb9308aa6b28746d6bbcc7783ab39975536865f641bcc31b@sha256:0ca794b31309551bddbce30e0e4266f0b46b531f7bc46ad712b49840c81ab6bf",
+							"vnd.docker.reference.digest": "sha256:952eceaae455cb1fe8756f66478b812f0fc9c9bed00f0b84a640d4bebfcf567a",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:47b5a037fb87d57bcb9308aa6b28746d6bbcc7783ab39975536865f641bcc31b@sha256:7bf93c57603dff126bacf40c0b9be4960e0079b7f7ec999813b4f9ebe73a4039"
+				}
+			},
 			"sourceId": "d4c29322d6d8a47bcbcd106320e76830e8c2d76cff0abc077303e06e2dc2ca9d",
 			"arch": "riscv64",
 			"parents": {
@@ -967647,6 +967849,160 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"eclipse-temurin:21-jre-noble": {
+							"sourceId": "83847451dcb7913bbd2e1ea71a0f699dcc37dd3b86e8f2094a8e6c9c576f0540",
+							"pin": null
+						},
+						"tomcat:11.0.30-jdk21-temurin-noble": {
+							"sourceId": "d4c29322d6d8a47bcbcd106320e76830e8c2d76cff0abc077303e06e2dc2ca9d",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"487e11f65fd5086c63f049e85a0d8e7f4be9bb48edfec17bef652bd9a0a6cbad": {
+		"buildId": "487e11f65fd5086c63f049e85a0d8e7f4be9bb48edfec17bef652bd9a0a6cbad",
+		"build": {
+			"img": "oisupport/staging-riscv64:487e11f65fd5086c63f049e85a0d8e7f4be9bb48edfec17bef652bd9a0a6cbad",
+			"resolved": null,
+			"sourceId": "b4b07ce707ae32f75556f4a4b1bb2dda27ff3fb07bc618525b019baf8ebdcf61",
+			"arch": "riscv64",
+			"parents": {
+				"eclipse-temurin:21-jre-noble": "sha256:6236ff5e7247371a78f8368edc155631db1e0a73363629a5c6383e583e13ccc8",
+				"tomcat:11.0.30-jdk21-temurin-noble": "sha256:952eceaae455cb1fe8756f66478b812f0fc9c9bed00f0b84a640d4bebfcf567a"
+			},
+			"resolvedParents": {
+				"eclipse-temurin:21-jre-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:6236ff5e7247371a78f8368edc155631db1e0a73363629a5c6383e583e13ccc8",
+							"size": 1944,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:262a1c079a812edcb96f5738ba57f17406caf433a8ea9c473440b4b61608cd24",
+								"org.opencontainers.image.base.name": "ubuntu:24.04",
+								"org.opencontainers.image.created": "2026-12-04T03:48:34Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:fd9dc7ac45ad9451f819da488964e973e068eba8521766f8b206b07cfa970c27@sha256:6236ff5e7247371a78f8368edc155631db1e0a73363629a5c6383e583e13ccc8",
+								"org.opencontainers.image.revision": "096c19a394b8260a6e096b2a5766adbb13ed4ce1",
+								"org.opencontainers.image.source": "https://github.com/adoptium/containers.git#096c19a394b8260a6e096b2a5766adbb13ed4ce1:21/jre/ubuntu/noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/eclipse-temurin",
+								"org.opencontainers.image.version": "21.0.13.1_2-jre-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:e39fb6573f75a41ef9a5a1867b40e6dee0734836bc69334869528d500aad9094",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:fd9dc7ac45ad9451f819da488964e973e068eba8521766f8b206b07cfa970c27@sha256:e39fb6573f75a41ef9a5a1867b40e6dee0734836bc69334869528d500aad9094",
+								"vnd.docker.reference.digest": "sha256:6236ff5e7247371a78f8368edc155631db1e0a73363629a5c6383e583e13ccc8",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:fd9dc7ac45ad9451f819da488964e973e068eba8521766f8b206b07cfa970c27@sha256:0876010df84e67b9de072d1a3d2aceecb588bf3af4b395e5322d44350050a6cb"
+					}
+				},
+				"tomcat:11.0.30-jdk21-temurin-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:952eceaae455cb1fe8756f66478b812f0fc9c9bed00f0b84a640d4bebfcf567a",
+							"size": 2721,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:5a1086429c8cebccd7b2b6980c5df82c9a1c8eef7ec724e28f60784f0bcda5da",
+								"org.opencontainers.image.base.name": "eclipse-temurin:21-jdk-noble",
+								"org.opencontainers.image.created": "2026-12-12T06:02:53Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:47b5a037fb87d57bcb9308aa6b28746d6bbcc7783ab39975536865f641bcc31b@sha256:952eceaae455cb1fe8756f66478b812f0fc9c9bed00f0b84a640d4bebfcf567a",
+								"org.opencontainers.image.revision": "052bebb24e84760dea0f6877280701c80e07151c",
+								"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#052bebb24e84760dea0f6877280701c80e07151c:11.0/jdk21/temurin-noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+								"org.opencontainers.image.version": "11.0.30-jdk21-temurin-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:0ca794b31309551bddbce30e0e4266f0b46b531f7bc46ad712b49840c81ab6bf",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:47b5a037fb87d57bcb9308aa6b28746d6bbcc7783ab39975536865f641bcc31b@sha256:0ca794b31309551bddbce30e0e4266f0b46b531f7bc46ad712b49840c81ab6bf",
+								"vnd.docker.reference.digest": "sha256:952eceaae455cb1fe8756f66478b812f0fc9c9bed00f0b84a640d4bebfcf567a",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:47b5a037fb87d57bcb9308aa6b28746d6bbcc7783ab39975536865f641bcc31b@sha256:7bf93c57603dff126bacf40c0b9be4960e0079b7f7ec999813b4f9ebe73a4039"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "b4b07ce707ae32f75556f4a4b1bb2dda27ff3fb07bc618525b019baf8ebdcf61",
+			"reproducibleGitChecksum": "dc1b1855297372636909b80ce018f58d90ad6796ce59ee59bad164655f9b3009",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/docker-library/tomcat.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "052bebb24e84760dea0f6877280701c80e07151c",
+					"Directory": "11.0/jre21/temurin-noble",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796756600
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"tomcat:11.0.30-jre21-temurin-noble",
+						"tomcat:11.0-jre21-temurin-noble",
+						"tomcat:11-jre21-temurin-noble",
+						"tomcat:jre21-temurin-noble"
+					],
+					"archTags": [
+						"riscv64/tomcat:11.0.30-jre21-temurin-noble",
+						"riscv64/tomcat:11.0-jre21-temurin-noble",
+						"riscv64/tomcat:11-jre21-temurin-noble",
+						"riscv64/tomcat:jre21-temurin-noble"
+					],
+					"froms": [
+						"eclipse-temurin:21-jre-noble",
+						"tomcat:11.0.30-jdk21-temurin-noble"
+					],
+					"lastStageFrom": "eclipse-temurin:21-jre-noble",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
@@ -971735,7 +972091,50 @@
 		"buildId": "245b9ac0a31708649ef53205a77282af3567aace40d38bbc62a1fd73588f50cf",
 		"build": {
 			"img": "oisupport/staging-riscv64:245b9ac0a31708649ef53205a77282af3567aace40d38bbc62a1fd73588f50cf",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:82cb7e1129c8f9fe49fb0d4501e7902b2c6fab4e8e58b05b2fde59dbf3c4a61d",
+						"size": 2721,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:ff3255b7f94091859fb120b354c437e29710226432dcee71b3dfeea7b2d53eae",
+							"org.opencontainers.image.base.name": "eclipse-temurin:17-jdk-noble",
+							"org.opencontainers.image.created": "2026-12-12T06:11:29Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:245b9ac0a31708649ef53205a77282af3567aace40d38bbc62a1fd73588f50cf@sha256:82cb7e1129c8f9fe49fb0d4501e7902b2c6fab4e8e58b05b2fde59dbf3c4a61d",
+							"org.opencontainers.image.revision": "052bebb24e84760dea0f6877280701c80e07151c",
+							"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#052bebb24e84760dea0f6877280701c80e07151c:11.0/jdk17/temurin-noble",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+							"org.opencontainers.image.version": "11.0.30-jdk17-temurin-noble"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:2db71d53b5f36c053ddbd9ce5a2163fbfae31a1200fbc59daa3ef761da45d0bc",
+						"size": 841,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:245b9ac0a31708649ef53205a77282af3567aace40d38bbc62a1fd73588f50cf@sha256:2db71d53b5f36c053ddbd9ce5a2163fbfae31a1200fbc59daa3ef761da45d0bc",
+							"vnd.docker.reference.digest": "sha256:82cb7e1129c8f9fe49fb0d4501e7902b2c6fab4e8e58b05b2fde59dbf3c4a61d",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:245b9ac0a31708649ef53205a77282af3567aace40d38bbc62a1fd73588f50cf@sha256:d16af4f70bc1df4a2457af161573c44b1b4de6eeca403243928ccf9de01b3fc3"
+				}
+			},
 			"sourceId": "ecb0cc8f89b6fabc06166767a9bd45242029fbc05410c9b2d89b675cd743546a",
 			"arch": "riscv64",
 			"parents": {
@@ -972762,6 +973161,160 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"eclipse-temurin:17-jre-noble": {
+							"sourceId": "c6446780857d651f5171c329d3f0e9240e0b413b004fad75094782faf6f669e1",
+							"pin": null
+						},
+						"tomcat:11.0.30-jdk17-temurin-noble": {
+							"sourceId": "ecb0cc8f89b6fabc06166767a9bd45242029fbc05410c9b2d89b675cd743546a",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"123807cc2aad9c9af10e276cf5cefd76cef89525603789bb983af0cb5fede38a": {
+		"buildId": "123807cc2aad9c9af10e276cf5cefd76cef89525603789bb983af0cb5fede38a",
+		"build": {
+			"img": "oisupport/staging-riscv64:123807cc2aad9c9af10e276cf5cefd76cef89525603789bb983af0cb5fede38a",
+			"resolved": null,
+			"sourceId": "6cd621872feee1d719025997d36accfe6462ba937c40bd4d262d1eeb84c385ca",
+			"arch": "riscv64",
+			"parents": {
+				"eclipse-temurin:17-jre-noble": "sha256:133c065ec5fb3f55cb5d2a4893f330e937509397e866c11c0d419a275f90c553",
+				"tomcat:11.0.30-jdk17-temurin-noble": "sha256:82cb7e1129c8f9fe49fb0d4501e7902b2c6fab4e8e58b05b2fde59dbf3c4a61d"
+			},
+			"resolvedParents": {
+				"eclipse-temurin:17-jre-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:133c065ec5fb3f55cb5d2a4893f330e937509397e866c11c0d419a275f90c553",
+							"size": 1944,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:262a1c079a812edcb96f5738ba57f17406caf433a8ea9c473440b4b61608cd24",
+								"org.opencontainers.image.base.name": "ubuntu:24.04",
+								"org.opencontainers.image.created": "2026-12-04T03:34:54Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ff8a75a4abafe55d7ba184085727ce537ce632bbe439f6aab0f6c52f6d018fde@sha256:133c065ec5fb3f55cb5d2a4893f330e937509397e866c11c0d419a275f90c553",
+								"org.opencontainers.image.revision": "096c19a394b8260a6e096b2a5766adbb13ed4ce1",
+								"org.opencontainers.image.source": "https://github.com/adoptium/containers.git#096c19a394b8260a6e096b2a5766adbb13ed4ce1:17/jre/ubuntu/noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/eclipse-temurin",
+								"org.opencontainers.image.version": "17.0.21.1_2-jre-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:58745daca171603ed4522a4b04a1509af48d799b393f8227dfa5b91eec015f03",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ff8a75a4abafe55d7ba184085727ce537ce632bbe439f6aab0f6c52f6d018fde@sha256:58745daca171603ed4522a4b04a1509af48d799b393f8227dfa5b91eec015f03",
+								"vnd.docker.reference.digest": "sha256:133c065ec5fb3f55cb5d2a4893f330e937509397e866c11c0d419a275f90c553",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ff8a75a4abafe55d7ba184085727ce537ce632bbe439f6aab0f6c52f6d018fde@sha256:633b844efa6bba9daa8c8b57f1c77d47d6a264d0a7fac74c5854dd5f99450162"
+					}
+				},
+				"tomcat:11.0.30-jdk17-temurin-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:82cb7e1129c8f9fe49fb0d4501e7902b2c6fab4e8e58b05b2fde59dbf3c4a61d",
+							"size": 2721,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:ff3255b7f94091859fb120b354c437e29710226432dcee71b3dfeea7b2d53eae",
+								"org.opencontainers.image.base.name": "eclipse-temurin:17-jdk-noble",
+								"org.opencontainers.image.created": "2026-12-12T06:11:29Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:245b9ac0a31708649ef53205a77282af3567aace40d38bbc62a1fd73588f50cf@sha256:82cb7e1129c8f9fe49fb0d4501e7902b2c6fab4e8e58b05b2fde59dbf3c4a61d",
+								"org.opencontainers.image.revision": "052bebb24e84760dea0f6877280701c80e07151c",
+								"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#052bebb24e84760dea0f6877280701c80e07151c:11.0/jdk17/temurin-noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+								"org.opencontainers.image.version": "11.0.30-jdk17-temurin-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:2db71d53b5f36c053ddbd9ce5a2163fbfae31a1200fbc59daa3ef761da45d0bc",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:245b9ac0a31708649ef53205a77282af3567aace40d38bbc62a1fd73588f50cf@sha256:2db71d53b5f36c053ddbd9ce5a2163fbfae31a1200fbc59daa3ef761da45d0bc",
+								"vnd.docker.reference.digest": "sha256:82cb7e1129c8f9fe49fb0d4501e7902b2c6fab4e8e58b05b2fde59dbf3c4a61d",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:245b9ac0a31708649ef53205a77282af3567aace40d38bbc62a1fd73588f50cf@sha256:d16af4f70bc1df4a2457af161573c44b1b4de6eeca403243928ccf9de01b3fc3"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "6cd621872feee1d719025997d36accfe6462ba937c40bd4d262d1eeb84c385ca",
+			"reproducibleGitChecksum": "e22678040a62afd153fa153cff7347f73e8f9f41c9303ed1927146fc05cf452b",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/docker-library/tomcat.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "052bebb24e84760dea0f6877280701c80e07151c",
+					"Directory": "11.0/jre17/temurin-noble",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796756600
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"tomcat:11.0.30-jre17-temurin-noble",
+						"tomcat:11.0-jre17-temurin-noble",
+						"tomcat:11-jre17-temurin-noble",
+						"tomcat:jre17-temurin-noble"
+					],
+					"archTags": [
+						"riscv64/tomcat:11.0.30-jre17-temurin-noble",
+						"riscv64/tomcat:11.0-jre17-temurin-noble",
+						"riscv64/tomcat:11-jre17-temurin-noble",
+						"riscv64/tomcat:jre17-temurin-noble"
+					],
+					"froms": [
+						"eclipse-temurin:17-jre-noble",
+						"tomcat:11.0.30-jdk17-temurin-noble"
+					],
+					"lastStageFrom": "eclipse-temurin:17-jre-noble",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
@@ -995886,7 +996439,50 @@
 		"buildId": "16a1c258ea7a7a51276de7cc41eaae5792de38bfc5f184f5880032d033970f71",
 		"build": {
 			"img": "oisupport/staging-riscv64:16a1c258ea7a7a51276de7cc41eaae5792de38bfc5f184f5880032d033970f71",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:6883287a2cd9786c873a7fc4df56d0bdb9d60e4860a94e396a12abb0e906a1ef",
+						"size": 2718,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:800a7555101ec2bad32267c121a0e776699311c977a5249b5622eb43997291f2",
+							"org.opencontainers.image.base.name": "eclipse-temurin:25-jdk-noble",
+							"org.opencontainers.image.created": "2026-12-12T06:19:41Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:16a1c258ea7a7a51276de7cc41eaae5792de38bfc5f184f5880032d033970f71@sha256:6883287a2cd9786c873a7fc4df56d0bdb9d60e4860a94e396a12abb0e906a1ef",
+							"org.opencontainers.image.revision": "e374f40d177aecb0f401a4780388a7f813b2066d",
+							"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#e374f40d177aecb0f401a4780388a7f813b2066d:9.0/jdk25/temurin-noble",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+							"org.opencontainers.image.version": "9.0.125-jdk25-temurin-noble"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:5118b97c2a858a31c01fe98f89d4da6e80ba41e837a4968bc957514c6f066f95",
+						"size": 841,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:16a1c258ea7a7a51276de7cc41eaae5792de38bfc5f184f5880032d033970f71@sha256:5118b97c2a858a31c01fe98f89d4da6e80ba41e837a4968bc957514c6f066f95",
+							"vnd.docker.reference.digest": "sha256:6883287a2cd9786c873a7fc4df56d0bdb9d60e4860a94e396a12abb0e906a1ef",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:16a1c258ea7a7a51276de7cc41eaae5792de38bfc5f184f5880032d033970f71@sha256:f7053cd5a1cb75d99f5c164cecd8a6ef599eb44190ddc1b4c6d79d297b472d12"
+				}
+			},
 			"sourceId": "799edcd843de3dd274038a805a2481c5f9355e94ffc26ca000658feb59a32eae",
 			"arch": "riscv64",
 			"parents": {
@@ -996702,6 +997298,158 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"eclipse-temurin:25-jre-noble": {
+							"sourceId": "00444f25148da4651f6d47633fd354a94c5338d284639e1a1899617d7e898dd1",
+							"pin": null
+						},
+						"tomcat:9.0.125-jdk25-temurin-noble": {
+							"sourceId": "799edcd843de3dd274038a805a2481c5f9355e94ffc26ca000658feb59a32eae",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"f45de0e71939caeccc401747c87bfed02b965872a4495b69558fcea9626d5954": {
+		"buildId": "f45de0e71939caeccc401747c87bfed02b965872a4495b69558fcea9626d5954",
+		"build": {
+			"img": "oisupport/staging-riscv64:f45de0e71939caeccc401747c87bfed02b965872a4495b69558fcea9626d5954",
+			"resolved": null,
+			"sourceId": "cfe0fee7475d0ea508089138a98dfbad36e785d3e001834c15ad06754d59c976",
+			"arch": "riscv64",
+			"parents": {
+				"eclipse-temurin:25-jre-noble": "sha256:dd607035af990d4bf005a0c6d30e32dee46cb972e40589a6d2f0e92743564b31",
+				"tomcat:9.0.125-jdk25-temurin-noble": "sha256:6883287a2cd9786c873a7fc4df56d0bdb9d60e4860a94e396a12abb0e906a1ef"
+			},
+			"resolvedParents": {
+				"eclipse-temurin:25-jre-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:dd607035af990d4bf005a0c6d30e32dee46cb972e40589a6d2f0e92743564b31",
+							"size": 1942,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:262a1c079a812edcb96f5738ba57f17406caf433a8ea9c473440b4b61608cd24",
+								"org.opencontainers.image.base.name": "ubuntu:24.04",
+								"org.opencontainers.image.created": "2026-12-04T04:03:03Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:6ab79b4b9c2890b41c647ebd6205b4f957ae2f603a6dd6be664c4272f049007a@sha256:dd607035af990d4bf005a0c6d30e32dee46cb972e40589a6d2f0e92743564b31",
+								"org.opencontainers.image.revision": "096c19a394b8260a6e096b2a5766adbb13ed4ce1",
+								"org.opencontainers.image.source": "https://github.com/adoptium/containers.git#096c19a394b8260a6e096b2a5766adbb13ed4ce1:25/jre/ubuntu/noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/eclipse-temurin",
+								"org.opencontainers.image.version": "25.0.5.1_2-jre-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:9ab46cccb0f50b51a1cb24fbde983e8c46d1ec36de45f93c6017a2e6d8331af8",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:6ab79b4b9c2890b41c647ebd6205b4f957ae2f603a6dd6be664c4272f049007a@sha256:9ab46cccb0f50b51a1cb24fbde983e8c46d1ec36de45f93c6017a2e6d8331af8",
+								"vnd.docker.reference.digest": "sha256:dd607035af990d4bf005a0c6d30e32dee46cb972e40589a6d2f0e92743564b31",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:6ab79b4b9c2890b41c647ebd6205b4f957ae2f603a6dd6be664c4272f049007a@sha256:d24c6f250e820de714ea17892427e4fac1cd5c01ea22ef83126e240a74c77bdb"
+					}
+				},
+				"tomcat:9.0.125-jdk25-temurin-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:6883287a2cd9786c873a7fc4df56d0bdb9d60e4860a94e396a12abb0e906a1ef",
+							"size": 2718,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:800a7555101ec2bad32267c121a0e776699311c977a5249b5622eb43997291f2",
+								"org.opencontainers.image.base.name": "eclipse-temurin:25-jdk-noble",
+								"org.opencontainers.image.created": "2026-12-12T06:19:41Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:16a1c258ea7a7a51276de7cc41eaae5792de38bfc5f184f5880032d033970f71@sha256:6883287a2cd9786c873a7fc4df56d0bdb9d60e4860a94e396a12abb0e906a1ef",
+								"org.opencontainers.image.revision": "e374f40d177aecb0f401a4780388a7f813b2066d",
+								"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#e374f40d177aecb0f401a4780388a7f813b2066d:9.0/jdk25/temurin-noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+								"org.opencontainers.image.version": "9.0.125-jdk25-temurin-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:5118b97c2a858a31c01fe98f89d4da6e80ba41e837a4968bc957514c6f066f95",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:16a1c258ea7a7a51276de7cc41eaae5792de38bfc5f184f5880032d033970f71@sha256:5118b97c2a858a31c01fe98f89d4da6e80ba41e837a4968bc957514c6f066f95",
+								"vnd.docker.reference.digest": "sha256:6883287a2cd9786c873a7fc4df56d0bdb9d60e4860a94e396a12abb0e906a1ef",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:16a1c258ea7a7a51276de7cc41eaae5792de38bfc5f184f5880032d033970f71@sha256:f7053cd5a1cb75d99f5c164cecd8a6ef599eb44190ddc1b4c6d79d297b472d12"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "cfe0fee7475d0ea508089138a98dfbad36e785d3e001834c15ad06754d59c976",
+			"reproducibleGitChecksum": "3f5152fdf7d8aa48961400aed66ef5a319ec2fb2e1148dee8f8bbc790f9c8d53",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/docker-library/tomcat.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "e374f40d177aecb0f401a4780388a7f813b2066d",
+					"Directory": "9.0/jre25/temurin-noble",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796758148
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"tomcat:9.0.125-jre25-temurin-noble",
+						"tomcat:9.0-jre25-temurin-noble",
+						"tomcat:9-jre25-temurin-noble"
+					],
+					"archTags": [
+						"riscv64/tomcat:9.0.125-jre25-temurin-noble",
+						"riscv64/tomcat:9.0-jre25-temurin-noble",
+						"riscv64/tomcat:9-jre25-temurin-noble"
+					],
+					"froms": [
+						"eclipse-temurin:25-jre-noble",
+						"tomcat:9.0.125-jdk25-temurin-noble"
+					],
+					"lastStageFrom": "eclipse-temurin:25-jre-noble",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
@@ -1000185,7 +1000933,50 @@
 		"buildId": "7600522145329241374eac184d8a1b575226d5c6d1ee0ee9839fa82f82fd807a",
 		"build": {
 			"img": "oisupport/staging-riscv64:7600522145329241374eac184d8a1b575226d5c6d1ee0ee9839fa82f82fd807a",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:090a53caf203a89eff0384d1502be50bdb30bcfff6c8f30fc45b80d2bc0c0245",
+						"size": 2720,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:5a1086429c8cebccd7b2b6980c5df82c9a1c8eef7ec724e28f60784f0bcda5da",
+							"org.opencontainers.image.base.name": "eclipse-temurin:21-jdk-noble",
+							"org.opencontainers.image.created": "2026-12-12T06:27:56Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:7600522145329241374eac184d8a1b575226d5c6d1ee0ee9839fa82f82fd807a@sha256:090a53caf203a89eff0384d1502be50bdb30bcfff6c8f30fc45b80d2bc0c0245",
+							"org.opencontainers.image.revision": "e374f40d177aecb0f401a4780388a7f813b2066d",
+							"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#e374f40d177aecb0f401a4780388a7f813b2066d:9.0/jdk21/temurin-noble",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+							"org.opencontainers.image.version": "9.0.125-jdk21-temurin-noble"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:96405a7625425dfaade267579e65eeebdb45a67dbe6b60026acb970653342096",
+						"size": 841,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:7600522145329241374eac184d8a1b575226d5c6d1ee0ee9839fa82f82fd807a@sha256:96405a7625425dfaade267579e65eeebdb45a67dbe6b60026acb970653342096",
+							"vnd.docker.reference.digest": "sha256:090a53caf203a89eff0384d1502be50bdb30bcfff6c8f30fc45b80d2bc0c0245",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:7600522145329241374eac184d8a1b575226d5c6d1ee0ee9839fa82f82fd807a@sha256:2be8870dda67f03d395fd869b983b4fddb36644d3d846c083da50a1922929e66"
+				}
+			},
 			"sourceId": "a9dfeef1ebb997bc228a149c0d409ed6220a9b67be768fad8d7595a0ef8ce20f",
 			"arch": "riscv64",
 			"parents": {
@@ -1001001,6 +1001792,158 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"eclipse-temurin:21-jre-noble": {
+							"sourceId": "83847451dcb7913bbd2e1ea71a0f699dcc37dd3b86e8f2094a8e6c9c576f0540",
+							"pin": null
+						},
+						"tomcat:9.0.125-jdk21-temurin-noble": {
+							"sourceId": "a9dfeef1ebb997bc228a149c0d409ed6220a9b67be768fad8d7595a0ef8ce20f",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"7b4ef67a985b2913c2946275189cac28716054a8700f39fc1285842ca90c1f95": {
+		"buildId": "7b4ef67a985b2913c2946275189cac28716054a8700f39fc1285842ca90c1f95",
+		"build": {
+			"img": "oisupport/staging-riscv64:7b4ef67a985b2913c2946275189cac28716054a8700f39fc1285842ca90c1f95",
+			"resolved": null,
+			"sourceId": "a60b76341c1130c84b33ecf12303365ff9fbbea895b619001841de50d9cd0c90",
+			"arch": "riscv64",
+			"parents": {
+				"eclipse-temurin:21-jre-noble": "sha256:6236ff5e7247371a78f8368edc155631db1e0a73363629a5c6383e583e13ccc8",
+				"tomcat:9.0.125-jdk21-temurin-noble": "sha256:090a53caf203a89eff0384d1502be50bdb30bcfff6c8f30fc45b80d2bc0c0245"
+			},
+			"resolvedParents": {
+				"eclipse-temurin:21-jre-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:6236ff5e7247371a78f8368edc155631db1e0a73363629a5c6383e583e13ccc8",
+							"size": 1944,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:262a1c079a812edcb96f5738ba57f17406caf433a8ea9c473440b4b61608cd24",
+								"org.opencontainers.image.base.name": "ubuntu:24.04",
+								"org.opencontainers.image.created": "2026-12-04T03:48:34Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:fd9dc7ac45ad9451f819da488964e973e068eba8521766f8b206b07cfa970c27@sha256:6236ff5e7247371a78f8368edc155631db1e0a73363629a5c6383e583e13ccc8",
+								"org.opencontainers.image.revision": "096c19a394b8260a6e096b2a5766adbb13ed4ce1",
+								"org.opencontainers.image.source": "https://github.com/adoptium/containers.git#096c19a394b8260a6e096b2a5766adbb13ed4ce1:21/jre/ubuntu/noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/eclipse-temurin",
+								"org.opencontainers.image.version": "21.0.13.1_2-jre-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:e39fb6573f75a41ef9a5a1867b40e6dee0734836bc69334869528d500aad9094",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:fd9dc7ac45ad9451f819da488964e973e068eba8521766f8b206b07cfa970c27@sha256:e39fb6573f75a41ef9a5a1867b40e6dee0734836bc69334869528d500aad9094",
+								"vnd.docker.reference.digest": "sha256:6236ff5e7247371a78f8368edc155631db1e0a73363629a5c6383e583e13ccc8",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:fd9dc7ac45ad9451f819da488964e973e068eba8521766f8b206b07cfa970c27@sha256:0876010df84e67b9de072d1a3d2aceecb588bf3af4b395e5322d44350050a6cb"
+					}
+				},
+				"tomcat:9.0.125-jdk21-temurin-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:090a53caf203a89eff0384d1502be50bdb30bcfff6c8f30fc45b80d2bc0c0245",
+							"size": 2720,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:5a1086429c8cebccd7b2b6980c5df82c9a1c8eef7ec724e28f60784f0bcda5da",
+								"org.opencontainers.image.base.name": "eclipse-temurin:21-jdk-noble",
+								"org.opencontainers.image.created": "2026-12-12T06:27:56Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:7600522145329241374eac184d8a1b575226d5c6d1ee0ee9839fa82f82fd807a@sha256:090a53caf203a89eff0384d1502be50bdb30bcfff6c8f30fc45b80d2bc0c0245",
+								"org.opencontainers.image.revision": "e374f40d177aecb0f401a4780388a7f813b2066d",
+								"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#e374f40d177aecb0f401a4780388a7f813b2066d:9.0/jdk21/temurin-noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+								"org.opencontainers.image.version": "9.0.125-jdk21-temurin-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:96405a7625425dfaade267579e65eeebdb45a67dbe6b60026acb970653342096",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:7600522145329241374eac184d8a1b575226d5c6d1ee0ee9839fa82f82fd807a@sha256:96405a7625425dfaade267579e65eeebdb45a67dbe6b60026acb970653342096",
+								"vnd.docker.reference.digest": "sha256:090a53caf203a89eff0384d1502be50bdb30bcfff6c8f30fc45b80d2bc0c0245",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:7600522145329241374eac184d8a1b575226d5c6d1ee0ee9839fa82f82fd807a@sha256:2be8870dda67f03d395fd869b983b4fddb36644d3d846c083da50a1922929e66"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "a60b76341c1130c84b33ecf12303365ff9fbbea895b619001841de50d9cd0c90",
+			"reproducibleGitChecksum": "838c9fca44e605493e2fbf9481254f5f43d6c3e7dd499fd22331d4c84e6f340b",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/docker-library/tomcat.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "e374f40d177aecb0f401a4780388a7f813b2066d",
+					"Directory": "9.0/jre21/temurin-noble",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796758148
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"tomcat:9.0.125-jre21-temurin-noble",
+						"tomcat:9.0-jre21-temurin-noble",
+						"tomcat:9-jre21-temurin-noble"
+					],
+					"archTags": [
+						"riscv64/tomcat:9.0.125-jre21-temurin-noble",
+						"riscv64/tomcat:9.0-jre21-temurin-noble",
+						"riscv64/tomcat:9-jre21-temurin-noble"
+					],
+					"froms": [
+						"eclipse-temurin:21-jre-noble",
+						"tomcat:9.0.125-jdk21-temurin-noble"
+					],
+					"lastStageFrom": "eclipse-temurin:21-jre-noble",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
@@ -1005003,7 +1005946,50 @@
 		"buildId": "6ecd272996eb16a576e2503c39260f6c7e4b5cc4e10446d4558c5f1d8b01cc4d",
 		"build": {
 			"img": "oisupport/staging-riscv64:6ecd272996eb16a576e2503c39260f6c7e4b5cc4e10446d4558c5f1d8b01cc4d",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:d4c643a5187793f45b5eb2e28fa20d238453e314d321c6a2824b586d24c92919",
+						"size": 2720,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:ff3255b7f94091859fb120b354c437e29710226432dcee71b3dfeea7b2d53eae",
+							"org.opencontainers.image.base.name": "eclipse-temurin:17-jdk-noble",
+							"org.opencontainers.image.created": "2026-12-12T06:36:22Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:6ecd272996eb16a576e2503c39260f6c7e4b5cc4e10446d4558c5f1d8b01cc4d@sha256:d4c643a5187793f45b5eb2e28fa20d238453e314d321c6a2824b586d24c92919",
+							"org.opencontainers.image.revision": "e374f40d177aecb0f401a4780388a7f813b2066d",
+							"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#e374f40d177aecb0f401a4780388a7f813b2066d:9.0/jdk17/temurin-noble",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+							"org.opencontainers.image.version": "9.0.125-jdk17-temurin-noble"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:e7c7af4494fc4dbc632c7a5d410c433b8481998f51e61d25b5a713f9aae86595",
+						"size": 841,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:6ecd272996eb16a576e2503c39260f6c7e4b5cc4e10446d4558c5f1d8b01cc4d@sha256:e7c7af4494fc4dbc632c7a5d410c433b8481998f51e61d25b5a713f9aae86595",
+							"vnd.docker.reference.digest": "sha256:d4c643a5187793f45b5eb2e28fa20d238453e314d321c6a2824b586d24c92919",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:6ecd272996eb16a576e2503c39260f6c7e4b5cc4e10446d4558c5f1d8b01cc4d@sha256:7af89616c5f0296bf7caee78bd68c394725fea6912c8f8c5c44f82f165144032"
+				}
+			},
 			"sourceId": "7e02c151dc742ee0d2bcba2a3a826d3e04ac48498d22b0492e1bf7040d167ed3",
 			"arch": "riscv64",
 			"parents": {
@@ -1006018,6 +1007004,158 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"eclipse-temurin:17-jre-noble": {
+							"sourceId": "c6446780857d651f5171c329d3f0e9240e0b413b004fad75094782faf6f669e1",
+							"pin": null
+						},
+						"tomcat:9.0.125-jdk17-temurin-noble": {
+							"sourceId": "7e02c151dc742ee0d2bcba2a3a826d3e04ac48498d22b0492e1bf7040d167ed3",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"1f187f8ae153e710464ea246f942182f526b63a70038322ec0404e0419b5ca4b": {
+		"buildId": "1f187f8ae153e710464ea246f942182f526b63a70038322ec0404e0419b5ca4b",
+		"build": {
+			"img": "oisupport/staging-riscv64:1f187f8ae153e710464ea246f942182f526b63a70038322ec0404e0419b5ca4b",
+			"resolved": null,
+			"sourceId": "30d77c59957934394ece5bef3157b5bcfbd22d2bb9b31fcb24e87180dbcb1278",
+			"arch": "riscv64",
+			"parents": {
+				"eclipse-temurin:17-jre-noble": "sha256:133c065ec5fb3f55cb5d2a4893f330e937509397e866c11c0d419a275f90c553",
+				"tomcat:9.0.125-jdk17-temurin-noble": "sha256:d4c643a5187793f45b5eb2e28fa20d238453e314d321c6a2824b586d24c92919"
+			},
+			"resolvedParents": {
+				"eclipse-temurin:17-jre-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:133c065ec5fb3f55cb5d2a4893f330e937509397e866c11c0d419a275f90c553",
+							"size": 1944,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:262a1c079a812edcb96f5738ba57f17406caf433a8ea9c473440b4b61608cd24",
+								"org.opencontainers.image.base.name": "ubuntu:24.04",
+								"org.opencontainers.image.created": "2026-12-04T03:34:54Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ff8a75a4abafe55d7ba184085727ce537ce632bbe439f6aab0f6c52f6d018fde@sha256:133c065ec5fb3f55cb5d2a4893f330e937509397e866c11c0d419a275f90c553",
+								"org.opencontainers.image.revision": "096c19a394b8260a6e096b2a5766adbb13ed4ce1",
+								"org.opencontainers.image.source": "https://github.com/adoptium/containers.git#096c19a394b8260a6e096b2a5766adbb13ed4ce1:17/jre/ubuntu/noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/eclipse-temurin",
+								"org.opencontainers.image.version": "17.0.21.1_2-jre-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:58745daca171603ed4522a4b04a1509af48d799b393f8227dfa5b91eec015f03",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ff8a75a4abafe55d7ba184085727ce537ce632bbe439f6aab0f6c52f6d018fde@sha256:58745daca171603ed4522a4b04a1509af48d799b393f8227dfa5b91eec015f03",
+								"vnd.docker.reference.digest": "sha256:133c065ec5fb3f55cb5d2a4893f330e937509397e866c11c0d419a275f90c553",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ff8a75a4abafe55d7ba184085727ce537ce632bbe439f6aab0f6c52f6d018fde@sha256:633b844efa6bba9daa8c8b57f1c77d47d6a264d0a7fac74c5854dd5f99450162"
+					}
+				},
+				"tomcat:9.0.125-jdk17-temurin-noble": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:d4c643a5187793f45b5eb2e28fa20d238453e314d321c6a2824b586d24c92919",
+							"size": 2720,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:ff3255b7f94091859fb120b354c437e29710226432dcee71b3dfeea7b2d53eae",
+								"org.opencontainers.image.base.name": "eclipse-temurin:17-jdk-noble",
+								"org.opencontainers.image.created": "2026-12-12T06:36:22Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:6ecd272996eb16a576e2503c39260f6c7e4b5cc4e10446d4558c5f1d8b01cc4d@sha256:d4c643a5187793f45b5eb2e28fa20d238453e314d321c6a2824b586d24c92919",
+								"org.opencontainers.image.revision": "e374f40d177aecb0f401a4780388a7f813b2066d",
+								"org.opencontainers.image.source": "https://github.com/docker-library/tomcat.git#e374f40d177aecb0f401a4780388a7f813b2066d:9.0/jdk17/temurin-noble",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/tomcat",
+								"org.opencontainers.image.version": "9.0.125-jdk17-temurin-noble"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:e7c7af4494fc4dbc632c7a5d410c433b8481998f51e61d25b5a713f9aae86595",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:6ecd272996eb16a576e2503c39260f6c7e4b5cc4e10446d4558c5f1d8b01cc4d@sha256:e7c7af4494fc4dbc632c7a5d410c433b8481998f51e61d25b5a713f9aae86595",
+								"vnd.docker.reference.digest": "sha256:d4c643a5187793f45b5eb2e28fa20d238453e314d321c6a2824b586d24c92919",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:6ecd272996eb16a576e2503c39260f6c7e4b5cc4e10446d4558c5f1d8b01cc4d@sha256:7af89616c5f0296bf7caee78bd68c394725fea6912c8f8c5c44f82f165144032"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "30d77c59957934394ece5bef3157b5bcfbd22d2bb9b31fcb24e87180dbcb1278",
+			"reproducibleGitChecksum": "f9d517612abd1d911bb51dd1f9d21a9fcf366be1df8ff342850006d944e58ad5",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/docker-library/tomcat.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "e374f40d177aecb0f401a4780388a7f813b2066d",
+					"Directory": "9.0/jre17/temurin-noble",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796758148
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"tomcat:9.0.125-jre17-temurin-noble",
+						"tomcat:9.0-jre17-temurin-noble",
+						"tomcat:9-jre17-temurin-noble"
+					],
+					"archTags": [
+						"riscv64/tomcat:9.0.125-jre17-temurin-noble",
+						"riscv64/tomcat:9.0-jre17-temurin-noble",
+						"riscv64/tomcat:9-jre17-temurin-noble"
+					],
+					"froms": [
+						"eclipse-temurin:17-jre-noble",
+						"tomcat:9.0.125-jdk17-temurin-noble"
+					],
+					"lastStageFrom": "eclipse-temurin:17-jre-noble",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
