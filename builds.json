@@ -110599,7 +110599,50 @@
 		"buildId": "ab485c71bd20d14eaab231a71e4761decd0fa1e335e04a65e9444819ecd21fa8",
 		"build": {
 			"img": "oisupport/staging-riscv64:ab485c71bd20d14eaab231a71e4761decd0fa1e335e04a65e9444819ecd21fa8",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:3ad05c65072cfb26d70fe4acbb1f960c5cf40fc4b306b791caed027b30d6635e",
+						"size": 2499,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:203de82984748816b159129cac84938a82547687ab745ede35f5ea4620d02d05",
+							"org.opencontainers.image.base.name": "nginx:1.31.11-alpine-slim",
+							"org.opencontainers.image.created": "2026-12-13T20:08:06Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ab485c71bd20d14eaab231a71e4761decd0fa1e335e04a65e9444819ecd21fa8@sha256:3ad05c65072cfb26d70fe4acbb1f960c5cf40fc4b306b791caed027b30d6635e",
+							"org.opencontainers.image.revision": "0f97ccfcfb9b2c1947583e741d33ee2535953ffa",
+							"org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#0f97ccfcfb9b2c1947583e741d33ee2535953ffa:mainline/alpine",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+							"org.opencontainers.image.version": "1.31.11-alpine"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:00b34bbb3eec9b7e0477baff5afe51554669b0bad9f751f9129b7048f778c6f4",
+						"size": 840,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ab485c71bd20d14eaab231a71e4761decd0fa1e335e04a65e9444819ecd21fa8@sha256:00b34bbb3eec9b7e0477baff5afe51554669b0bad9f751f9129b7048f778c6f4",
+							"vnd.docker.reference.digest": "sha256:3ad05c65072cfb26d70fe4acbb1f960c5cf40fc4b306b791caed027b30d6635e",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ab485c71bd20d14eaab231a71e4761decd0fa1e335e04a65e9444819ecd21fa8@sha256:55fb330469ed85f359de9d5058c43999a474103f389679c93fba856bb8eed956"
+				}
+			},
 			"sourceId": "02ba7bf83a64423d8be116b5cf2af3a8c5d3bbd3ed6dcaa4fe009dd4113f984c",
 			"arch": "riscv64",
 			"parents": {
@@ -111821,6 +111864,122 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"nginx:1.31.11-alpine": {
+							"sourceId": "02ba7bf83a64423d8be116b5cf2af3a8c5d3bbd3ed6dcaa4fe009dd4113f984c",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"cc326eac2d3892e6bef443375c748cf4be27a9e2a8a0cde8bce8b3720f2174b9": {
+		"buildId": "cc326eac2d3892e6bef443375c748cf4be27a9e2a8a0cde8bce8b3720f2174b9",
+		"build": {
+			"img": "oisupport/staging-riscv64:cc326eac2d3892e6bef443375c748cf4be27a9e2a8a0cde8bce8b3720f2174b9",
+			"resolved": null,
+			"sourceId": "7cf91361882a01ea36fe0d6d40a7efe8952fa1c36feda24091d343e5c00982dd",
+			"arch": "riscv64",
+			"parents": {
+				"nginx:1.31.11-alpine": "sha256:3ad05c65072cfb26d70fe4acbb1f960c5cf40fc4b306b791caed027b30d6635e"
+			},
+			"resolvedParents": {
+				"nginx:1.31.11-alpine": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:3ad05c65072cfb26d70fe4acbb1f960c5cf40fc4b306b791caed027b30d6635e",
+							"size": 2499,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:203de82984748816b159129cac84938a82547687ab745ede35f5ea4620d02d05",
+								"org.opencontainers.image.base.name": "nginx:1.31.11-alpine-slim",
+								"org.opencontainers.image.created": "2026-12-13T20:08:06Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ab485c71bd20d14eaab231a71e4761decd0fa1e335e04a65e9444819ecd21fa8@sha256:3ad05c65072cfb26d70fe4acbb1f960c5cf40fc4b306b791caed027b30d6635e",
+								"org.opencontainers.image.revision": "0f97ccfcfb9b2c1947583e741d33ee2535953ffa",
+								"org.opencontainers.image.source": "https://github.com/nginx/docker-nginx.git#0f97ccfcfb9b2c1947583e741d33ee2535953ffa:mainline/alpine",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/nginx",
+								"org.opencontainers.image.version": "1.31.11-alpine"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:00b34bbb3eec9b7e0477baff5afe51554669b0bad9f751f9129b7048f778c6f4",
+							"size": 840,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ab485c71bd20d14eaab231a71e4761decd0fa1e335e04a65e9444819ecd21fa8@sha256:00b34bbb3eec9b7e0477baff5afe51554669b0bad9f751f9129b7048f778c6f4",
+								"vnd.docker.reference.digest": "sha256:3ad05c65072cfb26d70fe4acbb1f960c5cf40fc4b306b791caed027b30d6635e",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:ab485c71bd20d14eaab231a71e4761decd0fa1e335e04a65e9444819ecd21fa8@sha256:55fb330469ed85f359de9d5058c43999a474103f389679c93fba856bb8eed956"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "7cf91361882a01ea36fe0d6d40a7efe8952fa1c36feda24091d343e5c00982dd",
+			"reproducibleGitChecksum": "664fb38ca7b72c6de5eb66dc997ec21e9575bead55f4077c64f8e4ed573d9f55",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/nginx/docker-nginx.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "0f97ccfcfb9b2c1947583e741d33ee2535953ffa",
+					"Directory": "mainline/alpine-perl",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796834144
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"nginx:1.31.11-alpine-perl",
+						"nginx:mainline-alpine-perl",
+						"nginx:1-alpine-perl",
+						"nginx:1.31-alpine-perl",
+						"nginx:alpine-perl",
+						"nginx:1.31.11-alpine3.24-perl",
+						"nginx:mainline-alpine3.24-perl",
+						"nginx:1-alpine3.24-perl",
+						"nginx:1.31-alpine3.24-perl",
+						"nginx:alpine3.24-perl"
+					],
+					"archTags": [
+						"riscv64/nginx:1.31.11-alpine-perl",
+						"riscv64/nginx:mainline-alpine-perl",
+						"riscv64/nginx:1-alpine-perl",
+						"riscv64/nginx:1.31-alpine-perl",
+						"riscv64/nginx:alpine-perl",
+						"riscv64/nginx:1.31.11-alpine3.24-perl",
+						"riscv64/nginx:mainline-alpine3.24-perl",
+						"riscv64/nginx:1-alpine3.24-perl",
+						"riscv64/nginx:1.31-alpine3.24-perl",
+						"riscv64/nginx:alpine3.24-perl"
+					],
+					"froms": [
+						"nginx:1.31.11-alpine"
+					],
+					"lastStageFrom": "nginx:1.31.11-alpine",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
