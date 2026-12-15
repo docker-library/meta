@@ -33090,30 +33090,30 @@
 			}
 		}
 	},
-	"46cee707966e75ef4ab3d1653b5e0b45be56e7ef0075eeae72b70227540189ea": {
-		"sourceId": "46cee707966e75ef4ab3d1653b5e0b45be56e7ef0075eeae72b70227540189ea",
-		"reproducibleGitChecksum": "9fb4fa4ce1af58e251427a3dbde24dabc80b56a3b9ca8c863d6f1404bfdedd41",
+	"4ca33b960ccf7ed0552674437f014649b12b25e468836bdd18d8ea1e52ff868b": {
+		"sourceId": "4ca33b960ccf7ed0552674437f014649b12b25e468836bdd18d8ea1e52ff868b",
+		"reproducibleGitChecksum": "62b2b87c562b65f1adfe4f97a15e4167b20d3c214f14a4a901a82e68f2dc03f9",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/nim-lang/docker-images.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "af310b49a97b13145fbc0aa0875d23788f88e4ee",
-				"Directory": "dockerfiles/2.4.0",
+				"GitCommit": "d1f3b9fe98acf49a58bd15467845356aa0f8c41d",
+				"Directory": "dockerfiles/2.4.4",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1793350313
+				"SOURCE_DATE_EPOCH": 1797328417
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"nim:2.4.0",
+					"nim:2.4.4",
 					"nim:2.4",
 					"nim:2",
 					"nim:latest"
 				],
 				"archTags": [
-					"amd64/nim:2.4.0",
+					"amd64/nim:2.4.4",
 					"amd64/nim:2.4",
 					"amd64/nim:2",
 					"amd64/nim:latest"
@@ -33134,18 +33134,189 @@
 					}
 				}
 			},
-			"i386": {
+			"arm32v7": {
 				"tags": [
-					"nim:2.4.0",
+					"nim:2.4.4",
 					"nim:2.4",
 					"nim:2",
 					"nim:latest"
 				],
 				"archTags": [
-					"i386/nim:2.4.0",
+					"arm32v7/nim:2.4.4",
+					"arm32v7/nim:2.4",
+					"arm32v7/nim:2",
+					"arm32v7/nim:latest"
+				],
+				"froms": [
+					"debian:bookworm-slim"
+				],
+				"lastStageFrom": "debian:bookworm-slim",
+				"platformString": "linux/arm/v7",
+				"platform": {
+					"architecture": "arm",
+					"os": "linux",
+					"variant": "v7"
+				},
+				"parents": {
+					"debian:bookworm-slim": {
+						"sourceId": "963a9c1264b79f712869bb43a70394152c37196a3e575941ea2b18ed65157df8",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"nim:2.4.4",
+					"nim:2.4",
+					"nim:2",
+					"nim:latest"
+				],
+				"archTags": [
+					"arm64v8/nim:2.4.4",
+					"arm64v8/nim:2.4",
+					"arm64v8/nim:2",
+					"arm64v8/nim:latest"
+				],
+				"froms": [
+					"debian:bookworm-slim"
+				],
+				"lastStageFrom": "debian:bookworm-slim",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"debian:bookworm-slim": {
+						"sourceId": "8940f2891ca180beddf469c9a8824e925f2628c63c2f9fbb59e94c749faeb096",
+						"pin": null
+					}
+				}
+			},
+			"i386": {
+				"tags": [
+					"nim:2.4.4",
+					"nim:2.4",
+					"nim:2",
+					"nim:latest"
+				],
+				"archTags": [
+					"i386/nim:2.4.4",
 					"i386/nim:2.4",
 					"i386/nim:2",
 					"i386/nim:latest"
+				],
+				"froms": [
+					"debian:bookworm-slim"
+				],
+				"lastStageFrom": "debian:bookworm-slim",
+				"platformString": "linux/386",
+				"platform": {
+					"architecture": "386",
+					"os": "linux"
+				},
+				"parents": {
+					"debian:bookworm-slim": {
+						"sourceId": "b3b20fc29a89b726b30ba3d3ab2fba822e86b76866d38956f0450ba049f0efc5",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"b069e1bffcccbe2f70e299ef899063fd89c47c554a6970d3c8797eaac1580e53": {
+		"sourceId": "b069e1bffcccbe2f70e299ef899063fd89c47c554a6970d3c8797eaac1580e53",
+		"reproducibleGitChecksum": "1b687a818a191e32b9bfc13b452e5e207d29fe0afba689b4d59adf3d734a2e88",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/nim-lang/docker-images.git",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "d1f3b9fe98acf49a58bd15467845356aa0f8c41d",
+				"Directory": "dockerfiles/2.4.2",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1797328417
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"nim:2.4.2"
+				],
+				"archTags": [
+					"amd64/nim:2.4.2"
+				],
+				"froms": [
+					"debian:bookworm-slim"
+				],
+				"lastStageFrom": "debian:bookworm-slim",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"debian:bookworm-slim": {
+						"sourceId": "a0aa6192dfd28237ad7ae917953f1473a49d74b357a27fb95388dfc970802f27",
+						"pin": null
+					}
+				}
+			},
+			"arm32v7": {
+				"tags": [
+					"nim:2.4.2"
+				],
+				"archTags": [
+					"arm32v7/nim:2.4.2"
+				],
+				"froms": [
+					"debian:bookworm-slim"
+				],
+				"lastStageFrom": "debian:bookworm-slim",
+				"platformString": "linux/arm/v7",
+				"platform": {
+					"architecture": "arm",
+					"os": "linux",
+					"variant": "v7"
+				},
+				"parents": {
+					"debian:bookworm-slim": {
+						"sourceId": "963a9c1264b79f712869bb43a70394152c37196a3e575941ea2b18ed65157df8",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"nim:2.4.2"
+				],
+				"archTags": [
+					"arm64v8/nim:2.4.2"
+				],
+				"froms": [
+					"debian:bookworm-slim"
+				],
+				"lastStageFrom": "debian:bookworm-slim",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"debian:bookworm-slim": {
+						"sourceId": "8940f2891ca180beddf469c9a8824e925f2628c63c2f9fbb59e94c749faeb096",
+						"pin": null
+					}
+				}
+			},
+			"i386": {
+				"tags": [
+					"nim:2.4.2"
+				],
+				"archTags": [
+					"i386/nim:2.4.2"
 				],
 				"froms": [
 					"debian:bookworm-slim"
@@ -33172,11 +33343,11 @@
 			{
 				"GitRepo": "https://github.com/nim-lang/docker-images.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "af310b49a97b13145fbc0aa0875d23788f88e4ee",
+				"GitCommit": "d1f3b9fe98acf49a58bd15467845356aa0f8c41d",
 				"Directory": "dockerfiles/2.2.14",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1793350313
+				"SOURCE_DATE_EPOCH": 1797328417
 			}
 		],
 		"arches": {
