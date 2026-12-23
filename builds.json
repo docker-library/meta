@@ -841905,7 +841905,50 @@
 		"buildId": "f693d1519652b81d541d7c02c311fc596970bc2e84bbd919eddfe38cc9a658d5",
 		"build": {
 			"img": "oisupport/staging-riscv64:f693d1519652b81d541d7c02c311fc596970bc2e84bbd919eddfe38cc9a658d5",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:933680f50e0f87e8fedd565056730b623b894fa1f1246d4464e4255934e8144a",
+						"size": 1930,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:e80ec8948745d20aceb13c503b8d28fd213603643bba98e4911767d431584224",
+							"org.opencontainers.image.base.name": "debian:trixie-slim",
+							"org.opencontainers.image.created": "2026-12-23T19:10:33Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:f693d1519652b81d541d7c02c311fc596970bc2e84bbd919eddfe38cc9a658d5@sha256:933680f50e0f87e8fedd565056730b623b894fa1f1246d4464e4255934e8144a",
+							"org.opencontainers.image.revision": "9f818e83beee306d0f86d8aaf4fb9f16d8f8a741",
+							"org.opencontainers.image.source": "https://github.com/docker-library/ruby.git#9f818e83beee306d0f86d8aaf4fb9f16d8f8a741:4.0/slim-trixie",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/ruby",
+							"org.opencontainers.image.version": "4.0.10-slim-trixie"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:223d1ca811893401ef5c2d0ab4b6e5708c924794e8990e99d58c426ceb9aa0ec",
+						"size": 841,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:f693d1519652b81d541d7c02c311fc596970bc2e84bbd919eddfe38cc9a658d5@sha256:223d1ca811893401ef5c2d0ab4b6e5708c924794e8990e99d58c426ceb9aa0ec",
+							"vnd.docker.reference.digest": "sha256:933680f50e0f87e8fedd565056730b623b894fa1f1246d4464e4255934e8144a",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:f693d1519652b81d541d7c02c311fc596970bc2e84bbd919eddfe38cc9a658d5@sha256:93d3bc7fd529d3138a10861b807e98a3b0ed44f1f999e383a669fb180b8bb61b"
+				}
+			},
 			"sourceId": "b5e7819b3aadaabe16784d57bd2d215797bb118b48919d7361d5ddf7d4c026c5",
 			"arch": "riscv64",
 			"parents": {
@@ -1171076,6 +1171119,118 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"ruby:4.0-slim-trixie": {
+							"sourceId": "b5e7819b3aadaabe16784d57bd2d215797bb118b48919d7361d5ddf7d4c026c5",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"6081274426d9caacd52ce138af2451dced1795d5274f95398b3a46aecaa6b5fa": {
+		"buildId": "6081274426d9caacd52ce138af2451dced1795d5274f95398b3a46aecaa6b5fa",
+		"build": {
+			"img": "oisupport/staging-riscv64:6081274426d9caacd52ce138af2451dced1795d5274f95398b3a46aecaa6b5fa",
+			"resolved": null,
+			"sourceId": "14d50af489e78eee0ade9ba542f3aa8b0817e4c52fb55ab5766b5560b0038acf",
+			"arch": "riscv64",
+			"parents": {
+				"ruby:4.0-slim-trixie": "sha256:933680f50e0f87e8fedd565056730b623b894fa1f1246d4464e4255934e8144a"
+			},
+			"resolvedParents": {
+				"ruby:4.0-slim-trixie": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:933680f50e0f87e8fedd565056730b623b894fa1f1246d4464e4255934e8144a",
+							"size": 1930,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:e80ec8948745d20aceb13c503b8d28fd213603643bba98e4911767d431584224",
+								"org.opencontainers.image.base.name": "debian:trixie-slim",
+								"org.opencontainers.image.created": "2026-12-23T19:10:33Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:f693d1519652b81d541d7c02c311fc596970bc2e84bbd919eddfe38cc9a658d5@sha256:933680f50e0f87e8fedd565056730b623b894fa1f1246d4464e4255934e8144a",
+								"org.opencontainers.image.revision": "9f818e83beee306d0f86d8aaf4fb9f16d8f8a741",
+								"org.opencontainers.image.source": "https://github.com/docker-library/ruby.git#9f818e83beee306d0f86d8aaf4fb9f16d8f8a741:4.0/slim-trixie",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/ruby",
+								"org.opencontainers.image.version": "4.0.10-slim-trixie"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:223d1ca811893401ef5c2d0ab4b6e5708c924794e8990e99d58c426ceb9aa0ec",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:f693d1519652b81d541d7c02c311fc596970bc2e84bbd919eddfe38cc9a658d5@sha256:223d1ca811893401ef5c2d0ab4b6e5708c924794e8990e99d58c426ceb9aa0ec",
+								"vnd.docker.reference.digest": "sha256:933680f50e0f87e8fedd565056730b623b894fa1f1246d4464e4255934e8144a",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:f693d1519652b81d541d7c02c311fc596970bc2e84bbd919eddfe38cc9a658d5@sha256:93d3bc7fd529d3138a10861b807e98a3b0ed44f1f999e383a669fb180b8bb61b"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "14d50af489e78eee0ade9ba542f3aa8b0817e4c52fb55ab5766b5560b0038acf",
+			"reproducibleGitChecksum": "51953baada6f874335ea4083ab2893575798c61800498e4a7e1a0f08df3c068d",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/docker-library/redmine.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "d378a4938101b1eca9bf8976e35d2c8c4ba1505b",
+					"Directory": "7.0/trixie",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796262970
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"redmine:7.0.4",
+						"redmine:7.0",
+						"redmine:7",
+						"redmine:latest",
+						"redmine:7.0.4-trixie",
+						"redmine:7.0-trixie",
+						"redmine:7-trixie",
+						"redmine:trixie"
+					],
+					"archTags": [
+						"riscv64/redmine:7.0.4",
+						"riscv64/redmine:7.0",
+						"riscv64/redmine:7",
+						"riscv64/redmine:latest",
+						"riscv64/redmine:7.0.4-trixie",
+						"riscv64/redmine:7.0-trixie",
+						"riscv64/redmine:7-trixie",
+						"riscv64/redmine:trixie"
+					],
+					"froms": [
+						"ruby:4.0-slim-trixie"
+					],
+					"lastStageFrom": "ruby:4.0-slim-trixie",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
