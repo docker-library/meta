@@ -803690,7 +803690,50 @@
 		"buildId": "094c744c9ecebe4da74cbb2c48c84b37ff93be72c966674b8492c657aef2a5d4",
 		"build": {
 			"img": "oisupport/staging-riscv64:094c744c9ecebe4da74cbb2c48c84b37ff93be72c966674b8492c657aef2a5d4",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:8f301e9554d32985f531617cb3ce8ea33b127404d425c983b3e18169f7441bdd",
+						"size": 1748,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:e80ec8948745d20aceb13c503b8d28fd213603643bba98e4911767d431584224",
+							"org.opencontainers.image.base.name": "debian:trixie-slim",
+							"org.opencontainers.image.created": "2026-12-23T12:56:41Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:094c744c9ecebe4da74cbb2c48c84b37ff93be72c966674b8492c657aef2a5d4@sha256:8f301e9554d32985f531617cb3ce8ea33b127404d425c983b3e18169f7441bdd",
+							"org.opencontainers.image.revision": "152874b138f0b1c4699fbdcb52b174608cfbfff5",
+							"org.opencontainers.image.source": "https://github.com/docker-library/python.git#152874b138f0b1c4699fbdcb52b174608cfbfff5:3.13/slim-trixie",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/python",
+							"org.opencontainers.image.version": "3.13.18-slim-trixie"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:7077905d79a38dbc8850df6555632740b0f42a2d17308a0aea62ed4aa03cef43",
+						"size": 841,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:094c744c9ecebe4da74cbb2c48c84b37ff93be72c966674b8492c657aef2a5d4@sha256:7077905d79a38dbc8850df6555632740b0f42a2d17308a0aea62ed4aa03cef43",
+							"vnd.docker.reference.digest": "sha256:8f301e9554d32985f531617cb3ce8ea33b127404d425c983b3e18169f7441bdd",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:094c744c9ecebe4da74cbb2c48c84b37ff93be72c966674b8492c657aef2a5d4@sha256:648d93d686fd09963ae8ed11459a8803bb72c0a94f828f652bf6c60c6e80ec5e"
+				}
+			},
 			"sourceId": "14a598a8c93423e6276b58a3aa91812ca3a1a08650f1a401c0bf838e5cb57ca6",
 			"arch": "riscv64",
 			"parents": {
@@ -1117467,6 +1117510,118 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"python:3.13-slim-trixie": {
+							"sourceId": "14a598a8c93423e6276b58a3aa91812ca3a1a08650f1a401c0bf838e5cb57ca6",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"e10740e381a16a7086241df84e9ee6fab398a50b8d58c79a16f4ac211eaaa3b3": {
+		"buildId": "e10740e381a16a7086241df84e9ee6fab398a50b8d58c79a16f4ac211eaaa3b3",
+		"build": {
+			"img": "oisupport/staging-riscv64:e10740e381a16a7086241df84e9ee6fab398a50b8d58c79a16f4ac211eaaa3b3",
+			"resolved": null,
+			"sourceId": "3d9c99062819f92cba5df722ffc9361804403c37a1fe66e01738c1cdef3a2ed0",
+			"arch": "riscv64",
+			"parents": {
+				"python:3.13-slim-trixie": "sha256:8f301e9554d32985f531617cb3ce8ea33b127404d425c983b3e18169f7441bdd"
+			},
+			"resolvedParents": {
+				"python:3.13-slim-trixie": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:8f301e9554d32985f531617cb3ce8ea33b127404d425c983b3e18169f7441bdd",
+							"size": 1748,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:e80ec8948745d20aceb13c503b8d28fd213603643bba98e4911767d431584224",
+								"org.opencontainers.image.base.name": "debian:trixie-slim",
+								"org.opencontainers.image.created": "2026-12-23T12:56:41Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:094c744c9ecebe4da74cbb2c48c84b37ff93be72c966674b8492c657aef2a5d4@sha256:8f301e9554d32985f531617cb3ce8ea33b127404d425c983b3e18169f7441bdd",
+								"org.opencontainers.image.revision": "152874b138f0b1c4699fbdcb52b174608cfbfff5",
+								"org.opencontainers.image.source": "https://github.com/docker-library/python.git#152874b138f0b1c4699fbdcb52b174608cfbfff5:3.13/slim-trixie",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/python",
+								"org.opencontainers.image.version": "3.13.18-slim-trixie"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:7077905d79a38dbc8850df6555632740b0f42a2d17308a0aea62ed4aa03cef43",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:094c744c9ecebe4da74cbb2c48c84b37ff93be72c966674b8492c657aef2a5d4@sha256:7077905d79a38dbc8850df6555632740b0f42a2d17308a0aea62ed4aa03cef43",
+								"vnd.docker.reference.digest": "sha256:8f301e9554d32985f531617cb3ce8ea33b127404d425c983b3e18169f7441bdd",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:094c744c9ecebe4da74cbb2c48c84b37ff93be72c966674b8492c657aef2a5d4@sha256:648d93d686fd09963ae8ed11459a8803bb72c0a94f828f652bf6c60c6e80ec5e"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "3d9c99062819f92cba5df722ffc9361804403c37a1fe66e01738c1cdef3a2ed0",
+			"reproducibleGitChecksum": "fe16244362359e22ef5e0f741d2169207c096e3871ca78e02097841748aaab39",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/hylang/docker-hylang.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "0da209cc0fa6dc06c58d4d85a662f3ec40f1cdab",
+					"Directory": "latest/python3.13-trixie",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796766970
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"hylang:1.3.1-python3.13-trixie",
+						"hylang:1.3-python3.13-trixie",
+						"hylang:1-python3.13-trixie",
+						"hylang:python3.13-trixie",
+						"hylang:1.3.1-python3.13",
+						"hylang:1.3-python3.13",
+						"hylang:1-python3.13",
+						"hylang:python3.13"
+					],
+					"archTags": [
+						"riscv64/hylang:1.3.1-python3.13-trixie",
+						"riscv64/hylang:1.3-python3.13-trixie",
+						"riscv64/hylang:1-python3.13-trixie",
+						"riscv64/hylang:python3.13-trixie",
+						"riscv64/hylang:1.3.1-python3.13",
+						"riscv64/hylang:1.3-python3.13",
+						"riscv64/hylang:1-python3.13",
+						"riscv64/hylang:python3.13"
+					],
+					"froms": [
+						"python:3.13-slim-trixie"
+					],
+					"lastStageFrom": "python:3.13-slim-trixie",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
