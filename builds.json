@@ -122584,7 +122584,50 @@
 		"buildId": "edabc6e2943b25a99dec15673c8119e6d6c06aaead656193ac99e13583325479",
 		"build": {
 			"img": "oisupport/staging-riscv64:edabc6e2943b25a99dec15673c8119e6d6c06aaead656193ac99e13583325479",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:a644b38fd034dd57b8e31cbedafb13a92f4b10f639ab4e09679c13569f1778b1",
+						"size": 3635,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.base.digest": "sha256:e80ec8948745d20aceb13c503b8d28fd213603643bba98e4911767d431584224",
+							"org.opencontainers.image.base.name": "debian:trixie-slim",
+							"org.opencontainers.image.created": "2026-12-26T08:42:53Z",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:edabc6e2943b25a99dec15673c8119e6d6c06aaead656193ac99e13583325479@sha256:a644b38fd034dd57b8e31cbedafb13a92f4b10f639ab4e09679c13569f1778b1",
+							"org.opencontainers.image.revision": "2e2631b4be576f69de4b390f3d168a06580231cc",
+							"org.opencontainers.image.source": "https://github.com/docker-library/php.git#2e2631b4be576f69de4b390f3d168a06580231cc:8.6/trixie/apache",
+							"org.opencontainers.image.url": "https://hub.docker.com/_/php",
+							"org.opencontainers.image.version": "8.6.1-apache-trixie"
+						},
+						"platform": {
+							"architecture": "riscv64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:47b511f955893a8f358c4cc1edba3e18bbcf8fb27c8d8bdf077bbd800dedc556",
+						"size": 841,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "riscv64",
+							"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:edabc6e2943b25a99dec15673c8119e6d6c06aaead656193ac99e13583325479@sha256:47b511f955893a8f358c4cc1edba3e18bbcf8fb27c8d8bdf077bbd800dedc556",
+							"vnd.docker.reference.digest": "sha256:a644b38fd034dd57b8e31cbedafb13a92f4b10f639ab4e09679c13569f1778b1",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					}
+				],
+				"annotations": {
+					"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:edabc6e2943b25a99dec15673c8119e6d6c06aaead656193ac99e13583325479@sha256:f3bf6b636fbe1fd35dc689f6b2abeb2a5e361ef7010b89223a697c05fdd474cc"
+				}
+			},
 			"sourceId": "41042dc90eee9f019b60eba92c7c3c782adac1e51e806ed9ec1caff80912637c",
 			"arch": "riscv64",
 			"parents": {
@@ -269578,6 +269621,118 @@
 					"platformString": "linux/ppc64le",
 					"platform": {
 						"architecture": "ppc64le",
+						"os": "linux"
+					},
+					"parents": {
+						"php:8.6-apache": {
+							"sourceId": "41042dc90eee9f019b60eba92c7c3c782adac1e51e806ed9ec1caff80912637c",
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"91f409dabcc1650da379338b59854d156130f9d38871545e50bdd08fbf0d093f": {
+		"buildId": "91f409dabcc1650da379338b59854d156130f9d38871545e50bdd08fbf0d093f",
+		"build": {
+			"img": "oisupport/staging-riscv64:91f409dabcc1650da379338b59854d156130f9d38871545e50bdd08fbf0d093f",
+			"resolved": null,
+			"sourceId": "ce74c68822daa187af9e6996541c4502b07f4a86c8fc83146f9d03fcc30f4fdc",
+			"arch": "riscv64",
+			"parents": {
+				"php:8.6-apache": "sha256:a644b38fd034dd57b8e31cbedafb13a92f4b10f639ab4e09679c13569f1778b1"
+			},
+			"resolvedParents": {
+				"php:8.6-apache": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:a644b38fd034dd57b8e31cbedafb13a92f4b10f639ab4e09679c13569f1778b1",
+							"size": 3635,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.base.digest": "sha256:e80ec8948745d20aceb13c503b8d28fd213603643bba98e4911767d431584224",
+								"org.opencontainers.image.base.name": "debian:trixie-slim",
+								"org.opencontainers.image.created": "2026-12-26T08:42:53Z",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:edabc6e2943b25a99dec15673c8119e6d6c06aaead656193ac99e13583325479@sha256:a644b38fd034dd57b8e31cbedafb13a92f4b10f639ab4e09679c13569f1778b1",
+								"org.opencontainers.image.revision": "2e2631b4be576f69de4b390f3d168a06580231cc",
+								"org.opencontainers.image.source": "https://github.com/docker-library/php.git#2e2631b4be576f69de4b390f3d168a06580231cc:8.6/trixie/apache",
+								"org.opencontainers.image.url": "https://hub.docker.com/_/php",
+								"org.opencontainers.image.version": "8.6.1-apache-trixie"
+							},
+							"platform": {
+								"architecture": "riscv64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:47b511f955893a8f358c4cc1edba3e18bbcf8fb27c8d8bdf077bbd800dedc556",
+							"size": 841,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "riscv64",
+								"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:edabc6e2943b25a99dec15673c8119e6d6c06aaead656193ac99e13583325479@sha256:47b511f955893a8f358c4cc1edba3e18bbcf8fb27c8d8bdf077bbd800dedc556",
+								"vnd.docker.reference.digest": "sha256:a644b38fd034dd57b8e31cbedafb13a92f4b10f639ab4e09679c13569f1778b1",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						}
+					],
+					"annotations": {
+						"org.opencontainers.image.ref.name": "oisupport/staging-riscv64:edabc6e2943b25a99dec15673c8119e6d6c06aaead656193ac99e13583325479@sha256:f3bf6b636fbe1fd35dc689f6b2abeb2a5e361ef7010b89223a697c05fdd474cc"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "ce74c68822daa187af9e6996541c4502b07f4a86c8fc83146f9d03fcc30f4fdc",
+			"reproducibleGitChecksum": "8c157a1ff6f003ce06c59fbe9ae43fcdeea9494dec947fe5c642180e6af951ab",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/docker-library/wordpress.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "fc1a546d6def72c1f3cd43cbc63d7320678243ca",
+					"Directory": "latest/php8.6/apache",
+					"File": "Dockerfile",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1796756170
+				}
+			],
+			"arches": {
+				"riscv64": {
+					"tags": [
+						"wordpress:7.2.0-php8.6-apache",
+						"wordpress:7.2-php8.6-apache",
+						"wordpress:7-php8.6-apache",
+						"wordpress:php8.6-apache",
+						"wordpress:7.2.0-php8.6",
+						"wordpress:7.2-php8.6",
+						"wordpress:7-php8.6",
+						"wordpress:php8.6"
+					],
+					"archTags": [
+						"riscv64/wordpress:7.2.0-php8.6-apache",
+						"riscv64/wordpress:7.2-php8.6-apache",
+						"riscv64/wordpress:7-php8.6-apache",
+						"riscv64/wordpress:php8.6-apache",
+						"riscv64/wordpress:7.2.0-php8.6",
+						"riscv64/wordpress:7.2-php8.6",
+						"riscv64/wordpress:7-php8.6",
+						"riscv64/wordpress:php8.6"
+					],
+					"froms": [
+						"php:8.6-apache"
+					],
+					"lastStageFrom": "php:8.6-apache",
+					"platformString": "linux/riscv64",
+					"platform": {
+						"architecture": "riscv64",
 						"os": "linux"
 					},
 					"parents": {
