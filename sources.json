@@ -91783,32 +91783,32 @@
 			}
 		}
 	},
-	"1639e4fe1728df90ce0666b293d61c463b092cb180cc5a7180d9d587dab37910": {
-		"sourceId": "1639e4fe1728df90ce0666b293d61c463b092cb180cc5a7180d9d587dab37910",
-		"reproducibleGitChecksum": "874acd2945af2bedf4a9c8f3b55b7f5c389cfc50d23d0aba8d02740037f9a1fd",
+	"54d19430e63dddaecd040e9f6efed14432c6e8b70a3d956a2b206dda99bed9a7": {
+		"sourceId": "54d19430e63dddaecd040e9f6efed14432c6e8b70a3d956a2b206dda99bed9a7",
+		"reproducibleGitChecksum": "beed6b2d05aa18d0980f2c9f5270c39fcad8f737fa0a44243de5d086c19303e7",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/couchbase/docker",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "9a53f4a7ac9bfa2013d87f0dc556ac0f759690a3",
-				"Directory": "enterprise/couchbase-server/8.0.4",
+				"GitCommit": "fe8c013dbd7b66dcf365943908f82f618fdbf314",
+				"Directory": "enterprise/couchbase-server/8.0.5",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1795213736
+				"SOURCE_DATE_EPOCH": 1798004801
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"couchbase:8.0.4",
+					"couchbase:8.0.5",
 					"couchbase:enterprise",
-					"couchbase:enterprise-8.0.4",
+					"couchbase:enterprise-8.0.5",
 					"couchbase:latest"
 				],
 				"archTags": [
-					"amd64/couchbase:8.0.4",
+					"amd64/couchbase:8.0.5",
 					"amd64/couchbase:enterprise",
-					"amd64/couchbase:enterprise-8.0.4",
+					"amd64/couchbase:enterprise-8.0.5",
 					"amd64/couchbase:latest"
 				],
 				"froms": [
@@ -91829,16 +91829,84 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"couchbase:8.0.4",
+					"couchbase:8.0.5",
 					"couchbase:enterprise",
-					"couchbase:enterprise-8.0.4",
+					"couchbase:enterprise-8.0.5",
 					"couchbase:latest"
 				],
 				"archTags": [
-					"arm64v8/couchbase:8.0.4",
+					"arm64v8/couchbase:8.0.5",
 					"arm64v8/couchbase:enterprise",
-					"arm64v8/couchbase:enterprise-8.0.4",
+					"arm64v8/couchbase:enterprise-8.0.5",
 					"arm64v8/couchbase:latest"
+				],
+				"froms": [
+					"ubuntu:24.04"
+				],
+				"lastStageFrom": "ubuntu:24.04",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"ubuntu:24.04": {
+						"sourceId": "6a0cbe29ee25087abdfb1ca8aa0c1afd2c3df3b8a507b5fa036a69734132f09c",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"1639e4fe1728df90ce0666b293d61c463b092cb180cc5a7180d9d587dab37910": {
+		"sourceId": "1639e4fe1728df90ce0666b293d61c463b092cb180cc5a7180d9d587dab37910",
+		"reproducibleGitChecksum": "874acd2945af2bedf4a9c8f3b55b7f5c389cfc50d23d0aba8d02740037f9a1fd",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/couchbase/docker",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "9a53f4a7ac9bfa2013d87f0dc556ac0f759690a3",
+				"Directory": "enterprise/couchbase-server/8.0.4",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1795213736
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"couchbase:8.0.4",
+					"couchbase:enterprise-8.0.4"
+				],
+				"archTags": [
+					"amd64/couchbase:8.0.4",
+					"amd64/couchbase:enterprise-8.0.4"
+				],
+				"froms": [
+					"ubuntu:24.04"
+				],
+				"lastStageFrom": "ubuntu:24.04",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"ubuntu:24.04": {
+						"sourceId": "cc4dafd3420aab0d683c8d362ebfeb9add4f0e30946f8369144293ede83c535c",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"couchbase:8.0.4",
+					"couchbase:enterprise-8.0.4"
+				],
+				"archTags": [
+					"arm64v8/couchbase:8.0.4",
+					"arm64v8/couchbase:enterprise-8.0.4"
 				],
 				"froms": [
 					"ubuntu:24.04"
@@ -92915,6 +92983,74 @@
 				],
 				"archTags": [
 					"arm64v8/couchbase:community-7.6.2"
+				],
+				"froms": [
+					"ubuntu:24.04"
+				],
+				"lastStageFrom": "ubuntu:24.04",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"ubuntu:24.04": {
+						"sourceId": "6a0cbe29ee25087abdfb1ca8aa0c1afd2c3df3b8a507b5fa036a69734132f09c",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"caf373c8cbc3d12f644bf385caa0bd60bba6ba722dd6e22145baf16f6a480819": {
+		"sourceId": "caf373c8cbc3d12f644bf385caa0bd60bba6ba722dd6e22145baf16f6a480819",
+		"reproducibleGitChecksum": "6e462803df210638d1c2281938bab87f9c0c86241831caf3bae1d0bfec5261b1",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/couchbase/docker",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "9253e4c90c500265d19867be0f96710f8f67251f",
+				"Directory": "enterprise/couchbase-server/7.6.14",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1797961452
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"couchbase:7.6.14",
+					"couchbase:enterprise-7.6.14"
+				],
+				"archTags": [
+					"amd64/couchbase:7.6.14",
+					"amd64/couchbase:enterprise-7.6.14"
+				],
+				"froms": [
+					"ubuntu:24.04"
+				],
+				"lastStageFrom": "ubuntu:24.04",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"ubuntu:24.04": {
+						"sourceId": "cc4dafd3420aab0d683c8d362ebfeb9add4f0e30946f8369144293ede83c535c",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"couchbase:7.6.14",
+					"couchbase:enterprise-7.6.14"
+				],
+				"archTags": [
+					"arm64v8/couchbase:7.6.14",
+					"arm64v8/couchbase:enterprise-7.6.14"
 				],
 				"froms": [
 					"ubuntu:24.04"
@@ -259177,18 +259313,18 @@
 			}
 		}
 	},
-	"62d44fcd02ede6382eedc35cb4451dbb6be5ccc62e0b33f61282e1f0b9753a67": {
-		"sourceId": "62d44fcd02ede6382eedc35cb4451dbb6be5ccc62e0b33f61282e1f0b9753a67",
-		"reproducibleGitChecksum": "c0a5e6ce8d40a2353eb1acd06f270c568fe98687c042ceb2d12a57e928a0b4ba",
+	"557a18b7531c1a1d2b613bee2877b4f30651dcf2eae365c094b4195747df91a9": {
+		"sourceId": "557a18b7531c1a1d2b613bee2877b4f30651dcf2eae365c094b4195747df91a9",
+		"reproducibleGitChecksum": "51dfa27f2305322413aa59e7cde60ffb908789318489b402bbb06880efdddeb5",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-25/latest",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -259279,30 +259415,30 @@
 			}
 		}
 	},
-	"f55d5609914f1745791bafba25510109f58449cab8e8baf2d431065290a18830": {
-		"sourceId": "f55d5609914f1745791bafba25510109f58449cab8e8baf2d431065290a18830",
-		"reproducibleGitChecksum": "34996a368aadee1fded733a91728dd1490b757b52112fd0a2a115a93f5ebc9eb",
+	"c83f18740ac57cee9d12ad57617cb15d1361b3e658e192d1f22e0be93d3081fa": {
+		"sourceId": "c83f18740ac57cee9d12ad57617cb15d1361b3e658e192d1f22e0be93d3081fa",
+		"reproducibleGitChecksum": "2b2ecd4ddd3d849e880762c3011bb0a99edc43bcc823861977c3593cac0fdd5f",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-8/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-8-bookworm",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-8-tools-deps-bookworm"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-8-bookworm",
-					"amd64/clojure:temurin-8-tools-deps-1.12.8.1686-bookworm",
+					"amd64/clojure:temurin-8-tools-deps-1.12.8.1691-bookworm",
 					"amd64/clojure:temurin-8-tools-deps-bookworm"
 				],
 				"froms": [
@@ -259329,12 +259465,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-8-bookworm",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-8-tools-deps-bookworm"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-8-bookworm",
-					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1686-bookworm",
+					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1691-bookworm",
 					"arm64v8/clojure:temurin-8-tools-deps-bookworm"
 				],
 				"froms": [
@@ -259362,12 +259498,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-8-bookworm",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-8-tools-deps-bookworm"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-8-bookworm",
-					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1686-bookworm",
+					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1691-bookworm",
 					"ppc64le/clojure:temurin-8-tools-deps-bookworm"
 				],
 				"froms": [
@@ -259393,30 +259529,30 @@
 			}
 		}
 	},
-	"acef4b61b089fad3e425a89f8721a2d53efcce47fea26dab1dc0e2c28e5890ee": {
-		"sourceId": "acef4b61b089fad3e425a89f8721a2d53efcce47fea26dab1dc0e2c28e5890ee",
-		"reproducibleGitChecksum": "a185d7e2f77059ced3633eb0b05568f7a984e2891f96a4ff692a2d93f1fdefdd",
+	"7587d768de597545d0b760ce1032ea19892e478aa096f028ae341ec6d3416476": {
+		"sourceId": "7587d768de597545d0b760ce1032ea19892e478aa096f028ae341ec6d3416476",
+		"reproducibleGitChecksum": "2cc11cf2ce30abfaa1fc59ce4c554946a019a06fea3897fbec7e30796b51178e",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-8/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-8-bookworm-slim",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-8-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-8-bookworm-slim",
-					"amd64/clojure:temurin-8-tools-deps-1.12.8.1686-bookworm-slim",
+					"amd64/clojure:temurin-8-tools-deps-1.12.8.1691-bookworm-slim",
 					"amd64/clojure:temurin-8-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -259443,12 +259579,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-8-bookworm-slim",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-8-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-8-bookworm-slim",
-					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1686-bookworm-slim",
+					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1691-bookworm-slim",
 					"arm64v8/clojure:temurin-8-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -259476,12 +259612,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-8-bookworm-slim",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-8-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-8-bookworm-slim",
-					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1686-bookworm-slim",
+					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1691-bookworm-slim",
 					"ppc64le/clojure:temurin-8-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -259507,30 +259643,30 @@
 			}
 		}
 	},
-	"11f3bd14977a105c68833b6ceff3b3e2ab031b0221bcbebfe7a5940675a5e3f1": {
-		"sourceId": "11f3bd14977a105c68833b6ceff3b3e2ab031b0221bcbebfe7a5940675a5e3f1",
-		"reproducibleGitChecksum": "92c6d34acdda0699e60b661af1d2f509ee2adeb42c82d2ff6179a961f7d63168",
+	"a4ea3b8c27ae8859a886cef7d34cabd4392f31f215540eb94cb53533a761c008": {
+		"sourceId": "a4ea3b8c27ae8859a886cef7d34cabd4392f31f215540eb94cb53533a761c008",
+		"reproducibleGitChecksum": "08ad770ccb3f4a21547017e03e86995f1cd6b7984a76e8364199797965950cc6",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-8-jdk-jammy/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-8-jammy",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-8-tools-deps-jammy"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-8-jammy",
-					"amd64/clojure:temurin-8-tools-deps-1.12.8.1686-jammy",
+					"amd64/clojure:temurin-8-tools-deps-1.12.8.1691-jammy",
 					"amd64/clojure:temurin-8-tools-deps-jammy"
 				],
 				"froms": [
@@ -259552,12 +259688,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-8-jammy",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-8-tools-deps-jammy"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-8-jammy",
-					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1686-jammy",
+					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1691-jammy",
 					"arm64v8/clojure:temurin-8-tools-deps-jammy"
 				],
 				"froms": [
@@ -259580,12 +259716,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-8-jammy",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-8-tools-deps-jammy"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-8-jammy",
-					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1686-jammy",
+					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1691-jammy",
 					"ppc64le/clojure:temurin-8-tools-deps-jammy"
 				],
 				"froms": [
@@ -259606,18 +259742,18 @@
 			}
 		}
 	},
-	"ed9f296ea4c450c7b1c083ff67c1ae6ea06e161b94faff7e7f02b0d2b2400b0b": {
-		"sourceId": "ed9f296ea4c450c7b1c083ff67c1ae6ea06e161b94faff7e7f02b0d2b2400b0b",
-		"reproducibleGitChecksum": "1a65e911ad43460cd88727c56f54b80befc8cce89f9114093916bd9270e93927",
+	"efdfff5713737a4c6880db2e81b0c3370c0622deab36c0579cbffcacabcafd77": {
+		"sourceId": "efdfff5713737a4c6880db2e81b0c3370c0622deab36c0579cbffcacabcafd77",
+		"reproducibleGitChecksum": "23604eca4770e207affcc98962296605c0d14c46c489cbbf3e49ee0a062dddb2",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-8-jdk-noble/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -259625,15 +259761,15 @@
 				"tags": [
 					"clojure:temurin-8-noble",
 					"clojure:temurin-8-tools-deps",
-					"clojure:temurin-8-tools-deps-1.12.8.1686",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-8-tools-deps-1.12.8.1691",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-8-tools-deps-noble"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-8-noble",
 					"amd64/clojure:temurin-8-tools-deps",
-					"amd64/clojure:temurin-8-tools-deps-1.12.8.1686",
-					"amd64/clojure:temurin-8-tools-deps-1.12.8.1686-noble",
+					"amd64/clojure:temurin-8-tools-deps-1.12.8.1691",
+					"amd64/clojure:temurin-8-tools-deps-1.12.8.1691-noble",
 					"amd64/clojure:temurin-8-tools-deps-noble"
 				],
 				"froms": [
@@ -259656,15 +259792,15 @@
 				"tags": [
 					"clojure:temurin-8-noble",
 					"clojure:temurin-8-tools-deps",
-					"clojure:temurin-8-tools-deps-1.12.8.1686",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-8-tools-deps-1.12.8.1691",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-8-tools-deps-noble"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-8-noble",
 					"arm64v8/clojure:temurin-8-tools-deps",
-					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1686",
-					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1686-noble",
+					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1691",
+					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1691-noble",
 					"arm64v8/clojure:temurin-8-tools-deps-noble"
 				],
 				"froms": [
@@ -259688,15 +259824,15 @@
 				"tags": [
 					"clojure:temurin-8-noble",
 					"clojure:temurin-8-tools-deps",
-					"clojure:temurin-8-tools-deps-1.12.8.1686",
-					"clojure:temurin-8-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-8-tools-deps-1.12.8.1691",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-8-tools-deps-noble"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-8-noble",
 					"ppc64le/clojure:temurin-8-tools-deps",
-					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1686",
-					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1686-noble",
+					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1691",
+					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1691-noble",
 					"ppc64le/clojure:temurin-8-tools-deps-noble"
 				],
 				"froms": [
@@ -259717,29 +259853,29 @@
 			}
 		}
 	},
-	"963ee4e4ce246d30fe2809e32d98fdd710aa6b14ca7f6bf7a6347a9dcb0a42e8": {
-		"sourceId": "963ee4e4ce246d30fe2809e32d98fdd710aa6b14ca7f6bf7a6347a9dcb0a42e8",
-		"reproducibleGitChecksum": "1b34200e4c1bea09287f618c1a4418372fc7cd414bd1198bb3b24776e50d435e",
+	"c5d13114d59ac8304cb42ec01f8b2f11bf86516cb0392dd13b1f8c546c617569": {
+		"sourceId": "c5d13114d59ac8304cb42ec01f8b2f11bf86516cb0392dd13b1f8c546c617569",
+		"reproducibleGitChecksum": "f172fc611c9b3bc24a6d3f331d14c694fdfbd2a3290718a510981b932ff4ca7e",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-8/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-8-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-8-tools-deps-trixie",
 					"clojure:temurin-8-trixie"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-8-tools-deps-1.12.8.1686-trixie",
+					"amd64/clojure:temurin-8-tools-deps-1.12.8.1691-trixie",
 					"amd64/clojure:temurin-8-tools-deps-trixie",
 					"amd64/clojure:temurin-8-trixie"
 				],
@@ -259766,12 +259902,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-8-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-8-tools-deps-trixie",
 					"clojure:temurin-8-trixie"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1686-trixie",
+					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1691-trixie",
 					"arm64v8/clojure:temurin-8-tools-deps-trixie",
 					"arm64v8/clojure:temurin-8-trixie"
 				],
@@ -259799,12 +259935,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-8-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-8-tools-deps-trixie",
 					"clojure:temurin-8-trixie"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1686-trixie",
+					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1691-trixie",
 					"ppc64le/clojure:temurin-8-tools-deps-trixie",
 					"ppc64le/clojure:temurin-8-trixie"
 				],
@@ -259831,29 +259967,29 @@
 			}
 		}
 	},
-	"662655fc79cbf150fd22a82bd44e7c2d480c75d8878dc033cd17205f445a0d2c": {
-		"sourceId": "662655fc79cbf150fd22a82bd44e7c2d480c75d8878dc033cd17205f445a0d2c",
-		"reproducibleGitChecksum": "7b73307d60ec23c9906d16abf76fd924aaf50ed5f3e249d519343d9870c43091",
+	"070ff98e2c393ccfa345746fe4be587fe6af4faffc1562190765fec879c0567e": {
+		"sourceId": "070ff98e2c393ccfa345746fe4be587fe6af4faffc1562190765fec879c0567e",
+		"reproducibleGitChecksum": "97991c6f9f05dc722d093fc203716f6f06fc22a96874a23a7ba81597f5edaffe",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-8/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-8-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-8-tools-deps-trixie-slim",
 					"clojure:temurin-8-trixie-slim"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-8-tools-deps-1.12.8.1686-trixie-slim",
+					"amd64/clojure:temurin-8-tools-deps-1.12.8.1691-trixie-slim",
 					"amd64/clojure:temurin-8-tools-deps-trixie-slim",
 					"amd64/clojure:temurin-8-trixie-slim"
 				],
@@ -259880,12 +260016,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-8-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-8-tools-deps-trixie-slim",
 					"clojure:temurin-8-trixie-slim"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1686-trixie-slim",
+					"arm64v8/clojure:temurin-8-tools-deps-1.12.8.1691-trixie-slim",
 					"arm64v8/clojure:temurin-8-tools-deps-trixie-slim",
 					"arm64v8/clojure:temurin-8-trixie-slim"
 				],
@@ -259913,12 +260049,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-8-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-8-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-8-tools-deps-trixie-slim",
 					"clojure:temurin-8-trixie-slim"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1686-trixie-slim",
+					"ppc64le/clojure:temurin-8-tools-deps-1.12.8.1691-trixie-slim",
 					"ppc64le/clojure:temurin-8-tools-deps-trixie-slim",
 					"ppc64le/clojure:temurin-8-trixie-slim"
 				],
@@ -259952,11 +260088,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-11-jdk-alpine/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -259994,11 +260130,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-11/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -260102,11 +260238,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-11/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -260210,11 +260346,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-11-jdk-jammy/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -260303,11 +260439,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-11-jdk-noble/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -260408,11 +260544,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-11/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -260516,11 +260652,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-11/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -260617,30 +260753,30 @@
 			}
 		}
 	},
-	"2958ebae1dc123100312434b4ffa8646ea7a1c5cdf79db16b5bce8c17f8f9778": {
-		"sourceId": "2958ebae1dc123100312434b4ffa8646ea7a1c5cdf79db16b5bce8c17f8f9778",
-		"reproducibleGitChecksum": "98adb35b0d474864f9d5777ded546ed4630ea21f4368d97b73f27e9ddb341cb3",
+	"d096144c34cfdbff3a9e1bd2b2c0b1b8920d3469b083f3a5e880c6c5d33ef223": {
+		"sourceId": "d096144c34cfdbff3a9e1bd2b2c0b1b8920d3469b083f3a5e880c6c5d33ef223",
+		"reproducibleGitChecksum": "913fce92160685a0b1baf918b77d4872ba0f23d970df8d21ad0f6f60a8c26e9c",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-11-jdk-alpine/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-11-alpine",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-alpine",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-alpine",
 					"clojure:temurin-11-tools-deps-alpine"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-11-alpine",
-					"amd64/clojure:temurin-11-tools-deps-1.12.8.1686-alpine",
+					"amd64/clojure:temurin-11-tools-deps-1.12.8.1691-alpine",
 					"amd64/clojure:temurin-11-tools-deps-alpine"
 				],
 				"froms": [
@@ -260661,30 +260797,30 @@
 			}
 		}
 	},
-	"1848038408a93e684f293f147a9d349f3b802001caec85eeac2a70e68c8755ef": {
-		"sourceId": "1848038408a93e684f293f147a9d349f3b802001caec85eeac2a70e68c8755ef",
-		"reproducibleGitChecksum": "13e9abfd5e500b31f7000fdf5d479832ec07654c1229da8de910d5726af2f3bb",
+	"517c67b027ba7d3e4f63cfe8dc243a1489664cbd9f7d407f9ac4a80143d90218": {
+		"sourceId": "517c67b027ba7d3e4f63cfe8dc243a1489664cbd9f7d407f9ac4a80143d90218",
+		"reproducibleGitChecksum": "e3b7ce5688c62529b7300d2ce3684dc72f7b04fdc4b6f0f7bef9c4f8e64974ac",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-11/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-11-bookworm",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-11-tools-deps-bookworm"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-11-bookworm",
-					"amd64/clojure:temurin-11-tools-deps-1.12.8.1686-bookworm",
+					"amd64/clojure:temurin-11-tools-deps-1.12.8.1691-bookworm",
 					"amd64/clojure:temurin-11-tools-deps-bookworm"
 				],
 				"froms": [
@@ -260711,12 +260847,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-11-bookworm",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-11-tools-deps-bookworm"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-11-bookworm",
-					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1686-bookworm",
+					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1691-bookworm",
 					"arm64v8/clojure:temurin-11-tools-deps-bookworm"
 				],
 				"froms": [
@@ -260744,12 +260880,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-11-bookworm",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-11-tools-deps-bookworm"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-11-bookworm",
-					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1686-bookworm",
+					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1691-bookworm",
 					"ppc64le/clojure:temurin-11-tools-deps-bookworm"
 				],
 				"froms": [
@@ -260775,30 +260911,30 @@
 			}
 		}
 	},
-	"eed7e8f94b6900c7233782c82d6af3a3c9ec28d25bd8a440c24bda2839bf93d1": {
-		"sourceId": "eed7e8f94b6900c7233782c82d6af3a3c9ec28d25bd8a440c24bda2839bf93d1",
-		"reproducibleGitChecksum": "d6df96cd6f8679a4286d44c17c2f0f8d32c0fecb3eb9ac4a84d07b43cfcf68c4",
+	"7f8a74a5afffec4f1c2887ea19fa968d6dcfb92a729755ad3e1821495b7c7a99": {
+		"sourceId": "7f8a74a5afffec4f1c2887ea19fa968d6dcfb92a729755ad3e1821495b7c7a99",
+		"reproducibleGitChecksum": "f1441a27058efa1947734f254b814f41d3b91c1701c8e0e30c23cac7c8a99067",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-11/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-11-bookworm-slim",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-11-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-11-bookworm-slim",
-					"amd64/clojure:temurin-11-tools-deps-1.12.8.1686-bookworm-slim",
+					"amd64/clojure:temurin-11-tools-deps-1.12.8.1691-bookworm-slim",
 					"amd64/clojure:temurin-11-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -260825,12 +260961,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-11-bookworm-slim",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-11-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-11-bookworm-slim",
-					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1686-bookworm-slim",
+					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1691-bookworm-slim",
 					"arm64v8/clojure:temurin-11-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -260858,12 +260994,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-11-bookworm-slim",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-11-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-11-bookworm-slim",
-					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1686-bookworm-slim",
+					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1691-bookworm-slim",
 					"ppc64le/clojure:temurin-11-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -260889,30 +261025,30 @@
 			}
 		}
 	},
-	"94cfda75ffaf321cff792c73406bc6c239b9ad3b67c55cdd900afda228463923": {
-		"sourceId": "94cfda75ffaf321cff792c73406bc6c239b9ad3b67c55cdd900afda228463923",
-		"reproducibleGitChecksum": "9926cdda0902548c0ff5fc97cda1d9174333a75b88772049c0247b99c65b18f8",
+	"ce06ada4ecf77dce556881208ce7b5567663e1cd4cfcfede88ca9b1696bf3635": {
+		"sourceId": "ce06ada4ecf77dce556881208ce7b5567663e1cd4cfcfede88ca9b1696bf3635",
+		"reproducibleGitChecksum": "e679dd4d535290c7a001e40911fb4ef29415de4f1651b9987b69c497367bfc6d",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-11-jdk-jammy/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-11-jammy",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-11-tools-deps-jammy"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-11-jammy",
-					"amd64/clojure:temurin-11-tools-deps-1.12.8.1686-jammy",
+					"amd64/clojure:temurin-11-tools-deps-1.12.8.1691-jammy",
 					"amd64/clojure:temurin-11-tools-deps-jammy"
 				],
 				"froms": [
@@ -260934,12 +261070,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-11-jammy",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-11-tools-deps-jammy"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-11-jammy",
-					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1686-jammy",
+					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1691-jammy",
 					"arm64v8/clojure:temurin-11-tools-deps-jammy"
 				],
 				"froms": [
@@ -260962,12 +261098,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-11-jammy",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-11-tools-deps-jammy"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-11-jammy",
-					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1686-jammy",
+					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1691-jammy",
 					"ppc64le/clojure:temurin-11-tools-deps-jammy"
 				],
 				"froms": [
@@ -260988,18 +261124,18 @@
 			}
 		}
 	},
-	"0e294066eb59e722fb2252991629cde0f60295a55bc38cdd9f2837c66a937183": {
-		"sourceId": "0e294066eb59e722fb2252991629cde0f60295a55bc38cdd9f2837c66a937183",
-		"reproducibleGitChecksum": "527761cc0f25e17c2f2975e64b62b6401aca91e9c27383eacd5240c2223466fd",
+	"c439153138886be11dfd02e6a63ae04863e50511bfb783f77d154595004a5ac7": {
+		"sourceId": "c439153138886be11dfd02e6a63ae04863e50511bfb783f77d154595004a5ac7",
+		"reproducibleGitChecksum": "533e9813269549614eb7b9f8c4418826e9efc340241b1a0f7f5d14a0af818250",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-11-jdk-noble/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -261007,15 +261143,15 @@
 				"tags": [
 					"clojure:temurin-11-noble",
 					"clojure:temurin-11-tools-deps",
-					"clojure:temurin-11-tools-deps-1.12.8.1686",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-11-tools-deps-1.12.8.1691",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-11-tools-deps-noble"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-11-noble",
 					"amd64/clojure:temurin-11-tools-deps",
-					"amd64/clojure:temurin-11-tools-deps-1.12.8.1686",
-					"amd64/clojure:temurin-11-tools-deps-1.12.8.1686-noble",
+					"amd64/clojure:temurin-11-tools-deps-1.12.8.1691",
+					"amd64/clojure:temurin-11-tools-deps-1.12.8.1691-noble",
 					"amd64/clojure:temurin-11-tools-deps-noble"
 				],
 				"froms": [
@@ -261038,15 +261174,15 @@
 				"tags": [
 					"clojure:temurin-11-noble",
 					"clojure:temurin-11-tools-deps",
-					"clojure:temurin-11-tools-deps-1.12.8.1686",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-11-tools-deps-1.12.8.1691",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-11-tools-deps-noble"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-11-noble",
 					"arm64v8/clojure:temurin-11-tools-deps",
-					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1686",
-					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1686-noble",
+					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1691",
+					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1691-noble",
 					"arm64v8/clojure:temurin-11-tools-deps-noble"
 				],
 				"froms": [
@@ -261070,15 +261206,15 @@
 				"tags": [
 					"clojure:temurin-11-noble",
 					"clojure:temurin-11-tools-deps",
-					"clojure:temurin-11-tools-deps-1.12.8.1686",
-					"clojure:temurin-11-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-11-tools-deps-1.12.8.1691",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-11-tools-deps-noble"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-11-noble",
 					"ppc64le/clojure:temurin-11-tools-deps",
-					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1686",
-					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1686-noble",
+					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1691",
+					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1691-noble",
 					"ppc64le/clojure:temurin-11-tools-deps-noble"
 				],
 				"froms": [
@@ -261099,29 +261235,29 @@
 			}
 		}
 	},
-	"15c447b2675d1c2566d7588fa9c41e733154923d5ddc2058b772791c171266bf": {
-		"sourceId": "15c447b2675d1c2566d7588fa9c41e733154923d5ddc2058b772791c171266bf",
-		"reproducibleGitChecksum": "03c0a8f5ad9950687646caa09b1ef1a80252da4ede2cffcf3c66f51ad4e187f8",
+	"43cacd4f359ebfcb48d3553d1bd3f70ff222851e1edf0df999bdeb9e452ccd53": {
+		"sourceId": "43cacd4f359ebfcb48d3553d1bd3f70ff222851e1edf0df999bdeb9e452ccd53",
+		"reproducibleGitChecksum": "4069651a6e65e977b3663a4154f40cf151b835718a3c2b57baa059a9882028c1",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-11/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-11-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-11-tools-deps-trixie",
 					"clojure:temurin-11-trixie"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-11-tools-deps-1.12.8.1686-trixie",
+					"amd64/clojure:temurin-11-tools-deps-1.12.8.1691-trixie",
 					"amd64/clojure:temurin-11-tools-deps-trixie",
 					"amd64/clojure:temurin-11-trixie"
 				],
@@ -261148,12 +261284,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-11-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-11-tools-deps-trixie",
 					"clojure:temurin-11-trixie"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1686-trixie",
+					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1691-trixie",
 					"arm64v8/clojure:temurin-11-tools-deps-trixie",
 					"arm64v8/clojure:temurin-11-trixie"
 				],
@@ -261181,12 +261317,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-11-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-11-tools-deps-trixie",
 					"clojure:temurin-11-trixie"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1686-trixie",
+					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1691-trixie",
 					"ppc64le/clojure:temurin-11-tools-deps-trixie",
 					"ppc64le/clojure:temurin-11-trixie"
 				],
@@ -261213,29 +261349,29 @@
 			}
 		}
 	},
-	"71bbdcf41f51736c363c7fcd7e9e55c01048ff476ddbab3da4ffe8a4fd2ecfa6": {
-		"sourceId": "71bbdcf41f51736c363c7fcd7e9e55c01048ff476ddbab3da4ffe8a4fd2ecfa6",
-		"reproducibleGitChecksum": "19796779d06fe4a60de5fd1cc48235176e550d7998c0d0eeadb27ba0c67320c2",
+	"e989e600d9ad86b1499cdedf14eb3c5a49186b4fb6df16e6d8c07a4b586b99db": {
+		"sourceId": "e989e600d9ad86b1499cdedf14eb3c5a49186b4fb6df16e6d8c07a4b586b99db",
+		"reproducibleGitChecksum": "cd814b83ba854b709cfff2ac890a97fda096d0c4c5ea824d257638160039b0a3",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-11/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-11-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-11-tools-deps-trixie-slim",
 					"clojure:temurin-11-trixie-slim"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-11-tools-deps-1.12.8.1686-trixie-slim",
+					"amd64/clojure:temurin-11-tools-deps-1.12.8.1691-trixie-slim",
 					"amd64/clojure:temurin-11-tools-deps-trixie-slim",
 					"amd64/clojure:temurin-11-trixie-slim"
 				],
@@ -261262,12 +261398,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-11-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-11-tools-deps-trixie-slim",
 					"clojure:temurin-11-trixie-slim"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1686-trixie-slim",
+					"arm64v8/clojure:temurin-11-tools-deps-1.12.8.1691-trixie-slim",
 					"arm64v8/clojure:temurin-11-tools-deps-trixie-slim",
 					"arm64v8/clojure:temurin-11-trixie-slim"
 				],
@@ -261295,12 +261431,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-11-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-11-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-11-tools-deps-trixie-slim",
 					"clojure:temurin-11-trixie-slim"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1686-trixie-slim",
+					"ppc64le/clojure:temurin-11-tools-deps-1.12.8.1691-trixie-slim",
 					"ppc64le/clojure:temurin-11-tools-deps-trixie-slim",
 					"ppc64le/clojure:temurin-11-trixie-slim"
 				],
@@ -261334,11 +261470,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-17-jdk-alpine/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -261376,11 +261512,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-17/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -261484,11 +261620,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-17/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -261592,11 +261728,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-17-jdk-jammy/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -261685,11 +261821,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-17-jdk-noble/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -261790,11 +261926,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-17/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -261898,11 +262034,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-17/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -261999,30 +262135,30 @@
 			}
 		}
 	},
-	"10ca1158473399af840201811970b031ec946de9dd211fd4f21af1439c5756ac": {
-		"sourceId": "10ca1158473399af840201811970b031ec946de9dd211fd4f21af1439c5756ac",
-		"reproducibleGitChecksum": "e1f313477945d8bfcbe6161d3126f387a96cb8e8f65ca506d02c975648bd61ce",
+	"19bda33f5629379df5efc0c3e9ea6b247b86fac7492c4e008a384fa318a6081c": {
+		"sourceId": "19bda33f5629379df5efc0c3e9ea6b247b86fac7492c4e008a384fa318a6081c",
+		"reproducibleGitChecksum": "b39d93ad737471edd18444b9affaa297d4eda16740dacbeeda8c71d19f12d3be",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-17-jdk-alpine/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-17-alpine",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-alpine",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-alpine",
 					"clojure:temurin-17-tools-deps-alpine"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-17-alpine",
-					"amd64/clojure:temurin-17-tools-deps-1.12.8.1686-alpine",
+					"amd64/clojure:temurin-17-tools-deps-1.12.8.1691-alpine",
 					"amd64/clojure:temurin-17-tools-deps-alpine"
 				],
 				"froms": [
@@ -262043,30 +262179,30 @@
 			}
 		}
 	},
-	"b50e65cb6b05b2286b0cb07f25135b311c729c952de626f335f2a00649b4fcc9": {
-		"sourceId": "b50e65cb6b05b2286b0cb07f25135b311c729c952de626f335f2a00649b4fcc9",
-		"reproducibleGitChecksum": "5eaac72cbc9d0a56bde915b64dd183fceeced9e959662c011a73ca22e810bc14",
+	"83644c73aab2b02f71658bbac9b27b8c96319beca9d026becf5b8a5d7634d775": {
+		"sourceId": "83644c73aab2b02f71658bbac9b27b8c96319beca9d026becf5b8a5d7634d775",
+		"reproducibleGitChecksum": "a9f40035e9a5ce336c1c9686d10f0abc8fa38ddfb2070a380bbf7c8deba6de54",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-17/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-17-bookworm",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-17-tools-deps-bookworm"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-17-bookworm",
-					"amd64/clojure:temurin-17-tools-deps-1.12.8.1686-bookworm",
+					"amd64/clojure:temurin-17-tools-deps-1.12.8.1691-bookworm",
 					"amd64/clojure:temurin-17-tools-deps-bookworm"
 				],
 				"froms": [
@@ -262093,12 +262229,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-17-bookworm",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-17-tools-deps-bookworm"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-17-bookworm",
-					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1686-bookworm",
+					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1691-bookworm",
 					"arm64v8/clojure:temurin-17-tools-deps-bookworm"
 				],
 				"froms": [
@@ -262126,12 +262262,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-17-bookworm",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-17-tools-deps-bookworm"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-17-bookworm",
-					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1686-bookworm",
+					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1691-bookworm",
 					"ppc64le/clojure:temurin-17-tools-deps-bookworm"
 				],
 				"froms": [
@@ -262157,30 +262293,30 @@
 			}
 		}
 	},
-	"c9f67f07ced72e81b23b8bf2356996050740e9dfbf8904d2fefae3f90fc5472d": {
-		"sourceId": "c9f67f07ced72e81b23b8bf2356996050740e9dfbf8904d2fefae3f90fc5472d",
-		"reproducibleGitChecksum": "5a2028023c4aca6c2304ac15060e631376ceef810abf6bbe48a86809cb6f0b93",
+	"93436d85f62db296e72ce24397b7bcebd288ca4bb562c4c8b77f86a1596e5b9a": {
+		"sourceId": "93436d85f62db296e72ce24397b7bcebd288ca4bb562c4c8b77f86a1596e5b9a",
+		"reproducibleGitChecksum": "f1841e01c953e055985d447f2e9fbda94a8feb57f564acf1c160df34615ac27f",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-17/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-17-bookworm-slim",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-17-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-17-bookworm-slim",
-					"amd64/clojure:temurin-17-tools-deps-1.12.8.1686-bookworm-slim",
+					"amd64/clojure:temurin-17-tools-deps-1.12.8.1691-bookworm-slim",
 					"amd64/clojure:temurin-17-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -262207,12 +262343,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-17-bookworm-slim",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-17-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-17-bookworm-slim",
-					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1686-bookworm-slim",
+					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1691-bookworm-slim",
 					"arm64v8/clojure:temurin-17-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -262240,12 +262376,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-17-bookworm-slim",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-17-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-17-bookworm-slim",
-					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1686-bookworm-slim",
+					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1691-bookworm-slim",
 					"ppc64le/clojure:temurin-17-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -262271,30 +262407,30 @@
 			}
 		}
 	},
-	"1028970947816d290afafb3b731c1e435b665c58e8ec3febfb6e8bd974cfacdc": {
-		"sourceId": "1028970947816d290afafb3b731c1e435b665c58e8ec3febfb6e8bd974cfacdc",
-		"reproducibleGitChecksum": "7b2802bab8c89344e922ea5a2d795ce4c3e819fab5acc0b8325a70c360c032ac",
+	"ede53408afc753580bc543d9a0f305a2cbbf1c96f233d2577e85c819073a4114": {
+		"sourceId": "ede53408afc753580bc543d9a0f305a2cbbf1c96f233d2577e85c819073a4114",
+		"reproducibleGitChecksum": "83ff705b70534af043a202332ad5d0d80a509c120acdc8da86cb5dff8f6a961e",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-17-jdk-jammy/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-17-jammy",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-17-tools-deps-jammy"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-17-jammy",
-					"amd64/clojure:temurin-17-tools-deps-1.12.8.1686-jammy",
+					"amd64/clojure:temurin-17-tools-deps-1.12.8.1691-jammy",
 					"amd64/clojure:temurin-17-tools-deps-jammy"
 				],
 				"froms": [
@@ -262316,12 +262452,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-17-jammy",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-17-tools-deps-jammy"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-17-jammy",
-					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1686-jammy",
+					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1691-jammy",
 					"arm64v8/clojure:temurin-17-tools-deps-jammy"
 				],
 				"froms": [
@@ -262344,12 +262480,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-17-jammy",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-17-tools-deps-jammy"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-17-jammy",
-					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1686-jammy",
+					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1691-jammy",
 					"ppc64le/clojure:temurin-17-tools-deps-jammy"
 				],
 				"froms": [
@@ -262370,18 +262506,18 @@
 			}
 		}
 	},
-	"75e767cb54002e6247c838a6d96087a56cdc5dcfb0ad104e44b13e3f96fe7868": {
-		"sourceId": "75e767cb54002e6247c838a6d96087a56cdc5dcfb0ad104e44b13e3f96fe7868",
-		"reproducibleGitChecksum": "373807dbaaa9a5d2f945efec0e523a40f285c748e3fe434db4c2b6bcd03281f5",
+	"d7e13632735870a0b38303eed91eadf6ce93c42347bec30a02e86ba527f9c2f1": {
+		"sourceId": "d7e13632735870a0b38303eed91eadf6ce93c42347bec30a02e86ba527f9c2f1",
+		"reproducibleGitChecksum": "8924deb4622b7b0bdf17f2f869bc6d7fb645ec9bea07fab71c6e94bebb9c9d0e",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-17-jdk-noble/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -262389,15 +262525,15 @@
 				"tags": [
 					"clojure:temurin-17-noble",
 					"clojure:temurin-17-tools-deps",
-					"clojure:temurin-17-tools-deps-1.12.8.1686",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-17-tools-deps-1.12.8.1691",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-17-tools-deps-noble"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-17-noble",
 					"amd64/clojure:temurin-17-tools-deps",
-					"amd64/clojure:temurin-17-tools-deps-1.12.8.1686",
-					"amd64/clojure:temurin-17-tools-deps-1.12.8.1686-noble",
+					"amd64/clojure:temurin-17-tools-deps-1.12.8.1691",
+					"amd64/clojure:temurin-17-tools-deps-1.12.8.1691-noble",
 					"amd64/clojure:temurin-17-tools-deps-noble"
 				],
 				"froms": [
@@ -262420,15 +262556,15 @@
 				"tags": [
 					"clojure:temurin-17-noble",
 					"clojure:temurin-17-tools-deps",
-					"clojure:temurin-17-tools-deps-1.12.8.1686",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-17-tools-deps-1.12.8.1691",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-17-tools-deps-noble"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-17-noble",
 					"arm64v8/clojure:temurin-17-tools-deps",
-					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1686",
-					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1686-noble",
+					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1691",
+					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1691-noble",
 					"arm64v8/clojure:temurin-17-tools-deps-noble"
 				],
 				"froms": [
@@ -262452,15 +262588,15 @@
 				"tags": [
 					"clojure:temurin-17-noble",
 					"clojure:temurin-17-tools-deps",
-					"clojure:temurin-17-tools-deps-1.12.8.1686",
-					"clojure:temurin-17-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-17-tools-deps-1.12.8.1691",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-17-tools-deps-noble"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-17-noble",
 					"ppc64le/clojure:temurin-17-tools-deps",
-					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1686",
-					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1686-noble",
+					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1691",
+					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1691-noble",
 					"ppc64le/clojure:temurin-17-tools-deps-noble"
 				],
 				"froms": [
@@ -262481,29 +262617,29 @@
 			}
 		}
 	},
-	"5d79fe6c59aea0de6bcb448527e12577877ad7bbfe2352e7929beeaf2b9f8202": {
-		"sourceId": "5d79fe6c59aea0de6bcb448527e12577877ad7bbfe2352e7929beeaf2b9f8202",
-		"reproducibleGitChecksum": "07e464a19f1b86ea2f54cc973b3c1c4aecd312459426738375d3d4ccce661664",
+	"d4f4d44b64d95aa779d3156be93deafedd82f87da9cd1a059cbc624c1cd79bb7": {
+		"sourceId": "d4f4d44b64d95aa779d3156be93deafedd82f87da9cd1a059cbc624c1cd79bb7",
+		"reproducibleGitChecksum": "f06dfc20d007652826b59cf2b3e74e3f5cc17044a4c5f80f28982cb9bb71b739",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-17/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-17-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-17-tools-deps-trixie",
 					"clojure:temurin-17-trixie"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-17-tools-deps-1.12.8.1686-trixie",
+					"amd64/clojure:temurin-17-tools-deps-1.12.8.1691-trixie",
 					"amd64/clojure:temurin-17-tools-deps-trixie",
 					"amd64/clojure:temurin-17-trixie"
 				],
@@ -262530,12 +262666,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-17-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-17-tools-deps-trixie",
 					"clojure:temurin-17-trixie"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1686-trixie",
+					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1691-trixie",
 					"arm64v8/clojure:temurin-17-tools-deps-trixie",
 					"arm64v8/clojure:temurin-17-trixie"
 				],
@@ -262563,12 +262699,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-17-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-17-tools-deps-trixie",
 					"clojure:temurin-17-trixie"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1686-trixie",
+					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1691-trixie",
 					"ppc64le/clojure:temurin-17-tools-deps-trixie",
 					"ppc64le/clojure:temurin-17-trixie"
 				],
@@ -262595,29 +262731,29 @@
 			}
 		}
 	},
-	"cb83ff01b3489b764dc4f9e939360f5fa76025c760492edcb5cb9d20dc0edb1b": {
-		"sourceId": "cb83ff01b3489b764dc4f9e939360f5fa76025c760492edcb5cb9d20dc0edb1b",
-		"reproducibleGitChecksum": "7428957d13d4c08e19144a0bd3494a5f8d2a1014494840ea76d1397c66981c41",
+	"d6012a965095d07da913136f198f769ecf4604975fa9862f0d184fd2e7996d8d": {
+		"sourceId": "d6012a965095d07da913136f198f769ecf4604975fa9862f0d184fd2e7996d8d",
+		"reproducibleGitChecksum": "4abfc3a92fca5b1c38dd56e03bdd1cb73162d15da5248ad6eddb231af3d3d1b8",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-17/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-17-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-17-tools-deps-trixie-slim",
 					"clojure:temurin-17-trixie-slim"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-17-tools-deps-1.12.8.1686-trixie-slim",
+					"amd64/clojure:temurin-17-tools-deps-1.12.8.1691-trixie-slim",
 					"amd64/clojure:temurin-17-tools-deps-trixie-slim",
 					"amd64/clojure:temurin-17-trixie-slim"
 				],
@@ -262644,12 +262780,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-17-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-17-tools-deps-trixie-slim",
 					"clojure:temurin-17-trixie-slim"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1686-trixie-slim",
+					"arm64v8/clojure:temurin-17-tools-deps-1.12.8.1691-trixie-slim",
 					"arm64v8/clojure:temurin-17-tools-deps-trixie-slim",
 					"arm64v8/clojure:temurin-17-trixie-slim"
 				],
@@ -262677,12 +262813,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-17-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-17-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-17-tools-deps-trixie-slim",
 					"clojure:temurin-17-trixie-slim"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1686-trixie-slim",
+					"ppc64le/clojure:temurin-17-tools-deps-1.12.8.1691-trixie-slim",
 					"ppc64le/clojure:temurin-17-tools-deps-trixie-slim",
 					"ppc64le/clojure:temurin-17-trixie-slim"
 				],
@@ -262716,11 +262852,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-21-jdk-alpine/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -262784,11 +262920,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-21/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -262904,11 +263040,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-21/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -263012,11 +263148,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-21-jdk-jammy/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -263105,11 +263241,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-21-jdk-noble/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -263198,11 +263334,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-21/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -263306,11 +263442,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-21/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -263407,30 +263543,30 @@
 			}
 		}
 	},
-	"8f1212a4c205b3eaa3d0e5fd17bdeaab8e7c1c3fd39f32cc3f503408309a58ae": {
-		"sourceId": "8f1212a4c205b3eaa3d0e5fd17bdeaab8e7c1c3fd39f32cc3f503408309a58ae",
-		"reproducibleGitChecksum": "dd6160e0bf186324fc428a10bb2f1c473e3f4e0d35d426150e311fcb0fd5e8bc",
+	"fadab9108206b61533dd20834cbd48dbf79befc440c2008d62aad129cdf79b06": {
+		"sourceId": "fadab9108206b61533dd20834cbd48dbf79befc440c2008d62aad129cdf79b06",
+		"reproducibleGitChecksum": "6402a5481425198e33ded97755a4a9a192e06d4c03b109ac55fe81e3c25593ac",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-21-jdk-alpine/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-21-alpine",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-alpine",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-alpine",
 					"clojure:temurin-21-tools-deps-alpine"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-21-alpine",
-					"amd64/clojure:temurin-21-tools-deps-1.12.8.1686-alpine",
+					"amd64/clojure:temurin-21-tools-deps-1.12.8.1691-alpine",
 					"amd64/clojure:temurin-21-tools-deps-alpine"
 				],
 				"froms": [
@@ -263452,12 +263588,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-21-alpine",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-alpine",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-alpine",
 					"clojure:temurin-21-tools-deps-alpine"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-21-alpine",
-					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1686-alpine",
+					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1691-alpine",
 					"arm64v8/clojure:temurin-21-tools-deps-alpine"
 				],
 				"froms": [
@@ -263479,18 +263615,18 @@
 			}
 		}
 	},
-	"3bddc2c3f1253e9a8be7c904192a17f2889f8c99a63e4ed3bcf73c927c7d6d5b": {
-		"sourceId": "3bddc2c3f1253e9a8be7c904192a17f2889f8c99a63e4ed3bcf73c927c7d6d5b",
-		"reproducibleGitChecksum": "73f1201d2f2a49cee0bbcc505adaf679938d140369e9563cb4d4a1a0c3cded9a",
+	"d9c6b2a3a8c4ec1d19a623b4a98200aa55783d0ee752249b9cd1a38256eb5793": {
+		"sourceId": "d9c6b2a3a8c4ec1d19a623b4a98200aa55783d0ee752249b9cd1a38256eb5793",
+		"reproducibleGitChecksum": "81f219433d22f5216bbb87f4df891e19d1b4a83262d57e22e811174e58f8ce9a",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-21/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -263498,15 +263634,15 @@
 				"tags": [
 					"clojure:temurin-21-bookworm",
 					"clojure:temurin-21-tools-deps",
-					"clojure:temurin-21-tools-deps-1.12.8.1686",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-21-tools-deps-1.12.8.1691",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-21-tools-deps-bookworm"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-21-bookworm",
 					"amd64/clojure:temurin-21-tools-deps",
-					"amd64/clojure:temurin-21-tools-deps-1.12.8.1686",
-					"amd64/clojure:temurin-21-tools-deps-1.12.8.1686-bookworm",
+					"amd64/clojure:temurin-21-tools-deps-1.12.8.1691",
+					"amd64/clojure:temurin-21-tools-deps-1.12.8.1691-bookworm",
 					"amd64/clojure:temurin-21-tools-deps-bookworm"
 				],
 				"froms": [
@@ -263534,15 +263670,15 @@
 				"tags": [
 					"clojure:temurin-21-bookworm",
 					"clojure:temurin-21-tools-deps",
-					"clojure:temurin-21-tools-deps-1.12.8.1686",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-21-tools-deps-1.12.8.1691",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-21-tools-deps-bookworm"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-21-bookworm",
 					"arm64v8/clojure:temurin-21-tools-deps",
-					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1686",
-					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1686-bookworm",
+					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1691",
+					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1691-bookworm",
 					"arm64v8/clojure:temurin-21-tools-deps-bookworm"
 				],
 				"froms": [
@@ -263571,15 +263707,15 @@
 				"tags": [
 					"clojure:temurin-21-bookworm",
 					"clojure:temurin-21-tools-deps",
-					"clojure:temurin-21-tools-deps-1.12.8.1686",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-21-tools-deps-1.12.8.1691",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-21-tools-deps-bookworm"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-21-bookworm",
 					"ppc64le/clojure:temurin-21-tools-deps",
-					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1686",
-					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1686-bookworm",
+					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1691",
+					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1691-bookworm",
 					"ppc64le/clojure:temurin-21-tools-deps-bookworm"
 				],
 				"froms": [
@@ -263605,30 +263741,30 @@
 			}
 		}
 	},
-	"e66d23e3de0d9c158d2bd1eaa50229cd0fbff211b7f7f222ffd98833eecc01db": {
-		"sourceId": "e66d23e3de0d9c158d2bd1eaa50229cd0fbff211b7f7f222ffd98833eecc01db",
-		"reproducibleGitChecksum": "c48563d3492831df00cf1d9f17bd3e253911868028acf09f53d7913beeee0e9b",
+	"5e3a42c1a9297cd46b5b9fdfd5f1dea05e2ff93484b771d4d28e2a401b5520b3": {
+		"sourceId": "5e3a42c1a9297cd46b5b9fdfd5f1dea05e2ff93484b771d4d28e2a401b5520b3",
+		"reproducibleGitChecksum": "b91e4509eb3fd50ce61d1d6ef8f0421612a3d7b9250ff658dc42996a3c20f7aa",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-21/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-21-bookworm-slim",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-21-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-21-bookworm-slim",
-					"amd64/clojure:temurin-21-tools-deps-1.12.8.1686-bookworm-slim",
+					"amd64/clojure:temurin-21-tools-deps-1.12.8.1691-bookworm-slim",
 					"amd64/clojure:temurin-21-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -263655,12 +263791,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-21-bookworm-slim",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-21-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-21-bookworm-slim",
-					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1686-bookworm-slim",
+					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1691-bookworm-slim",
 					"arm64v8/clojure:temurin-21-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -263688,12 +263824,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-21-bookworm-slim",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-21-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-21-bookworm-slim",
-					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1686-bookworm-slim",
+					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1691-bookworm-slim",
 					"ppc64le/clojure:temurin-21-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -263719,30 +263855,30 @@
 			}
 		}
 	},
-	"2d752ab3976b996153783801dcc9366cdbd779733a26bd2750d09e705165d903": {
-		"sourceId": "2d752ab3976b996153783801dcc9366cdbd779733a26bd2750d09e705165d903",
-		"reproducibleGitChecksum": "b3d9bb031d46c370d45c260d4d95e3b5db1a037dc4637e451d2390cbe4f25a59",
+	"9b7db67be965964bbcbb7b9007b981b864103fb6a492f1cf45f19254a26184d7": {
+		"sourceId": "9b7db67be965964bbcbb7b9007b981b864103fb6a492f1cf45f19254a26184d7",
+		"reproducibleGitChecksum": "056c89ab312998a58dd309eca9c51c01176a87bf70d8c564a50414150fa587e1",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-21-jdk-jammy/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-21-jammy",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-21-tools-deps-jammy"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-21-jammy",
-					"amd64/clojure:temurin-21-tools-deps-1.12.8.1686-jammy",
+					"amd64/clojure:temurin-21-tools-deps-1.12.8.1691-jammy",
 					"amd64/clojure:temurin-21-tools-deps-jammy"
 				],
 				"froms": [
@@ -263764,12 +263900,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-21-jammy",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-21-tools-deps-jammy"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-21-jammy",
-					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1686-jammy",
+					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1691-jammy",
 					"arm64v8/clojure:temurin-21-tools-deps-jammy"
 				],
 				"froms": [
@@ -263792,12 +263928,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-21-jammy",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-jammy",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-jammy",
 					"clojure:temurin-21-tools-deps-jammy"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-21-jammy",
-					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1686-jammy",
+					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1691-jammy",
 					"ppc64le/clojure:temurin-21-tools-deps-jammy"
 				],
 				"froms": [
@@ -263818,30 +263954,30 @@
 			}
 		}
 	},
-	"037c07d06f2406fdfd3b4fdb5dee61170529ef78a1cc505ce33b45a982017e40": {
-		"sourceId": "037c07d06f2406fdfd3b4fdb5dee61170529ef78a1cc505ce33b45a982017e40",
-		"reproducibleGitChecksum": "cc57120e95714c4acc56d2d8f8edb77454d18d46e1e9ee987fe6373708676859",
+	"b415e500de05ee79e13e268209d0432440df33afbf5a53c41d7068786f01f981": {
+		"sourceId": "b415e500de05ee79e13e268209d0432440df33afbf5a53c41d7068786f01f981",
+		"reproducibleGitChecksum": "cf693dd6edf0cf4fa74d481da25b6febb87354bbf7c1440aa0d05c3a63cc11f4",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-21-jdk-noble/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-21-noble",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-21-tools-deps-noble"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-21-noble",
-					"amd64/clojure:temurin-21-tools-deps-1.12.8.1686-noble",
+					"amd64/clojure:temurin-21-tools-deps-1.12.8.1691-noble",
 					"amd64/clojure:temurin-21-tools-deps-noble"
 				],
 				"froms": [
@@ -263863,12 +263999,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-21-noble",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-21-tools-deps-noble"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-21-noble",
-					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1686-noble",
+					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1691-noble",
 					"arm64v8/clojure:temurin-21-tools-deps-noble"
 				],
 				"froms": [
@@ -263891,12 +264027,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-21-noble",
-					"clojure:temurin-21-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-21-tools-deps-noble"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-21-noble",
-					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1686-noble",
+					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1691-noble",
 					"ppc64le/clojure:temurin-21-tools-deps-noble"
 				],
 				"froms": [
@@ -263917,29 +264053,29 @@
 			}
 		}
 	},
-	"c88170f1b9538e27de437403826746cbc01549010cd63193f50ec3ce72bbb59f": {
-		"sourceId": "c88170f1b9538e27de437403826746cbc01549010cd63193f50ec3ce72bbb59f",
-		"reproducibleGitChecksum": "aa16796ef15b4032165a42f98f783fff46a07984ef52969d02d2f6f577de5874",
+	"4038728d58d701eeb43867700f2ec1593bb78e567048ba6a6568c1b5bda2ad81": {
+		"sourceId": "4038728d58d701eeb43867700f2ec1593bb78e567048ba6a6568c1b5bda2ad81",
+		"reproducibleGitChecksum": "eef3aff391e081afc0b877fba1fdaf337d94ab4da73a9c8e977ce777e7ebb764",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-21/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-21-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-21-tools-deps-trixie",
 					"clojure:temurin-21-trixie"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-21-tools-deps-1.12.8.1686-trixie",
+					"amd64/clojure:temurin-21-tools-deps-1.12.8.1691-trixie",
 					"amd64/clojure:temurin-21-tools-deps-trixie",
 					"amd64/clojure:temurin-21-trixie"
 				],
@@ -263966,12 +264102,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-21-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-21-tools-deps-trixie",
 					"clojure:temurin-21-trixie"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1686-trixie",
+					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1691-trixie",
 					"arm64v8/clojure:temurin-21-tools-deps-trixie",
 					"arm64v8/clojure:temurin-21-trixie"
 				],
@@ -263999,12 +264135,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-21-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-21-tools-deps-trixie",
 					"clojure:temurin-21-trixie"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1686-trixie",
+					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1691-trixie",
 					"ppc64le/clojure:temurin-21-tools-deps-trixie",
 					"ppc64le/clojure:temurin-21-trixie"
 				],
@@ -264031,29 +264167,29 @@
 			}
 		}
 	},
-	"ab015b63cbfb52e3110da5f773bb5ea625b2efe2361ea315d3ad9f2ea4588c17": {
-		"sourceId": "ab015b63cbfb52e3110da5f773bb5ea625b2efe2361ea315d3ad9f2ea4588c17",
-		"reproducibleGitChecksum": "91bf90a4c04bb9336a495ab5ad54ee373a268f8caa482942e9efd264cb648a1c",
+	"9098c89bdca0fda5c6c6169e3816caf2524177a47d53153a51fb4ea99764fd67": {
+		"sourceId": "9098c89bdca0fda5c6c6169e3816caf2524177a47d53153a51fb4ea99764fd67",
+		"reproducibleGitChecksum": "14819731f727471b463e26703de7de389498a49158316cd9fb61e2129e3fc335",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-21/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-21-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-21-tools-deps-trixie-slim",
 					"clojure:temurin-21-trixie-slim"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-21-tools-deps-1.12.8.1686-trixie-slim",
+					"amd64/clojure:temurin-21-tools-deps-1.12.8.1691-trixie-slim",
 					"amd64/clojure:temurin-21-tools-deps-trixie-slim",
 					"amd64/clojure:temurin-21-trixie-slim"
 				],
@@ -264080,12 +264216,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-21-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-21-tools-deps-trixie-slim",
 					"clojure:temurin-21-trixie-slim"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1686-trixie-slim",
+					"arm64v8/clojure:temurin-21-tools-deps-1.12.8.1691-trixie-slim",
 					"arm64v8/clojure:temurin-21-tools-deps-trixie-slim",
 					"arm64v8/clojure:temurin-21-trixie-slim"
 				],
@@ -264113,12 +264249,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-21-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-21-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-21-tools-deps-trixie-slim",
 					"clojure:temurin-21-trixie-slim"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1686-trixie-slim",
+					"ppc64le/clojure:temurin-21-tools-deps-1.12.8.1691-trixie-slim",
 					"ppc64le/clojure:temurin-21-tools-deps-trixie-slim",
 					"ppc64le/clojure:temurin-21-trixie-slim"
 				],
@@ -264152,11 +264288,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-25-jdk-alpine/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -264220,11 +264356,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-25/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -264364,11 +264500,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-25/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -264484,11 +264620,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-25-jdk-noble/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -264577,11 +264713,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-25/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -264697,11 +264833,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-25/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -264810,30 +264946,30 @@
 			}
 		}
 	},
-	"18a98f689dd64028c08645bd1f956d37702a660f80066f2c4efde0468a651af4": {
-		"sourceId": "18a98f689dd64028c08645bd1f956d37702a660f80066f2c4efde0468a651af4",
-		"reproducibleGitChecksum": "eb4f5e15f4cef42100faff18356c58eb57a887cae16b6ca8869436e3adcb2b55",
+	"edb7831f11ddbc23c754573b7e21541c54a0075eb07ca2da48af211615b8bfa5": {
+		"sourceId": "edb7831f11ddbc23c754573b7e21541c54a0075eb07ca2da48af211615b8bfa5",
+		"reproducibleGitChecksum": "4dbadb2b5df02b14cd8178604542054e21ecf0bf8fd3b7738e5d046626371e74",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-25-jdk-alpine/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-25-alpine",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-alpine",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-alpine",
 					"clojure:temurin-25-tools-deps-alpine"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-25-alpine",
-					"amd64/clojure:temurin-25-tools-deps-1.12.8.1686-alpine",
+					"amd64/clojure:temurin-25-tools-deps-1.12.8.1691-alpine",
 					"amd64/clojure:temurin-25-tools-deps-alpine"
 				],
 				"froms": [
@@ -264855,12 +264991,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-25-alpine",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-alpine",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-alpine",
 					"clojure:temurin-25-tools-deps-alpine"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-25-alpine",
-					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1686-alpine",
+					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1691-alpine",
 					"arm64v8/clojure:temurin-25-tools-deps-alpine"
 				],
 				"froms": [
@@ -264882,18 +265018,18 @@
 			}
 		}
 	},
-	"952bf19f8d0fd3d79c81a69e039bd3d711ce2d957ded8e8da640a0ead06243f9": {
-		"sourceId": "952bf19f8d0fd3d79c81a69e039bd3d711ce2d957ded8e8da640a0ead06243f9",
-		"reproducibleGitChecksum": "d40924952666ed90076f52c9dffeab7d9adb0905109916bf997de8d518360adf",
+	"e5af32fa0eca2fe71f7114e00daf452bb708bfc30b2e0bbc9abd31c5b282a882": {
+		"sourceId": "e5af32fa0eca2fe71f7114e00daf452bb708bfc30b2e0bbc9abd31c5b282a882",
+		"reproducibleGitChecksum": "5a7d2490422b91c753ceda72337707d2188bbf90d5f9f14dc3359fbec7e8592b",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-25/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -264901,23 +265037,23 @@
 				"tags": [
 					"clojure:temurin-25-bookworm",
 					"clojure:temurin-25-tools-deps",
-					"clojure:temurin-25-tools-deps-1.12.8.1686",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-25-tools-deps-1.12.8.1691",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-25-tools-deps-bookworm",
 					"clojure:tools-deps",
-					"clojure:tools-deps-1.12.8.1686",
-					"clojure:tools-deps-1.12.8.1686-bookworm",
+					"clojure:tools-deps-1.12.8.1691",
+					"clojure:tools-deps-1.12.8.1691-bookworm",
 					"clojure:tools-deps-bookworm"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-25-bookworm",
 					"amd64/clojure:temurin-25-tools-deps",
-					"amd64/clojure:temurin-25-tools-deps-1.12.8.1686",
-					"amd64/clojure:temurin-25-tools-deps-1.12.8.1686-bookworm",
+					"amd64/clojure:temurin-25-tools-deps-1.12.8.1691",
+					"amd64/clojure:temurin-25-tools-deps-1.12.8.1691-bookworm",
 					"amd64/clojure:temurin-25-tools-deps-bookworm",
 					"amd64/clojure:tools-deps",
-					"amd64/clojure:tools-deps-1.12.8.1686",
-					"amd64/clojure:tools-deps-1.12.8.1686-bookworm",
+					"amd64/clojure:tools-deps-1.12.8.1691",
+					"amd64/clojure:tools-deps-1.12.8.1691-bookworm",
 					"amd64/clojure:tools-deps-bookworm"
 				],
 				"froms": [
@@ -264945,23 +265081,23 @@
 				"tags": [
 					"clojure:temurin-25-bookworm",
 					"clojure:temurin-25-tools-deps",
-					"clojure:temurin-25-tools-deps-1.12.8.1686",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-25-tools-deps-1.12.8.1691",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-25-tools-deps-bookworm",
 					"clojure:tools-deps",
-					"clojure:tools-deps-1.12.8.1686",
-					"clojure:tools-deps-1.12.8.1686-bookworm",
+					"clojure:tools-deps-1.12.8.1691",
+					"clojure:tools-deps-1.12.8.1691-bookworm",
 					"clojure:tools-deps-bookworm"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-25-bookworm",
 					"arm64v8/clojure:temurin-25-tools-deps",
-					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1686",
-					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1686-bookworm",
+					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1691",
+					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1691-bookworm",
 					"arm64v8/clojure:temurin-25-tools-deps-bookworm",
 					"arm64v8/clojure:tools-deps",
-					"arm64v8/clojure:tools-deps-1.12.8.1686",
-					"arm64v8/clojure:tools-deps-1.12.8.1686-bookworm",
+					"arm64v8/clojure:tools-deps-1.12.8.1691",
+					"arm64v8/clojure:tools-deps-1.12.8.1691-bookworm",
 					"arm64v8/clojure:tools-deps-bookworm"
 				],
 				"froms": [
@@ -264990,23 +265126,23 @@
 				"tags": [
 					"clojure:temurin-25-bookworm",
 					"clojure:temurin-25-tools-deps",
-					"clojure:temurin-25-tools-deps-1.12.8.1686",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-25-tools-deps-1.12.8.1691",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-25-tools-deps-bookworm",
 					"clojure:tools-deps",
-					"clojure:tools-deps-1.12.8.1686",
-					"clojure:tools-deps-1.12.8.1686-bookworm",
+					"clojure:tools-deps-1.12.8.1691",
+					"clojure:tools-deps-1.12.8.1691-bookworm",
 					"clojure:tools-deps-bookworm"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-25-bookworm",
 					"ppc64le/clojure:temurin-25-tools-deps",
-					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1686",
-					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1686-bookworm",
+					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1691",
+					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1691-bookworm",
 					"ppc64le/clojure:temurin-25-tools-deps-bookworm",
 					"ppc64le/clojure:tools-deps",
-					"ppc64le/clojure:tools-deps-1.12.8.1686",
-					"ppc64le/clojure:tools-deps-1.12.8.1686-bookworm",
+					"ppc64le/clojure:tools-deps-1.12.8.1691",
+					"ppc64le/clojure:tools-deps-1.12.8.1691-bookworm",
 					"ppc64le/clojure:tools-deps-bookworm"
 				],
 				"froms": [
@@ -265032,34 +265168,34 @@
 			}
 		}
 	},
-	"0704ad6b3ac922059c4068ebc096655db29fd6415e0f5322824ced967d42f8f5": {
-		"sourceId": "0704ad6b3ac922059c4068ebc096655db29fd6415e0f5322824ced967d42f8f5",
-		"reproducibleGitChecksum": "3cffccdff84f32543d66bad0020fbf25c13e33528be77c7c15aaa42d2ff155fd",
+	"2bd3de02205fab211c4e731b3d68b5c86703de3e983a5d6acab2fd9446cce551": {
+		"sourceId": "2bd3de02205fab211c4e731b3d68b5c86703de3e983a5d6acab2fd9446cce551",
+		"reproducibleGitChecksum": "f6366d9038fd37ea70c40b4c565117482e7a6f042e243c1ff4fb46091e6e506e",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-25/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-25-bookworm-slim",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-25-tools-deps-bookworm-slim",
-					"clojure:tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-25-bookworm-slim",
-					"amd64/clojure:temurin-25-tools-deps-1.12.8.1686-bookworm-slim",
+					"amd64/clojure:temurin-25-tools-deps-1.12.8.1691-bookworm-slim",
 					"amd64/clojure:temurin-25-tools-deps-bookworm-slim",
-					"amd64/clojure:tools-deps-1.12.8.1686-bookworm-slim",
+					"amd64/clojure:tools-deps-1.12.8.1691-bookworm-slim",
 					"amd64/clojure:tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -265086,16 +265222,16 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-25-bookworm-slim",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-25-tools-deps-bookworm-slim",
-					"clojure:tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-25-bookworm-slim",
-					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1686-bookworm-slim",
+					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1691-bookworm-slim",
 					"arm64v8/clojure:temurin-25-tools-deps-bookworm-slim",
-					"arm64v8/clojure:tools-deps-1.12.8.1686-bookworm-slim",
+					"arm64v8/clojure:tools-deps-1.12.8.1691-bookworm-slim",
 					"arm64v8/clojure:tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -265123,16 +265259,16 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-25-bookworm-slim",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-25-tools-deps-bookworm-slim",
-					"clojure:tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-25-bookworm-slim",
-					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1686-bookworm-slim",
+					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1691-bookworm-slim",
 					"ppc64le/clojure:temurin-25-tools-deps-bookworm-slim",
-					"ppc64le/clojure:tools-deps-1.12.8.1686-bookworm-slim",
+					"ppc64le/clojure:tools-deps-1.12.8.1691-bookworm-slim",
 					"ppc64le/clojure:tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -265158,30 +265294,30 @@
 			}
 		}
 	},
-	"8f5440289738437fa5e3cd5464181c8b9c9b0f44368261856ba5e6b65684d5f0": {
-		"sourceId": "8f5440289738437fa5e3cd5464181c8b9c9b0f44368261856ba5e6b65684d5f0",
-		"reproducibleGitChecksum": "142d75f245ed4488edc0a05073b899de09cc86e96257053ef7cea7f33bd1d09f",
+	"3a27d31052996607ddfa2c76c0a9260455f9b8691ead5d958e50bfa3296653fa": {
+		"sourceId": "3a27d31052996607ddfa2c76c0a9260455f9b8691ead5d958e50bfa3296653fa",
+		"reproducibleGitChecksum": "0b9fae91d475134ac1100142e61982e86ab209f3c15d0f0c1b0fc14e734a4615",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-25-jdk-noble/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-25-noble",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-25-tools-deps-noble"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-25-noble",
-					"amd64/clojure:temurin-25-tools-deps-1.12.8.1686-noble",
+					"amd64/clojure:temurin-25-tools-deps-1.12.8.1691-noble",
 					"amd64/clojure:temurin-25-tools-deps-noble"
 				],
 				"froms": [
@@ -265203,12 +265339,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-25-noble",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-25-tools-deps-noble"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-25-noble",
-					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1686-noble",
+					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1691-noble",
 					"arm64v8/clojure:temurin-25-tools-deps-noble"
 				],
 				"froms": [
@@ -265231,12 +265367,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-25-noble",
-					"clojure:temurin-25-tools-deps-1.12.8.1686-noble",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-noble",
 					"clojure:temurin-25-tools-deps-noble"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-25-noble",
-					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1686-noble",
+					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1691-noble",
 					"ppc64le/clojure:temurin-25-tools-deps-noble"
 				],
 				"froms": [
@@ -265257,34 +265393,34 @@
 			}
 		}
 	},
-	"d8705b5481738399fe3c2af721dc0e6beab2d0f06b14ca51a937f58f5d0be394": {
-		"sourceId": "d8705b5481738399fe3c2af721dc0e6beab2d0f06b14ca51a937f58f5d0be394",
-		"reproducibleGitChecksum": "56ca4169d7adf9056b2c00ce94472aeee69493d774aaec8ab759ac2f1ded12c8",
+	"7b7cd5e003e8ad5912aaf83389b08e870637846cd734a5953dec81d8892dd775": {
+		"sourceId": "7b7cd5e003e8ad5912aaf83389b08e870637846cd734a5953dec81d8892dd775",
+		"reproducibleGitChecksum": "a70f867c6aa520b604003086337639b1268a91f9f0a59b5e39abdaa04568da93",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-25/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-25-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-25-tools-deps-trixie",
 					"clojure:temurin-25-trixie",
-					"clojure:tools-deps-1.12.8.1686-trixie",
+					"clojure:tools-deps-1.12.8.1691-trixie",
 					"clojure:tools-deps-trixie"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-25-tools-deps-1.12.8.1686-trixie",
+					"amd64/clojure:temurin-25-tools-deps-1.12.8.1691-trixie",
 					"amd64/clojure:temurin-25-tools-deps-trixie",
 					"amd64/clojure:temurin-25-trixie",
-					"amd64/clojure:tools-deps-1.12.8.1686-trixie",
+					"amd64/clojure:tools-deps-1.12.8.1691-trixie",
 					"amd64/clojure:tools-deps-trixie"
 				],
 				"froms": [
@@ -265310,17 +265446,17 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-25-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-25-tools-deps-trixie",
 					"clojure:temurin-25-trixie",
-					"clojure:tools-deps-1.12.8.1686-trixie",
+					"clojure:tools-deps-1.12.8.1691-trixie",
 					"clojure:tools-deps-trixie"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1686-trixie",
+					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1691-trixie",
 					"arm64v8/clojure:temurin-25-tools-deps-trixie",
 					"arm64v8/clojure:temurin-25-trixie",
-					"arm64v8/clojure:tools-deps-1.12.8.1686-trixie",
+					"arm64v8/clojure:tools-deps-1.12.8.1691-trixie",
 					"arm64v8/clojure:tools-deps-trixie"
 				],
 				"froms": [
@@ -265347,17 +265483,17 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-25-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-25-tools-deps-trixie",
 					"clojure:temurin-25-trixie",
-					"clojure:tools-deps-1.12.8.1686-trixie",
+					"clojure:tools-deps-1.12.8.1691-trixie",
 					"clojure:tools-deps-trixie"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1686-trixie",
+					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1691-trixie",
 					"ppc64le/clojure:temurin-25-tools-deps-trixie",
 					"ppc64le/clojure:temurin-25-trixie",
-					"ppc64le/clojure:tools-deps-1.12.8.1686-trixie",
+					"ppc64le/clojure:tools-deps-1.12.8.1691-trixie",
 					"ppc64le/clojure:tools-deps-trixie"
 				],
 				"froms": [
@@ -265383,34 +265519,34 @@
 			}
 		}
 	},
-	"e66a3b2007b4e43edaede83acc7b260140ee9c535c1c08695915912684b70104": {
-		"sourceId": "e66a3b2007b4e43edaede83acc7b260140ee9c535c1c08695915912684b70104",
-		"reproducibleGitChecksum": "59da53bc38a22e7c3e845eaf3cdcf6115448624510c2bd333f1edf3f7059f053",
+	"998547fa46f0a99bbfe387a4218e22c8d488facc91a3d8543d266c3570f0fcd3": {
+		"sourceId": "998547fa46f0a99bbfe387a4218e22c8d488facc91a3d8543d266c3570f0fcd3",
+		"reproducibleGitChecksum": "b8d32a3f40159025a69bc31d80d02b94f9ba4cfd431bd1e08db5436e4a136661",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-25/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-25-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-25-tools-deps-trixie-slim",
 					"clojure:temurin-25-trixie-slim",
-					"clojure:tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:tools-deps-trixie-slim"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-25-tools-deps-1.12.8.1686-trixie-slim",
+					"amd64/clojure:temurin-25-tools-deps-1.12.8.1691-trixie-slim",
 					"amd64/clojure:temurin-25-tools-deps-trixie-slim",
 					"amd64/clojure:temurin-25-trixie-slim",
-					"amd64/clojure:tools-deps-1.12.8.1686-trixie-slim",
+					"amd64/clojure:tools-deps-1.12.8.1691-trixie-slim",
 					"amd64/clojure:tools-deps-trixie-slim"
 				],
 				"froms": [
@@ -265436,17 +265572,17 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-25-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-25-tools-deps-trixie-slim",
 					"clojure:temurin-25-trixie-slim",
-					"clojure:tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:tools-deps-trixie-slim"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1686-trixie-slim",
+					"arm64v8/clojure:temurin-25-tools-deps-1.12.8.1691-trixie-slim",
 					"arm64v8/clojure:temurin-25-tools-deps-trixie-slim",
 					"arm64v8/clojure:temurin-25-trixie-slim",
-					"arm64v8/clojure:tools-deps-1.12.8.1686-trixie-slim",
+					"arm64v8/clojure:tools-deps-1.12.8.1691-trixie-slim",
 					"arm64v8/clojure:tools-deps-trixie-slim"
 				],
 				"froms": [
@@ -265473,17 +265609,17 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-25-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-25-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-25-tools-deps-trixie-slim",
 					"clojure:temurin-25-trixie-slim",
-					"clojure:tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:tools-deps-trixie-slim"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1686-trixie-slim",
+					"ppc64le/clojure:temurin-25-tools-deps-1.12.8.1691-trixie-slim",
 					"ppc64le/clojure:temurin-25-tools-deps-trixie-slim",
 					"ppc64le/clojure:temurin-25-trixie-slim",
-					"ppc64le/clojure:tools-deps-1.12.8.1686-trixie-slim",
+					"ppc64le/clojure:tools-deps-1.12.8.1691-trixie-slim",
 					"ppc64le/clojure:tools-deps-trixie-slim"
 				],
 				"froms": [
@@ -265516,11 +265652,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-27-jdk-alpine/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -265584,11 +265720,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-27/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -265704,11 +265840,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-27/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -265812,11 +265948,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-27-jdk-resolute/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -265905,11 +266041,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-27/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -266013,11 +266149,11 @@
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-27/lein",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -266114,30 +266250,30 @@
 			}
 		}
 	},
-	"b8f6e785a67169a2ad88f49c0838aafa2128e19ec9bcc313a65f0fc06b96ca63": {
-		"sourceId": "b8f6e785a67169a2ad88f49c0838aafa2128e19ec9bcc313a65f0fc06b96ca63",
-		"reproducibleGitChecksum": "d6f229be87411929e14edec0b257f742d15025067eb8c515db9aed414acdfd4e",
+	"01dc32cb52cbca0b4d58c1a3f4a5cf17a39821dd6a00f3864c617bf6b8daec8e": {
+		"sourceId": "01dc32cb52cbca0b4d58c1a3f4a5cf17a39821dd6a00f3864c617bf6b8daec8e",
+		"reproducibleGitChecksum": "4d2300dbebd7cc27182658f54be880d6d2bd1c668d53db40ae98a3ce0977ec2a",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-27-jdk-alpine/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-27-alpine",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-alpine",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-alpine",
 					"clojure:temurin-27-tools-deps-alpine"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-27-alpine",
-					"amd64/clojure:temurin-27-tools-deps-1.12.8.1686-alpine",
+					"amd64/clojure:temurin-27-tools-deps-1.12.8.1691-alpine",
 					"amd64/clojure:temurin-27-tools-deps-alpine"
 				],
 				"froms": [
@@ -266159,12 +266295,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-27-alpine",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-alpine",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-alpine",
 					"clojure:temurin-27-tools-deps-alpine"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-27-alpine",
-					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1686-alpine",
+					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1691-alpine",
 					"arm64v8/clojure:temurin-27-tools-deps-alpine"
 				],
 				"froms": [
@@ -266186,18 +266322,18 @@
 			}
 		}
 	},
-	"0e159abce43cbb0288623271bd0a2dc38262b098a6064c3aacb65a8882f95189": {
-		"sourceId": "0e159abce43cbb0288623271bd0a2dc38262b098a6064c3aacb65a8882f95189",
-		"reproducibleGitChecksum": "286afd1f6df1d44db82a38f66e1dbfb635b033dad68f9081ad0642e2bf6603f0",
+	"0164144433d59b79259ef2772ed810c4d76354876a82960d7ac32563fca0cdd9": {
+		"sourceId": "0164144433d59b79259ef2772ed810c4d76354876a82960d7ac32563fca0cdd9",
+		"reproducibleGitChecksum": "6d282ce8957ca839cf03daeca1fa9c1d04751db14da7b4df5e9ff74d062d06ce",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-27/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
@@ -266205,15 +266341,15 @@
 				"tags": [
 					"clojure:temurin-27-bookworm",
 					"clojure:temurin-27-tools-deps",
-					"clojure:temurin-27-tools-deps-1.12.8.1686",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-27-tools-deps-1.12.8.1691",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-27-tools-deps-bookworm"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-27-bookworm",
 					"amd64/clojure:temurin-27-tools-deps",
-					"amd64/clojure:temurin-27-tools-deps-1.12.8.1686",
-					"amd64/clojure:temurin-27-tools-deps-1.12.8.1686-bookworm",
+					"amd64/clojure:temurin-27-tools-deps-1.12.8.1691",
+					"amd64/clojure:temurin-27-tools-deps-1.12.8.1691-bookworm",
 					"amd64/clojure:temurin-27-tools-deps-bookworm"
 				],
 				"froms": [
@@ -266241,15 +266377,15 @@
 				"tags": [
 					"clojure:temurin-27-bookworm",
 					"clojure:temurin-27-tools-deps",
-					"clojure:temurin-27-tools-deps-1.12.8.1686",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-27-tools-deps-1.12.8.1691",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-27-tools-deps-bookworm"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-27-bookworm",
 					"arm64v8/clojure:temurin-27-tools-deps",
-					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1686",
-					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1686-bookworm",
+					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1691",
+					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1691-bookworm",
 					"arm64v8/clojure:temurin-27-tools-deps-bookworm"
 				],
 				"froms": [
@@ -266278,15 +266414,15 @@
 				"tags": [
 					"clojure:temurin-27-bookworm",
 					"clojure:temurin-27-tools-deps",
-					"clojure:temurin-27-tools-deps-1.12.8.1686",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-bookworm",
+					"clojure:temurin-27-tools-deps-1.12.8.1691",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-bookworm",
 					"clojure:temurin-27-tools-deps-bookworm"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-27-bookworm",
 					"ppc64le/clojure:temurin-27-tools-deps",
-					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1686",
-					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1686-bookworm",
+					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1691",
+					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1691-bookworm",
 					"ppc64le/clojure:temurin-27-tools-deps-bookworm"
 				],
 				"froms": [
@@ -266312,30 +266448,30 @@
 			}
 		}
 	},
-	"475b482563d8ad154ac3cfc42f0d18d13eb32393bf2de3422ed92dd9945fe1aa": {
-		"sourceId": "475b482563d8ad154ac3cfc42f0d18d13eb32393bf2de3422ed92dd9945fe1aa",
-		"reproducibleGitChecksum": "ba6ca3e9e34dc7b99a61f7161429ebd460b0d82adbc5ec2447eec37ae86024c4",
+	"d49f808e1d5317e2e93602462c8008a56caecb2dcdd6d865f0505cd2022397a1": {
+		"sourceId": "d49f808e1d5317e2e93602462c8008a56caecb2dcdd6d865f0505cd2022397a1",
+		"reproducibleGitChecksum": "b0793e062fb951422fb4e44d5ee13904285242e74c958527ccf5775f2ed9e870",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-bookworm-slim-27/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-27-bookworm-slim",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-27-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-27-bookworm-slim",
-					"amd64/clojure:temurin-27-tools-deps-1.12.8.1686-bookworm-slim",
+					"amd64/clojure:temurin-27-tools-deps-1.12.8.1691-bookworm-slim",
 					"amd64/clojure:temurin-27-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -266362,12 +266498,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-27-bookworm-slim",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-27-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-27-bookworm-slim",
-					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1686-bookworm-slim",
+					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1691-bookworm-slim",
 					"arm64v8/clojure:temurin-27-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -266395,12 +266531,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-27-bookworm-slim",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-bookworm-slim",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-bookworm-slim",
 					"clojure:temurin-27-tools-deps-bookworm-slim"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-27-bookworm-slim",
-					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1686-bookworm-slim",
+					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1691-bookworm-slim",
 					"ppc64le/clojure:temurin-27-tools-deps-bookworm-slim"
 				],
 				"froms": [
@@ -266426,30 +266562,30 @@
 			}
 		}
 	},
-	"2e7798c1889608d6c0ad152978560a480166069f84a38bfb7b2c5da3ad93826b": {
-		"sourceId": "2e7798c1889608d6c0ad152978560a480166069f84a38bfb7b2c5da3ad93826b",
-		"reproducibleGitChecksum": "180b602dee202fa49a709dacf0b22994168129f0f70689ce396fd1827a22cf9d",
+	"cd9d3a2916fcf7410561e2b9398c12559b452a3cbf85eb5e332201ec88faa580": {
+		"sourceId": "cd9d3a2916fcf7410561e2b9398c12559b452a3cbf85eb5e332201ec88faa580",
+		"reproducibleGitChecksum": "37dea3a85920ac107754eb06cbee019ec258785b83ceae2f7b16e9b613e79170",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/eclipse-temurin-27-jdk-resolute/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
 					"clojure:temurin-27-resolute",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-resolute",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-resolute",
 					"clojure:temurin-27-tools-deps-resolute"
 				],
 				"archTags": [
 					"amd64/clojure:temurin-27-resolute",
-					"amd64/clojure:temurin-27-tools-deps-1.12.8.1686-resolute",
+					"amd64/clojure:temurin-27-tools-deps-1.12.8.1691-resolute",
 					"amd64/clojure:temurin-27-tools-deps-resolute"
 				],
 				"froms": [
@@ -266471,12 +266607,12 @@
 			"arm64v8": {
 				"tags": [
 					"clojure:temurin-27-resolute",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-resolute",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-resolute",
 					"clojure:temurin-27-tools-deps-resolute"
 				],
 				"archTags": [
 					"arm64v8/clojure:temurin-27-resolute",
-					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1686-resolute",
+					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1691-resolute",
 					"arm64v8/clojure:temurin-27-tools-deps-resolute"
 				],
 				"froms": [
@@ -266499,12 +266635,12 @@
 			"ppc64le": {
 				"tags": [
 					"clojure:temurin-27-resolute",
-					"clojure:temurin-27-tools-deps-1.12.8.1686-resolute",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-resolute",
 					"clojure:temurin-27-tools-deps-resolute"
 				],
 				"archTags": [
 					"ppc64le/clojure:temurin-27-resolute",
-					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1686-resolute",
+					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1691-resolute",
 					"ppc64le/clojure:temurin-27-tools-deps-resolute"
 				],
 				"froms": [
@@ -266525,29 +266661,29 @@
 			}
 		}
 	},
-	"a2e2c00329b4fdca856bbdf4490cf09995eb901ade97adcdd73ebfb44560a8be": {
-		"sourceId": "a2e2c00329b4fdca856bbdf4490cf09995eb901ade97adcdd73ebfb44560a8be",
-		"reproducibleGitChecksum": "6a197af093cc5c74bcde979caaa8e258141658280dc63b30b764730b56f003a0",
+	"52d5baafa3080fe76f4357a52427ac26f95c882538589e07b94f1cb64cc74149": {
+		"sourceId": "52d5baafa3080fe76f4357a52427ac26f95c882538589e07b94f1cb64cc74149",
+		"reproducibleGitChecksum": "44743528aa54d176f782717941aeede43b12fb499c91b0c1b7a1e210f38d5094",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-27/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-27-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-27-tools-deps-trixie",
 					"clojure:temurin-27-trixie"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-27-tools-deps-1.12.8.1686-trixie",
+					"amd64/clojure:temurin-27-tools-deps-1.12.8.1691-trixie",
 					"amd64/clojure:temurin-27-tools-deps-trixie",
 					"amd64/clojure:temurin-27-trixie"
 				],
@@ -266574,12 +266710,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-27-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-27-tools-deps-trixie",
 					"clojure:temurin-27-trixie"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1686-trixie",
+					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1691-trixie",
 					"arm64v8/clojure:temurin-27-tools-deps-trixie",
 					"arm64v8/clojure:temurin-27-trixie"
 				],
@@ -266607,12 +266743,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-27-tools-deps-1.12.8.1686-trixie",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-trixie",
 					"clojure:temurin-27-tools-deps-trixie",
 					"clojure:temurin-27-trixie"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1686-trixie",
+					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1691-trixie",
 					"ppc64le/clojure:temurin-27-tools-deps-trixie",
 					"ppc64le/clojure:temurin-27-trixie"
 				],
@@ -266639,29 +266775,29 @@
 			}
 		}
 	},
-	"39049a61f4d35317b096a923f47ecd938b4cb46f4f2161e8bd35d04f7e7632c3": {
-		"sourceId": "39049a61f4d35317b096a923f47ecd938b4cb46f4f2161e8bd35d04f7e7632c3",
-		"reproducibleGitChecksum": "2b1664efbb8b78b3a03b5135795b1371da19d7e55f2e11a6725b46007afa2d39",
+	"2279757626facd5296ddd17c068812662676916a2a3742f73dd2c9619b43decf": {
+		"sourceId": "2279757626facd5296ddd17c068812662676916a2a3742f73dd2c9619b43decf",
+		"reproducibleGitChecksum": "5956a65a8146704a79cb2af23ab6021c8bceb2ecd96fdb8b7d14aaac31633cb4",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/Quantisan/docker-clojure.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "d892e8721b639bc6c322ea2c67846dc6e5dafd1c",
+				"GitCommit": "f3ee39873b9e2a8ec38eea4a04381973b9650e88",
 				"Directory": "target/debian-trixie-slim-27/tools-deps",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1796669696
+				"SOURCE_DATE_EPOCH": 1798211375
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"clojure:temurin-27-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-27-tools-deps-trixie-slim",
 					"clojure:temurin-27-trixie-slim"
 				],
 				"archTags": [
-					"amd64/clojure:temurin-27-tools-deps-1.12.8.1686-trixie-slim",
+					"amd64/clojure:temurin-27-tools-deps-1.12.8.1691-trixie-slim",
 					"amd64/clojure:temurin-27-tools-deps-trixie-slim",
 					"amd64/clojure:temurin-27-trixie-slim"
 				],
@@ -266688,12 +266824,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"clojure:temurin-27-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-27-tools-deps-trixie-slim",
 					"clojure:temurin-27-trixie-slim"
 				],
 				"archTags": [
-					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1686-trixie-slim",
+					"arm64v8/clojure:temurin-27-tools-deps-1.12.8.1691-trixie-slim",
 					"arm64v8/clojure:temurin-27-tools-deps-trixie-slim",
 					"arm64v8/clojure:temurin-27-trixie-slim"
 				],
@@ -266721,12 +266857,12 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"clojure:temurin-27-tools-deps-1.12.8.1686-trixie-slim",
+					"clojure:temurin-27-tools-deps-1.12.8.1691-trixie-slim",
 					"clojure:temurin-27-tools-deps-trixie-slim",
 					"clojure:temurin-27-trixie-slim"
 				],
 				"archTags": [
-					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1686-trixie-slim",
+					"ppc64le/clojure:temurin-27-tools-deps-1.12.8.1691-trixie-slim",
 					"ppc64le/clojure:temurin-27-tools-deps-trixie-slim",
 					"ppc64le/clojure:temurin-27-trixie-slim"
 				],
