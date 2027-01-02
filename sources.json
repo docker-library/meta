@@ -134828,68 +134828,983 @@
 			}
 		}
 	},
-	"730be527dd6e0e29bc68839dee6860f9615ad44b7223e4074cb88b1ec509db7b": {
-		"sourceId": "730be527dd6e0e29bc68839dee6860f9615ad44b7223e4074cb88b1ec509db7b",
-		"reproducibleGitChecksum": "6074a52468d614718cc74fb79e4db241efbfa1512621d996ca0bc5e0079894df",
+	"ca14116ea1d1afe97fdf0f861d5d49cfe5ed9182f20bf635e59614425bdc4c9e": {
+		"sourceId": "ca14116ea1d1afe97fdf0f861d5d49cfe5ed9182f20bf635e59614425bdc4c9e",
+		"reproducibleGitChecksum": "748e2f03cc95dbb8c2febde330a61e1003e1b810c3ff5dfb75f26c2a9c9178cb",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
-				"Directory": "groovy-6/jdk21",
+				"GitCommit": "4361461f8b148d132189ac9c70e5206590be4ee8",
+				"Directory": "groovy-7/jdk21",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742464
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:6.0.0-jdk21",
+					"groovy:7.0.0-alpha-1-jdk21",
+					"groovy:7.0-jdk21",
+					"groovy:7-jdk21",
+					"groovy:7.0.0-alpha-1-jdk21-noble",
+					"groovy:7.0-jdk21-noble",
+					"groovy:7-jdk21-noble",
+					"groovy:7.0.0-alpha-1-jdk",
+					"groovy:7.0-jdk",
+					"groovy:7-jdk",
+					"groovy:7.0.0-alpha-1",
+					"groovy:7.0",
+					"groovy:7",
+					"groovy:7.0.0-alpha-1-jdk-noble",
+					"groovy:7.0-jdk-noble",
+					"groovy:7-jdk-noble",
+					"groovy:7.0.0-alpha-1-noble",
+					"groovy:7.0-noble",
+					"groovy:7-noble"
+				],
+				"archTags": [
+					"amd64/groovy:7.0.0-alpha-1-jdk21",
+					"amd64/groovy:7.0-jdk21",
+					"amd64/groovy:7-jdk21",
+					"amd64/groovy:7.0.0-alpha-1-jdk21-noble",
+					"amd64/groovy:7.0-jdk21-noble",
+					"amd64/groovy:7-jdk21-noble",
+					"amd64/groovy:7.0.0-alpha-1-jdk",
+					"amd64/groovy:7.0-jdk",
+					"amd64/groovy:7-jdk",
+					"amd64/groovy:7.0.0-alpha-1",
+					"amd64/groovy:7.0",
+					"amd64/groovy:7",
+					"amd64/groovy:7.0.0-alpha-1-jdk-noble",
+					"amd64/groovy:7.0-jdk-noble",
+					"amd64/groovy:7-jdk-noble",
+					"amd64/groovy:7.0.0-alpha-1-noble",
+					"amd64/groovy:7.0-noble",
+					"amd64/groovy:7-noble"
+				],
+				"froms": [
+					"eclipse-temurin:21-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:21-jdk-noble",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:21-jdk-noble": {
+						"sourceId": "97ee6274f4ae95899b9041eaea61de0819ce77e816c5884f741931617f2870a8",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk21",
+					"groovy:7.0-jdk21",
+					"groovy:7-jdk21",
+					"groovy:7.0.0-alpha-1-jdk21-noble",
+					"groovy:7.0-jdk21-noble",
+					"groovy:7-jdk21-noble",
+					"groovy:7.0.0-alpha-1-jdk",
+					"groovy:7.0-jdk",
+					"groovy:7-jdk",
+					"groovy:7.0.0-alpha-1",
+					"groovy:7.0",
+					"groovy:7",
+					"groovy:7.0.0-alpha-1-jdk-noble",
+					"groovy:7.0-jdk-noble",
+					"groovy:7-jdk-noble",
+					"groovy:7.0.0-alpha-1-noble",
+					"groovy:7.0-noble",
+					"groovy:7-noble"
+				],
+				"archTags": [
+					"arm64v8/groovy:7.0.0-alpha-1-jdk21",
+					"arm64v8/groovy:7.0-jdk21",
+					"arm64v8/groovy:7-jdk21",
+					"arm64v8/groovy:7.0.0-alpha-1-jdk21-noble",
+					"arm64v8/groovy:7.0-jdk21-noble",
+					"arm64v8/groovy:7-jdk21-noble",
+					"arm64v8/groovy:7.0.0-alpha-1-jdk",
+					"arm64v8/groovy:7.0-jdk",
+					"arm64v8/groovy:7-jdk",
+					"arm64v8/groovy:7.0.0-alpha-1",
+					"arm64v8/groovy:7.0",
+					"arm64v8/groovy:7",
+					"arm64v8/groovy:7.0.0-alpha-1-jdk-noble",
+					"arm64v8/groovy:7.0-jdk-noble",
+					"arm64v8/groovy:7-jdk-noble",
+					"arm64v8/groovy:7.0.0-alpha-1-noble",
+					"arm64v8/groovy:7.0-noble",
+					"arm64v8/groovy:7-noble"
+				],
+				"froms": [
+					"eclipse-temurin:21-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:21-jdk-noble",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"eclipse-temurin:21-jdk-noble": {
+						"sourceId": "97ee6274f4ae95899b9041eaea61de0819ce77e816c5884f741931617f2870a8",
+						"pin": null
+					}
+				}
+			},
+			"ppc64le": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk21",
+					"groovy:7.0-jdk21",
+					"groovy:7-jdk21",
+					"groovy:7.0.0-alpha-1-jdk21-noble",
+					"groovy:7.0-jdk21-noble",
+					"groovy:7-jdk21-noble",
+					"groovy:7.0.0-alpha-1-jdk",
+					"groovy:7.0-jdk",
+					"groovy:7-jdk",
+					"groovy:7.0.0-alpha-1",
+					"groovy:7.0",
+					"groovy:7",
+					"groovy:7.0.0-alpha-1-jdk-noble",
+					"groovy:7.0-jdk-noble",
+					"groovy:7-jdk-noble",
+					"groovy:7.0.0-alpha-1-noble",
+					"groovy:7.0-noble",
+					"groovy:7-noble"
+				],
+				"archTags": [
+					"ppc64le/groovy:7.0.0-alpha-1-jdk21",
+					"ppc64le/groovy:7.0-jdk21",
+					"ppc64le/groovy:7-jdk21",
+					"ppc64le/groovy:7.0.0-alpha-1-jdk21-noble",
+					"ppc64le/groovy:7.0-jdk21-noble",
+					"ppc64le/groovy:7-jdk21-noble",
+					"ppc64le/groovy:7.0.0-alpha-1-jdk",
+					"ppc64le/groovy:7.0-jdk",
+					"ppc64le/groovy:7-jdk",
+					"ppc64le/groovy:7.0.0-alpha-1",
+					"ppc64le/groovy:7.0",
+					"ppc64le/groovy:7",
+					"ppc64le/groovy:7.0.0-alpha-1-jdk-noble",
+					"ppc64le/groovy:7.0-jdk-noble",
+					"ppc64le/groovy:7-jdk-noble",
+					"ppc64le/groovy:7.0.0-alpha-1-noble",
+					"ppc64le/groovy:7.0-noble",
+					"ppc64le/groovy:7-noble"
+				],
+				"froms": [
+					"eclipse-temurin:21-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:21-jdk-noble",
+				"platformString": "linux/ppc64le",
+				"platform": {
+					"architecture": "ppc64le",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:21-jdk-noble": {
+						"sourceId": "97ee6274f4ae95899b9041eaea61de0819ce77e816c5884f741931617f2870a8",
+						"pin": null
+					}
+				}
+			},
+			"riscv64": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk21",
+					"groovy:7.0-jdk21",
+					"groovy:7-jdk21",
+					"groovy:7.0.0-alpha-1-jdk21-noble",
+					"groovy:7.0-jdk21-noble",
+					"groovy:7-jdk21-noble",
+					"groovy:7.0.0-alpha-1-jdk",
+					"groovy:7.0-jdk",
+					"groovy:7-jdk",
+					"groovy:7.0.0-alpha-1",
+					"groovy:7.0",
+					"groovy:7",
+					"groovy:7.0.0-alpha-1-jdk-noble",
+					"groovy:7.0-jdk-noble",
+					"groovy:7-jdk-noble",
+					"groovy:7.0.0-alpha-1-noble",
+					"groovy:7.0-noble",
+					"groovy:7-noble"
+				],
+				"archTags": [
+					"riscv64/groovy:7.0.0-alpha-1-jdk21",
+					"riscv64/groovy:7.0-jdk21",
+					"riscv64/groovy:7-jdk21",
+					"riscv64/groovy:7.0.0-alpha-1-jdk21-noble",
+					"riscv64/groovy:7.0-jdk21-noble",
+					"riscv64/groovy:7-jdk21-noble",
+					"riscv64/groovy:7.0.0-alpha-1-jdk",
+					"riscv64/groovy:7.0-jdk",
+					"riscv64/groovy:7-jdk",
+					"riscv64/groovy:7.0.0-alpha-1",
+					"riscv64/groovy:7.0",
+					"riscv64/groovy:7",
+					"riscv64/groovy:7.0.0-alpha-1-jdk-noble",
+					"riscv64/groovy:7.0-jdk-noble",
+					"riscv64/groovy:7-jdk-noble",
+					"riscv64/groovy:7.0.0-alpha-1-noble",
+					"riscv64/groovy:7.0-noble",
+					"riscv64/groovy:7-noble"
+				],
+				"froms": [
+					"eclipse-temurin:21-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:21-jdk-noble",
+				"platformString": "linux/riscv64",
+				"platform": {
+					"architecture": "riscv64",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:21-jdk-noble": {
+						"sourceId": "97ee6274f4ae95899b9041eaea61de0819ce77e816c5884f741931617f2870a8",
+						"pin": null
+					}
+				}
+			},
+			"s390x": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk21",
+					"groovy:7.0-jdk21",
+					"groovy:7-jdk21",
+					"groovy:7.0.0-alpha-1-jdk21-noble",
+					"groovy:7.0-jdk21-noble",
+					"groovy:7-jdk21-noble",
+					"groovy:7.0.0-alpha-1-jdk",
+					"groovy:7.0-jdk",
+					"groovy:7-jdk",
+					"groovy:7.0.0-alpha-1",
+					"groovy:7.0",
+					"groovy:7",
+					"groovy:7.0.0-alpha-1-jdk-noble",
+					"groovy:7.0-jdk-noble",
+					"groovy:7-jdk-noble",
+					"groovy:7.0.0-alpha-1-noble",
+					"groovy:7.0-noble",
+					"groovy:7-noble"
+				],
+				"archTags": [
+					"s390x/groovy:7.0.0-alpha-1-jdk21",
+					"s390x/groovy:7.0-jdk21",
+					"s390x/groovy:7-jdk21",
+					"s390x/groovy:7.0.0-alpha-1-jdk21-noble",
+					"s390x/groovy:7.0-jdk21-noble",
+					"s390x/groovy:7-jdk21-noble",
+					"s390x/groovy:7.0.0-alpha-1-jdk",
+					"s390x/groovy:7.0-jdk",
+					"s390x/groovy:7-jdk",
+					"s390x/groovy:7.0.0-alpha-1",
+					"s390x/groovy:7.0",
+					"s390x/groovy:7",
+					"s390x/groovy:7.0.0-alpha-1-jdk-noble",
+					"s390x/groovy:7.0-jdk-noble",
+					"s390x/groovy:7-jdk-noble",
+					"s390x/groovy:7.0.0-alpha-1-noble",
+					"s390x/groovy:7.0-noble",
+					"s390x/groovy:7-noble"
+				],
+				"froms": [
+					"eclipse-temurin:21-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:21-jdk-noble",
+				"platformString": "linux/s390x",
+				"platform": {
+					"architecture": "s390x",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:21-jdk-noble": {
+						"sourceId": "97ee6274f4ae95899b9041eaea61de0819ce77e816c5884f741931617f2870a8",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"dd4fcedb19c58ca3ebc4c49fdc6526608e61c83b01a1e5ac6630fa3c52fb2fdf": {
+		"sourceId": "dd4fcedb19c58ca3ebc4c49fdc6526608e61c83b01a1e5ac6630fa3c52fb2fdf",
+		"reproducibleGitChecksum": "3c638ce30a3b283606997e7b87ae8697a199625cd3312c462510876e1b252baf",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/groovy/docker-groovy.git",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "4361461f8b148d132189ac9c70e5206590be4ee8",
+				"Directory": "groovy-7/jdk21-alpine",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1798742464
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk21-alpine",
+					"groovy:7.0-jdk21-alpine",
+					"groovy:7-jdk21-alpine",
+					"groovy:7.0.0-alpha-1-jdk-alpine",
+					"groovy:7.0-jdk-alpine",
+					"groovy:7-jdk-alpine",
+					"groovy:7.0.0-alpha-1-alpine",
+					"groovy:7.0-alpine",
+					"groovy:7-alpine"
+				],
+				"archTags": [
+					"amd64/groovy:7.0.0-alpha-1-jdk21-alpine",
+					"amd64/groovy:7.0-jdk21-alpine",
+					"amd64/groovy:7-jdk21-alpine",
+					"amd64/groovy:7.0.0-alpha-1-jdk-alpine",
+					"amd64/groovy:7.0-jdk-alpine",
+					"amd64/groovy:7-jdk-alpine",
+					"amd64/groovy:7.0.0-alpha-1-alpine",
+					"amd64/groovy:7.0-alpine",
+					"amd64/groovy:7-alpine"
+				],
+				"froms": [
+					"eclipse-temurin:21-jdk-alpine"
+				],
+				"lastStageFrom": "eclipse-temurin:21-jdk-alpine",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:21-jdk-alpine": {
+						"sourceId": "f7f699d7dd949a30efe754955f0ed0f567b44abe61495595854112f196520edf",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk21-alpine",
+					"groovy:7.0-jdk21-alpine",
+					"groovy:7-jdk21-alpine",
+					"groovy:7.0.0-alpha-1-jdk-alpine",
+					"groovy:7.0-jdk-alpine",
+					"groovy:7-jdk-alpine",
+					"groovy:7.0.0-alpha-1-alpine",
+					"groovy:7.0-alpine",
+					"groovy:7-alpine"
+				],
+				"archTags": [
+					"arm64v8/groovy:7.0.0-alpha-1-jdk21-alpine",
+					"arm64v8/groovy:7.0-jdk21-alpine",
+					"arm64v8/groovy:7-jdk21-alpine",
+					"arm64v8/groovy:7.0.0-alpha-1-jdk-alpine",
+					"arm64v8/groovy:7.0-jdk-alpine",
+					"arm64v8/groovy:7-jdk-alpine",
+					"arm64v8/groovy:7.0.0-alpha-1-alpine",
+					"arm64v8/groovy:7.0-alpine",
+					"arm64v8/groovy:7-alpine"
+				],
+				"froms": [
+					"eclipse-temurin:21-jdk-alpine"
+				],
+				"lastStageFrom": "eclipse-temurin:21-jdk-alpine",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"eclipse-temurin:21-jdk-alpine": {
+						"sourceId": "f7f699d7dd949a30efe754955f0ed0f567b44abe61495595854112f196520edf",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"6bb0d9c32bd3a989e002cdffc41742c24ef848455eb5a038c3168acbded37106": {
+		"sourceId": "6bb0d9c32bd3a989e002cdffc41742c24ef848455eb5a038c3168acbded37106",
+		"reproducibleGitChecksum": "c1785a7374f78ab65b2cb981653509496ea2ca487c22bf9fc2689f3fcf73bbe5",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/groovy/docker-groovy.git",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "4361461f8b148d132189ac9c70e5206590be4ee8",
+				"Directory": "groovy-7/jdk17",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1798742464
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk17",
+					"groovy:7.0-jdk17",
+					"groovy:7-jdk17",
+					"groovy:7.0.0-alpha-1-jdk17-noble",
+					"groovy:7.0-jdk17-noble",
+					"groovy:7-jdk17-noble"
+				],
+				"archTags": [
+					"amd64/groovy:7.0.0-alpha-1-jdk17",
+					"amd64/groovy:7.0-jdk17",
+					"amd64/groovy:7-jdk17",
+					"amd64/groovy:7.0.0-alpha-1-jdk17-noble",
+					"amd64/groovy:7.0-jdk17-noble",
+					"amd64/groovy:7-jdk17-noble"
+				],
+				"froms": [
+					"eclipse-temurin:17-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:17-jdk-noble",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:17-jdk-noble": {
+						"sourceId": "670b6cde68ae5b329cb006e880b149e9701ce360343d989d9571ce1ad850a4b4",
+						"pin": null
+					}
+				}
+			},
+			"arm32v7": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk17",
+					"groovy:7.0-jdk17",
+					"groovy:7-jdk17",
+					"groovy:7.0.0-alpha-1-jdk17-noble",
+					"groovy:7.0-jdk17-noble",
+					"groovy:7-jdk17-noble"
+				],
+				"archTags": [
+					"arm32v7/groovy:7.0.0-alpha-1-jdk17",
+					"arm32v7/groovy:7.0-jdk17",
+					"arm32v7/groovy:7-jdk17",
+					"arm32v7/groovy:7.0.0-alpha-1-jdk17-noble",
+					"arm32v7/groovy:7.0-jdk17-noble",
+					"arm32v7/groovy:7-jdk17-noble"
+				],
+				"froms": [
+					"eclipse-temurin:17-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:17-jdk-noble",
+				"platformString": "linux/arm/v7",
+				"platform": {
+					"architecture": "arm",
+					"os": "linux",
+					"variant": "v7"
+				},
+				"parents": {
+					"eclipse-temurin:17-jdk-noble": {
+						"sourceId": "670b6cde68ae5b329cb006e880b149e9701ce360343d989d9571ce1ad850a4b4",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk17",
+					"groovy:7.0-jdk17",
+					"groovy:7-jdk17",
+					"groovy:7.0.0-alpha-1-jdk17-noble",
+					"groovy:7.0-jdk17-noble",
+					"groovy:7-jdk17-noble"
+				],
+				"archTags": [
+					"arm64v8/groovy:7.0.0-alpha-1-jdk17",
+					"arm64v8/groovy:7.0-jdk17",
+					"arm64v8/groovy:7-jdk17",
+					"arm64v8/groovy:7.0.0-alpha-1-jdk17-noble",
+					"arm64v8/groovy:7.0-jdk17-noble",
+					"arm64v8/groovy:7-jdk17-noble"
+				],
+				"froms": [
+					"eclipse-temurin:17-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:17-jdk-noble",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"eclipse-temurin:17-jdk-noble": {
+						"sourceId": "670b6cde68ae5b329cb006e880b149e9701ce360343d989d9571ce1ad850a4b4",
+						"pin": null
+					}
+				}
+			},
+			"ppc64le": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk17",
+					"groovy:7.0-jdk17",
+					"groovy:7-jdk17",
+					"groovy:7.0.0-alpha-1-jdk17-noble",
+					"groovy:7.0-jdk17-noble",
+					"groovy:7-jdk17-noble"
+				],
+				"archTags": [
+					"ppc64le/groovy:7.0.0-alpha-1-jdk17",
+					"ppc64le/groovy:7.0-jdk17",
+					"ppc64le/groovy:7-jdk17",
+					"ppc64le/groovy:7.0.0-alpha-1-jdk17-noble",
+					"ppc64le/groovy:7.0-jdk17-noble",
+					"ppc64le/groovy:7-jdk17-noble"
+				],
+				"froms": [
+					"eclipse-temurin:17-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:17-jdk-noble",
+				"platformString": "linux/ppc64le",
+				"platform": {
+					"architecture": "ppc64le",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:17-jdk-noble": {
+						"sourceId": "670b6cde68ae5b329cb006e880b149e9701ce360343d989d9571ce1ad850a4b4",
+						"pin": null
+					}
+				}
+			},
+			"riscv64": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk17",
+					"groovy:7.0-jdk17",
+					"groovy:7-jdk17",
+					"groovy:7.0.0-alpha-1-jdk17-noble",
+					"groovy:7.0-jdk17-noble",
+					"groovy:7-jdk17-noble"
+				],
+				"archTags": [
+					"riscv64/groovy:7.0.0-alpha-1-jdk17",
+					"riscv64/groovy:7.0-jdk17",
+					"riscv64/groovy:7-jdk17",
+					"riscv64/groovy:7.0.0-alpha-1-jdk17-noble",
+					"riscv64/groovy:7.0-jdk17-noble",
+					"riscv64/groovy:7-jdk17-noble"
+				],
+				"froms": [
+					"eclipse-temurin:17-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:17-jdk-noble",
+				"platformString": "linux/riscv64",
+				"platform": {
+					"architecture": "riscv64",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:17-jdk-noble": {
+						"sourceId": "670b6cde68ae5b329cb006e880b149e9701ce360343d989d9571ce1ad850a4b4",
+						"pin": null
+					}
+				}
+			},
+			"s390x": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk17",
+					"groovy:7.0-jdk17",
+					"groovy:7-jdk17",
+					"groovy:7.0.0-alpha-1-jdk17-noble",
+					"groovy:7.0-jdk17-noble",
+					"groovy:7-jdk17-noble"
+				],
+				"archTags": [
+					"s390x/groovy:7.0.0-alpha-1-jdk17",
+					"s390x/groovy:7.0-jdk17",
+					"s390x/groovy:7-jdk17",
+					"s390x/groovy:7.0.0-alpha-1-jdk17-noble",
+					"s390x/groovy:7.0-jdk17-noble",
+					"s390x/groovy:7-jdk17-noble"
+				],
+				"froms": [
+					"eclipse-temurin:17-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:17-jdk-noble",
+				"platformString": "linux/s390x",
+				"platform": {
+					"architecture": "s390x",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:17-jdk-noble": {
+						"sourceId": "670b6cde68ae5b329cb006e880b149e9701ce360343d989d9571ce1ad850a4b4",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"ac06198aebd21573920bba9341bc3b0a1dc8422476a3626fae15e2090c2c6170": {
+		"sourceId": "ac06198aebd21573920bba9341bc3b0a1dc8422476a3626fae15e2090c2c6170",
+		"reproducibleGitChecksum": "2fc0eb1a5f51d9597d24ffd9b10a6407d0dbddd618ecc13056382cbf1b5db6b1",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/groovy/docker-groovy.git",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "4361461f8b148d132189ac9c70e5206590be4ee8",
+				"Directory": "groovy-7/jdk17-alpine",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1798742464
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk17-alpine",
+					"groovy:7.0-jdk17-alpine",
+					"groovy:7-jdk17-alpine"
+				],
+				"archTags": [
+					"amd64/groovy:7.0.0-alpha-1-jdk17-alpine",
+					"amd64/groovy:7.0-jdk17-alpine",
+					"amd64/groovy:7-jdk17-alpine"
+				],
+				"froms": [
+					"eclipse-temurin:17-jdk-alpine-3.23"
+				],
+				"lastStageFrom": "eclipse-temurin:17-jdk-alpine-3.23",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:17-jdk-alpine-3.23": {
+						"sourceId": "447fec43ac408b12c92cc223fbf61a5629d377cffa61519385d5f76a09cb9c53",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"fae6b84926e35778cc4fa24a057be4a6a2a92e5907406b0dc8165086da37dd38": {
+		"sourceId": "fae6b84926e35778cc4fa24a057be4a6a2a92e5907406b0dc8165086da37dd38",
+		"reproducibleGitChecksum": "7749b60557e88daac0d9a81baab25cf019828881609bace994468b46e015af30",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/groovy/docker-groovy.git",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "4361461f8b148d132189ac9c70e5206590be4ee8",
+				"Directory": "groovy-7/jdk25",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1798742464
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk25",
+					"groovy:7.0-jdk25",
+					"groovy:7-jdk25",
+					"groovy:7.0.0-alpha-1-jdk25-noble",
+					"groovy:7.0-jdk25-noble",
+					"groovy:7-jdk25-noble"
+				],
+				"archTags": [
+					"amd64/groovy:7.0.0-alpha-1-jdk25",
+					"amd64/groovy:7.0-jdk25",
+					"amd64/groovy:7-jdk25",
+					"amd64/groovy:7.0.0-alpha-1-jdk25-noble",
+					"amd64/groovy:7.0-jdk25-noble",
+					"amd64/groovy:7-jdk25-noble"
+				],
+				"froms": [
+					"eclipse-temurin:25-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:25-jdk-noble",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:25-jdk-noble": {
+						"sourceId": "bc771a06c4ec4b4204c0deedf035b16d2edbda4d8c5acce2e17eaba7e43eb757",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk25",
+					"groovy:7.0-jdk25",
+					"groovy:7-jdk25",
+					"groovy:7.0.0-alpha-1-jdk25-noble",
+					"groovy:7.0-jdk25-noble",
+					"groovy:7-jdk25-noble"
+				],
+				"archTags": [
+					"arm64v8/groovy:7.0.0-alpha-1-jdk25",
+					"arm64v8/groovy:7.0-jdk25",
+					"arm64v8/groovy:7-jdk25",
+					"arm64v8/groovy:7.0.0-alpha-1-jdk25-noble",
+					"arm64v8/groovy:7.0-jdk25-noble",
+					"arm64v8/groovy:7-jdk25-noble"
+				],
+				"froms": [
+					"eclipse-temurin:25-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:25-jdk-noble",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"eclipse-temurin:25-jdk-noble": {
+						"sourceId": "bc771a06c4ec4b4204c0deedf035b16d2edbda4d8c5acce2e17eaba7e43eb757",
+						"pin": null
+					}
+				}
+			},
+			"ppc64le": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk25",
+					"groovy:7.0-jdk25",
+					"groovy:7-jdk25",
+					"groovy:7.0.0-alpha-1-jdk25-noble",
+					"groovy:7.0-jdk25-noble",
+					"groovy:7-jdk25-noble"
+				],
+				"archTags": [
+					"ppc64le/groovy:7.0.0-alpha-1-jdk25",
+					"ppc64le/groovy:7.0-jdk25",
+					"ppc64le/groovy:7-jdk25",
+					"ppc64le/groovy:7.0.0-alpha-1-jdk25-noble",
+					"ppc64le/groovy:7.0-jdk25-noble",
+					"ppc64le/groovy:7-jdk25-noble"
+				],
+				"froms": [
+					"eclipse-temurin:25-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:25-jdk-noble",
+				"platformString": "linux/ppc64le",
+				"platform": {
+					"architecture": "ppc64le",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:25-jdk-noble": {
+						"sourceId": "bc771a06c4ec4b4204c0deedf035b16d2edbda4d8c5acce2e17eaba7e43eb757",
+						"pin": null
+					}
+				}
+			},
+			"riscv64": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk25",
+					"groovy:7.0-jdk25",
+					"groovy:7-jdk25",
+					"groovy:7.0.0-alpha-1-jdk25-noble",
+					"groovy:7.0-jdk25-noble",
+					"groovy:7-jdk25-noble"
+				],
+				"archTags": [
+					"riscv64/groovy:7.0.0-alpha-1-jdk25",
+					"riscv64/groovy:7.0-jdk25",
+					"riscv64/groovy:7-jdk25",
+					"riscv64/groovy:7.0.0-alpha-1-jdk25-noble",
+					"riscv64/groovy:7.0-jdk25-noble",
+					"riscv64/groovy:7-jdk25-noble"
+				],
+				"froms": [
+					"eclipse-temurin:25-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:25-jdk-noble",
+				"platformString": "linux/riscv64",
+				"platform": {
+					"architecture": "riscv64",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:25-jdk-noble": {
+						"sourceId": "bc771a06c4ec4b4204c0deedf035b16d2edbda4d8c5acce2e17eaba7e43eb757",
+						"pin": null
+					}
+				}
+			},
+			"s390x": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk25",
+					"groovy:7.0-jdk25",
+					"groovy:7-jdk25",
+					"groovy:7.0.0-alpha-1-jdk25-noble",
+					"groovy:7.0-jdk25-noble",
+					"groovy:7-jdk25-noble"
+				],
+				"archTags": [
+					"s390x/groovy:7.0.0-alpha-1-jdk25",
+					"s390x/groovy:7.0-jdk25",
+					"s390x/groovy:7-jdk25",
+					"s390x/groovy:7.0.0-alpha-1-jdk25-noble",
+					"s390x/groovy:7.0-jdk25-noble",
+					"s390x/groovy:7-jdk25-noble"
+				],
+				"froms": [
+					"eclipse-temurin:25-jdk-noble"
+				],
+				"lastStageFrom": "eclipse-temurin:25-jdk-noble",
+				"platformString": "linux/s390x",
+				"platform": {
+					"architecture": "s390x",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:25-jdk-noble": {
+						"sourceId": "bc771a06c4ec4b4204c0deedf035b16d2edbda4d8c5acce2e17eaba7e43eb757",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"e7df94f89ffdf1bc63bf4da0e8ece00f6be0ab251b2fe843b4ea922857910eff": {
+		"sourceId": "e7df94f89ffdf1bc63bf4da0e8ece00f6be0ab251b2fe843b4ea922857910eff",
+		"reproducibleGitChecksum": "4ee9a5b5fc24607874f09a58b465d2b4ea2b4e40b0d08b7b7f8666e580a65ee2",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/groovy/docker-groovy.git",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "4361461f8b148d132189ac9c70e5206590be4ee8",
+				"Directory": "groovy-7/jdk25-alpine",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1798742464
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk25-alpine",
+					"groovy:7.0-jdk25-alpine",
+					"groovy:7-jdk25-alpine"
+				],
+				"archTags": [
+					"amd64/groovy:7.0.0-alpha-1-jdk25-alpine",
+					"amd64/groovy:7.0-jdk25-alpine",
+					"amd64/groovy:7-jdk25-alpine"
+				],
+				"froms": [
+					"eclipse-temurin:25-jdk-alpine"
+				],
+				"lastStageFrom": "eclipse-temurin:25-jdk-alpine",
+				"platformString": "linux/amd64",
+				"platform": {
+					"architecture": "amd64",
+					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:25-jdk-alpine": {
+						"sourceId": "da52acb275672eabe218455e38f1ee87fca0ff3baef2aa0e72c39c1f90b9035a",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"groovy:7.0.0-alpha-1-jdk25-alpine",
+					"groovy:7.0-jdk25-alpine",
+					"groovy:7-jdk25-alpine"
+				],
+				"archTags": [
+					"arm64v8/groovy:7.0.0-alpha-1-jdk25-alpine",
+					"arm64v8/groovy:7.0-jdk25-alpine",
+					"arm64v8/groovy:7-jdk25-alpine"
+				],
+				"froms": [
+					"eclipse-temurin:25-jdk-alpine"
+				],
+				"lastStageFrom": "eclipse-temurin:25-jdk-alpine",
+				"platformString": "linux/arm64/v8",
+				"platform": {
+					"architecture": "arm64",
+					"os": "linux",
+					"variant": "v8"
+				},
+				"parents": {
+					"eclipse-temurin:25-jdk-alpine": {
+						"sourceId": "da52acb275672eabe218455e38f1ee87fca0ff3baef2aa0e72c39c1f90b9035a",
+						"pin": null
+					}
+				}
+			}
+		}
+	},
+	"298236bb93817b022c4cb6ee559895915e8d9249c102b0d8b0e328cfa4e50379": {
+		"sourceId": "298236bb93817b022c4cb6ee559895915e8d9249c102b0d8b0e328cfa4e50379",
+		"reproducibleGitChecksum": "74b237882afef067151d85f44074223489a7186ca1636b693bd57ebdec49899c",
+		"entries": [
+			{
+				"GitRepo": "https://github.com/groovy/docker-groovy.git",
+				"GitFetch": "refs/heads/master",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
+				"Directory": "groovy-6/jdk21",
+				"File": "Dockerfile",
+				"Builder": "",
+				"SOURCE_DATE_EPOCH": 1798742453
+			}
+		],
+		"arches": {
+			"amd64": {
+				"tags": [
+					"groovy:6.0.2-jdk21",
 					"groovy:6.0-jdk21",
 					"groovy:6-jdk21",
 					"groovy:jdk21",
-					"groovy:6.0.0-jdk21-noble",
+					"groovy:6.0.2-jdk21-noble",
 					"groovy:6.0-jdk21-noble",
 					"groovy:6-jdk21-noble",
 					"groovy:jdk21-noble",
-					"groovy:6.0.0-jdk",
+					"groovy:6.0.2-jdk",
 					"groovy:6.0-jdk",
 					"groovy:6-jdk",
 					"groovy:jdk",
-					"groovy:6.0.0",
+					"groovy:6.0.2",
 					"groovy:6.0",
 					"groovy:6",
-					"groovy:6.0.0-jdk-noble",
+					"groovy:6.0.2-jdk-noble",
 					"groovy:6.0-jdk-noble",
 					"groovy:6-jdk-noble",
 					"groovy:jdk-noble",
-					"groovy:6.0.0-noble",
+					"groovy:6.0.2-noble",
 					"groovy:6.0-noble",
 					"groovy:6-noble",
 					"groovy:noble"
 				],
 				"archTags": [
-					"amd64/groovy:6.0.0-jdk21",
+					"amd64/groovy:6.0.2-jdk21",
 					"amd64/groovy:6.0-jdk21",
 					"amd64/groovy:6-jdk21",
 					"amd64/groovy:jdk21",
-					"amd64/groovy:6.0.0-jdk21-noble",
+					"amd64/groovy:6.0.2-jdk21-noble",
 					"amd64/groovy:6.0-jdk21-noble",
 					"amd64/groovy:6-jdk21-noble",
 					"amd64/groovy:jdk21-noble",
-					"amd64/groovy:6.0.0-jdk",
+					"amd64/groovy:6.0.2-jdk",
 					"amd64/groovy:6.0-jdk",
 					"amd64/groovy:6-jdk",
 					"amd64/groovy:jdk",
-					"amd64/groovy:6.0.0",
+					"amd64/groovy:6.0.2",
 					"amd64/groovy:6.0",
 					"amd64/groovy:6",
-					"amd64/groovy:6.0.0-jdk-noble",
+					"amd64/groovy:6.0.2-jdk-noble",
 					"amd64/groovy:6.0-jdk-noble",
 					"amd64/groovy:6-jdk-noble",
 					"amd64/groovy:jdk-noble",
-					"amd64/groovy:6.0.0-noble",
+					"amd64/groovy:6.0.2-noble",
 					"amd64/groovy:6.0-noble",
 					"amd64/groovy:6-noble",
 					"amd64/groovy:noble"
@@ -134912,51 +135827,51 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:6.0.0-jdk21",
+					"groovy:6.0.2-jdk21",
 					"groovy:6.0-jdk21",
 					"groovy:6-jdk21",
 					"groovy:jdk21",
-					"groovy:6.0.0-jdk21-noble",
+					"groovy:6.0.2-jdk21-noble",
 					"groovy:6.0-jdk21-noble",
 					"groovy:6-jdk21-noble",
 					"groovy:jdk21-noble",
-					"groovy:6.0.0-jdk",
+					"groovy:6.0.2-jdk",
 					"groovy:6.0-jdk",
 					"groovy:6-jdk",
 					"groovy:jdk",
-					"groovy:6.0.0",
+					"groovy:6.0.2",
 					"groovy:6.0",
 					"groovy:6",
-					"groovy:6.0.0-jdk-noble",
+					"groovy:6.0.2-jdk-noble",
 					"groovy:6.0-jdk-noble",
 					"groovy:6-jdk-noble",
 					"groovy:jdk-noble",
-					"groovy:6.0.0-noble",
+					"groovy:6.0.2-noble",
 					"groovy:6.0-noble",
 					"groovy:6-noble",
 					"groovy:noble"
 				],
 				"archTags": [
-					"arm64v8/groovy:6.0.0-jdk21",
+					"arm64v8/groovy:6.0.2-jdk21",
 					"arm64v8/groovy:6.0-jdk21",
 					"arm64v8/groovy:6-jdk21",
 					"arm64v8/groovy:jdk21",
-					"arm64v8/groovy:6.0.0-jdk21-noble",
+					"arm64v8/groovy:6.0.2-jdk21-noble",
 					"arm64v8/groovy:6.0-jdk21-noble",
 					"arm64v8/groovy:6-jdk21-noble",
 					"arm64v8/groovy:jdk21-noble",
-					"arm64v8/groovy:6.0.0-jdk",
+					"arm64v8/groovy:6.0.2-jdk",
 					"arm64v8/groovy:6.0-jdk",
 					"arm64v8/groovy:6-jdk",
 					"arm64v8/groovy:jdk",
-					"arm64v8/groovy:6.0.0",
+					"arm64v8/groovy:6.0.2",
 					"arm64v8/groovy:6.0",
 					"arm64v8/groovy:6",
-					"arm64v8/groovy:6.0.0-jdk-noble",
+					"arm64v8/groovy:6.0.2-jdk-noble",
 					"arm64v8/groovy:6.0-jdk-noble",
 					"arm64v8/groovy:6-jdk-noble",
 					"arm64v8/groovy:jdk-noble",
-					"arm64v8/groovy:6.0.0-noble",
+					"arm64v8/groovy:6.0.2-noble",
 					"arm64v8/groovy:6.0-noble",
 					"arm64v8/groovy:6-noble",
 					"arm64v8/groovy:noble"
@@ -134980,51 +135895,51 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:6.0.0-jdk21",
+					"groovy:6.0.2-jdk21",
 					"groovy:6.0-jdk21",
 					"groovy:6-jdk21",
 					"groovy:jdk21",
-					"groovy:6.0.0-jdk21-noble",
+					"groovy:6.0.2-jdk21-noble",
 					"groovy:6.0-jdk21-noble",
 					"groovy:6-jdk21-noble",
 					"groovy:jdk21-noble",
-					"groovy:6.0.0-jdk",
+					"groovy:6.0.2-jdk",
 					"groovy:6.0-jdk",
 					"groovy:6-jdk",
 					"groovy:jdk",
-					"groovy:6.0.0",
+					"groovy:6.0.2",
 					"groovy:6.0",
 					"groovy:6",
-					"groovy:6.0.0-jdk-noble",
+					"groovy:6.0.2-jdk-noble",
 					"groovy:6.0-jdk-noble",
 					"groovy:6-jdk-noble",
 					"groovy:jdk-noble",
-					"groovy:6.0.0-noble",
+					"groovy:6.0.2-noble",
 					"groovy:6.0-noble",
 					"groovy:6-noble",
 					"groovy:noble"
 				],
 				"archTags": [
-					"ppc64le/groovy:6.0.0-jdk21",
+					"ppc64le/groovy:6.0.2-jdk21",
 					"ppc64le/groovy:6.0-jdk21",
 					"ppc64le/groovy:6-jdk21",
 					"ppc64le/groovy:jdk21",
-					"ppc64le/groovy:6.0.0-jdk21-noble",
+					"ppc64le/groovy:6.0.2-jdk21-noble",
 					"ppc64le/groovy:6.0-jdk21-noble",
 					"ppc64le/groovy:6-jdk21-noble",
 					"ppc64le/groovy:jdk21-noble",
-					"ppc64le/groovy:6.0.0-jdk",
+					"ppc64le/groovy:6.0.2-jdk",
 					"ppc64le/groovy:6.0-jdk",
 					"ppc64le/groovy:6-jdk",
 					"ppc64le/groovy:jdk",
-					"ppc64le/groovy:6.0.0",
+					"ppc64le/groovy:6.0.2",
 					"ppc64le/groovy:6.0",
 					"ppc64le/groovy:6",
-					"ppc64le/groovy:6.0.0-jdk-noble",
+					"ppc64le/groovy:6.0.2-jdk-noble",
 					"ppc64le/groovy:6.0-jdk-noble",
 					"ppc64le/groovy:6-jdk-noble",
 					"ppc64le/groovy:jdk-noble",
-					"ppc64le/groovy:6.0.0-noble",
+					"ppc64le/groovy:6.0.2-noble",
 					"ppc64le/groovy:6.0-noble",
 					"ppc64le/groovy:6-noble",
 					"ppc64le/groovy:noble"
@@ -135047,51 +135962,51 @@
 			},
 			"riscv64": {
 				"tags": [
-					"groovy:6.0.0-jdk21",
+					"groovy:6.0.2-jdk21",
 					"groovy:6.0-jdk21",
 					"groovy:6-jdk21",
 					"groovy:jdk21",
-					"groovy:6.0.0-jdk21-noble",
+					"groovy:6.0.2-jdk21-noble",
 					"groovy:6.0-jdk21-noble",
 					"groovy:6-jdk21-noble",
 					"groovy:jdk21-noble",
-					"groovy:6.0.0-jdk",
+					"groovy:6.0.2-jdk",
 					"groovy:6.0-jdk",
 					"groovy:6-jdk",
 					"groovy:jdk",
-					"groovy:6.0.0",
+					"groovy:6.0.2",
 					"groovy:6.0",
 					"groovy:6",
-					"groovy:6.0.0-jdk-noble",
+					"groovy:6.0.2-jdk-noble",
 					"groovy:6.0-jdk-noble",
 					"groovy:6-jdk-noble",
 					"groovy:jdk-noble",
-					"groovy:6.0.0-noble",
+					"groovy:6.0.2-noble",
 					"groovy:6.0-noble",
 					"groovy:6-noble",
 					"groovy:noble"
 				],
 				"archTags": [
-					"riscv64/groovy:6.0.0-jdk21",
+					"riscv64/groovy:6.0.2-jdk21",
 					"riscv64/groovy:6.0-jdk21",
 					"riscv64/groovy:6-jdk21",
 					"riscv64/groovy:jdk21",
-					"riscv64/groovy:6.0.0-jdk21-noble",
+					"riscv64/groovy:6.0.2-jdk21-noble",
 					"riscv64/groovy:6.0-jdk21-noble",
 					"riscv64/groovy:6-jdk21-noble",
 					"riscv64/groovy:jdk21-noble",
-					"riscv64/groovy:6.0.0-jdk",
+					"riscv64/groovy:6.0.2-jdk",
 					"riscv64/groovy:6.0-jdk",
 					"riscv64/groovy:6-jdk",
 					"riscv64/groovy:jdk",
-					"riscv64/groovy:6.0.0",
+					"riscv64/groovy:6.0.2",
 					"riscv64/groovy:6.0",
 					"riscv64/groovy:6",
-					"riscv64/groovy:6.0.0-jdk-noble",
+					"riscv64/groovy:6.0.2-jdk-noble",
 					"riscv64/groovy:6.0-jdk-noble",
 					"riscv64/groovy:6-jdk-noble",
 					"riscv64/groovy:jdk-noble",
-					"riscv64/groovy:6.0.0-noble",
+					"riscv64/groovy:6.0.2-noble",
 					"riscv64/groovy:6.0-noble",
 					"riscv64/groovy:6-noble",
 					"riscv64/groovy:noble"
@@ -135114,51 +136029,51 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:6.0.0-jdk21",
+					"groovy:6.0.2-jdk21",
 					"groovy:6.0-jdk21",
 					"groovy:6-jdk21",
 					"groovy:jdk21",
-					"groovy:6.0.0-jdk21-noble",
+					"groovy:6.0.2-jdk21-noble",
 					"groovy:6.0-jdk21-noble",
 					"groovy:6-jdk21-noble",
 					"groovy:jdk21-noble",
-					"groovy:6.0.0-jdk",
+					"groovy:6.0.2-jdk",
 					"groovy:6.0-jdk",
 					"groovy:6-jdk",
 					"groovy:jdk",
-					"groovy:6.0.0",
+					"groovy:6.0.2",
 					"groovy:6.0",
 					"groovy:6",
-					"groovy:6.0.0-jdk-noble",
+					"groovy:6.0.2-jdk-noble",
 					"groovy:6.0-jdk-noble",
 					"groovy:6-jdk-noble",
 					"groovy:jdk-noble",
-					"groovy:6.0.0-noble",
+					"groovy:6.0.2-noble",
 					"groovy:6.0-noble",
 					"groovy:6-noble",
 					"groovy:noble"
 				],
 				"archTags": [
-					"s390x/groovy:6.0.0-jdk21",
+					"s390x/groovy:6.0.2-jdk21",
 					"s390x/groovy:6.0-jdk21",
 					"s390x/groovy:6-jdk21",
 					"s390x/groovy:jdk21",
-					"s390x/groovy:6.0.0-jdk21-noble",
+					"s390x/groovy:6.0.2-jdk21-noble",
 					"s390x/groovy:6.0-jdk21-noble",
 					"s390x/groovy:6-jdk21-noble",
 					"s390x/groovy:jdk21-noble",
-					"s390x/groovy:6.0.0-jdk",
+					"s390x/groovy:6.0.2-jdk",
 					"s390x/groovy:6.0-jdk",
 					"s390x/groovy:6-jdk",
 					"s390x/groovy:jdk",
-					"s390x/groovy:6.0.0",
+					"s390x/groovy:6.0.2",
 					"s390x/groovy:6.0",
 					"s390x/groovy:6",
-					"s390x/groovy:6.0.0-jdk-noble",
+					"s390x/groovy:6.0.2-jdk-noble",
 					"s390x/groovy:6.0-jdk-noble",
 					"s390x/groovy:6-jdk-noble",
 					"s390x/groovy:jdk-noble",
-					"s390x/groovy:6.0.0-noble",
+					"s390x/groovy:6.0.2-noble",
 					"s390x/groovy:6.0-noble",
 					"s390x/groovy:6-noble",
 					"s390x/groovy:noble"
@@ -135181,46 +136096,46 @@
 			}
 		}
 	},
-	"9e2f825f8baa4c03a3a96719b5382968db6c6e6103ad3b259a76a23f60c60b78": {
-		"sourceId": "9e2f825f8baa4c03a3a96719b5382968db6c6e6103ad3b259a76a23f60c60b78",
-		"reproducibleGitChecksum": "a35a4a62e9d7ee045d69aef24b11cf7c2edbbda5b2d00bd7024bc3a48d5f624e",
+	"7faac35cccbb2616eababf6b70497581fe173b6d3cca038e4f939a3b1fbb76fc": {
+		"sourceId": "7faac35cccbb2616eababf6b70497581fe173b6d3cca038e4f939a3b1fbb76fc",
+		"reproducibleGitChecksum": "d91c49feb1a7ffd98836df79c65ee882f7537d0c812eba1bda338de1c6eec7f7",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-6/jdk21-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:6.0.0-jdk21-alpine",
+					"groovy:6.0.2-jdk21-alpine",
 					"groovy:6.0-jdk21-alpine",
 					"groovy:6-jdk21-alpine",
 					"groovy:jdk21-alpine",
-					"groovy:6.0.0-jdk-alpine",
+					"groovy:6.0.2-jdk-alpine",
 					"groovy:6.0-jdk-alpine",
 					"groovy:6-jdk-alpine",
 					"groovy:jdk-alpine",
-					"groovy:6.0.0-alpine",
+					"groovy:6.0.2-alpine",
 					"groovy:6.0-alpine",
 					"groovy:6-alpine",
 					"groovy:alpine"
 				],
 				"archTags": [
-					"amd64/groovy:6.0.0-jdk21-alpine",
+					"amd64/groovy:6.0.2-jdk21-alpine",
 					"amd64/groovy:6.0-jdk21-alpine",
 					"amd64/groovy:6-jdk21-alpine",
 					"amd64/groovy:jdk21-alpine",
-					"amd64/groovy:6.0.0-jdk-alpine",
+					"amd64/groovy:6.0.2-jdk-alpine",
 					"amd64/groovy:6.0-jdk-alpine",
 					"amd64/groovy:6-jdk-alpine",
 					"amd64/groovy:jdk-alpine",
-					"amd64/groovy:6.0.0-alpine",
+					"amd64/groovy:6.0.2-alpine",
 					"amd64/groovy:6.0-alpine",
 					"amd64/groovy:6-alpine",
 					"amd64/groovy:alpine"
@@ -135243,29 +136158,29 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:6.0.0-jdk21-alpine",
+					"groovy:6.0.2-jdk21-alpine",
 					"groovy:6.0-jdk21-alpine",
 					"groovy:6-jdk21-alpine",
 					"groovy:jdk21-alpine",
-					"groovy:6.0.0-jdk-alpine",
+					"groovy:6.0.2-jdk-alpine",
 					"groovy:6.0-jdk-alpine",
 					"groovy:6-jdk-alpine",
 					"groovy:jdk-alpine",
-					"groovy:6.0.0-alpine",
+					"groovy:6.0.2-alpine",
 					"groovy:6.0-alpine",
 					"groovy:6-alpine",
 					"groovy:alpine"
 				],
 				"archTags": [
-					"arm64v8/groovy:6.0.0-jdk21-alpine",
+					"arm64v8/groovy:6.0.2-jdk21-alpine",
 					"arm64v8/groovy:6.0-jdk21-alpine",
 					"arm64v8/groovy:6-jdk21-alpine",
 					"arm64v8/groovy:jdk21-alpine",
-					"arm64v8/groovy:6.0.0-jdk-alpine",
+					"arm64v8/groovy:6.0.2-jdk-alpine",
 					"arm64v8/groovy:6.0-jdk-alpine",
 					"arm64v8/groovy:6-jdk-alpine",
 					"arm64v8/groovy:jdk-alpine",
-					"arm64v8/groovy:6.0.0-alpine",
+					"arm64v8/groovy:6.0.2-alpine",
 					"arm64v8/groovy:6.0-alpine",
 					"arm64v8/groovy:6-alpine",
 					"arm64v8/groovy:alpine"
@@ -135289,38 +136204,38 @@
 			}
 		}
 	},
-	"9bd49e0dc65e60d811eb1262c3c77d6108ddbe437787ed3daf89a5ea413ccce4": {
-		"sourceId": "9bd49e0dc65e60d811eb1262c3c77d6108ddbe437787ed3daf89a5ea413ccce4",
-		"reproducibleGitChecksum": "115b1590db329249af9055113536228448e182c3894fd11edae98bfdb4524152",
+	"abcd644c6e8b2bc43a77288fc709dcb3cb536dff4bc14f6e4eaf30a0811e6bc9": {
+		"sourceId": "abcd644c6e8b2bc43a77288fc709dcb3cb536dff4bc14f6e4eaf30a0811e6bc9",
+		"reproducibleGitChecksum": "278f06ab41cc9bc1d95deac4ccd762cbad537119cef040979b7d4568b77709b5",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-6/jdk17",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:6.0.0-jdk17",
+					"groovy:6.0.2-jdk17",
 					"groovy:6.0-jdk17",
 					"groovy:6-jdk17",
 					"groovy:jdk17",
-					"groovy:6.0.0-jdk17-noble",
+					"groovy:6.0.2-jdk17-noble",
 					"groovy:6.0-jdk17-noble",
 					"groovy:6-jdk17-noble",
 					"groovy:jdk17-noble"
 				],
 				"archTags": [
-					"amd64/groovy:6.0.0-jdk17",
+					"amd64/groovy:6.0.2-jdk17",
 					"amd64/groovy:6.0-jdk17",
 					"amd64/groovy:6-jdk17",
 					"amd64/groovy:jdk17",
-					"amd64/groovy:6.0.0-jdk17-noble",
+					"amd64/groovy:6.0.2-jdk17-noble",
 					"amd64/groovy:6.0-jdk17-noble",
 					"amd64/groovy:6-jdk17-noble",
 					"amd64/groovy:jdk17-noble"
@@ -135343,21 +136258,21 @@
 			},
 			"arm32v7": {
 				"tags": [
-					"groovy:6.0.0-jdk17",
+					"groovy:6.0.2-jdk17",
 					"groovy:6.0-jdk17",
 					"groovy:6-jdk17",
 					"groovy:jdk17",
-					"groovy:6.0.0-jdk17-noble",
+					"groovy:6.0.2-jdk17-noble",
 					"groovy:6.0-jdk17-noble",
 					"groovy:6-jdk17-noble",
 					"groovy:jdk17-noble"
 				],
 				"archTags": [
-					"arm32v7/groovy:6.0.0-jdk17",
+					"arm32v7/groovy:6.0.2-jdk17",
 					"arm32v7/groovy:6.0-jdk17",
 					"arm32v7/groovy:6-jdk17",
 					"arm32v7/groovy:jdk17",
-					"arm32v7/groovy:6.0.0-jdk17-noble",
+					"arm32v7/groovy:6.0.2-jdk17-noble",
 					"arm32v7/groovy:6.0-jdk17-noble",
 					"arm32v7/groovy:6-jdk17-noble",
 					"arm32v7/groovy:jdk17-noble"
@@ -135381,21 +136296,21 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:6.0.0-jdk17",
+					"groovy:6.0.2-jdk17",
 					"groovy:6.0-jdk17",
 					"groovy:6-jdk17",
 					"groovy:jdk17",
-					"groovy:6.0.0-jdk17-noble",
+					"groovy:6.0.2-jdk17-noble",
 					"groovy:6.0-jdk17-noble",
 					"groovy:6-jdk17-noble",
 					"groovy:jdk17-noble"
 				],
 				"archTags": [
-					"arm64v8/groovy:6.0.0-jdk17",
+					"arm64v8/groovy:6.0.2-jdk17",
 					"arm64v8/groovy:6.0-jdk17",
 					"arm64v8/groovy:6-jdk17",
 					"arm64v8/groovy:jdk17",
-					"arm64v8/groovy:6.0.0-jdk17-noble",
+					"arm64v8/groovy:6.0.2-jdk17-noble",
 					"arm64v8/groovy:6.0-jdk17-noble",
 					"arm64v8/groovy:6-jdk17-noble",
 					"arm64v8/groovy:jdk17-noble"
@@ -135419,21 +136334,21 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:6.0.0-jdk17",
+					"groovy:6.0.2-jdk17",
 					"groovy:6.0-jdk17",
 					"groovy:6-jdk17",
 					"groovy:jdk17",
-					"groovy:6.0.0-jdk17-noble",
+					"groovy:6.0.2-jdk17-noble",
 					"groovy:6.0-jdk17-noble",
 					"groovy:6-jdk17-noble",
 					"groovy:jdk17-noble"
 				],
 				"archTags": [
-					"ppc64le/groovy:6.0.0-jdk17",
+					"ppc64le/groovy:6.0.2-jdk17",
 					"ppc64le/groovy:6.0-jdk17",
 					"ppc64le/groovy:6-jdk17",
 					"ppc64le/groovy:jdk17",
-					"ppc64le/groovy:6.0.0-jdk17-noble",
+					"ppc64le/groovy:6.0.2-jdk17-noble",
 					"ppc64le/groovy:6.0-jdk17-noble",
 					"ppc64le/groovy:6-jdk17-noble",
 					"ppc64le/groovy:jdk17-noble"
@@ -135456,21 +136371,21 @@
 			},
 			"riscv64": {
 				"tags": [
-					"groovy:6.0.0-jdk17",
+					"groovy:6.0.2-jdk17",
 					"groovy:6.0-jdk17",
 					"groovy:6-jdk17",
 					"groovy:jdk17",
-					"groovy:6.0.0-jdk17-noble",
+					"groovy:6.0.2-jdk17-noble",
 					"groovy:6.0-jdk17-noble",
 					"groovy:6-jdk17-noble",
 					"groovy:jdk17-noble"
 				],
 				"archTags": [
-					"riscv64/groovy:6.0.0-jdk17",
+					"riscv64/groovy:6.0.2-jdk17",
 					"riscv64/groovy:6.0-jdk17",
 					"riscv64/groovy:6-jdk17",
 					"riscv64/groovy:jdk17",
-					"riscv64/groovy:6.0.0-jdk17-noble",
+					"riscv64/groovy:6.0.2-jdk17-noble",
 					"riscv64/groovy:6.0-jdk17-noble",
 					"riscv64/groovy:6-jdk17-noble",
 					"riscv64/groovy:jdk17-noble"
@@ -135493,21 +136408,21 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:6.0.0-jdk17",
+					"groovy:6.0.2-jdk17",
 					"groovy:6.0-jdk17",
 					"groovy:6-jdk17",
 					"groovy:jdk17",
-					"groovy:6.0.0-jdk17-noble",
+					"groovy:6.0.2-jdk17-noble",
 					"groovy:6.0-jdk17-noble",
 					"groovy:6-jdk17-noble",
 					"groovy:jdk17-noble"
 				],
 				"archTags": [
-					"s390x/groovy:6.0.0-jdk17",
+					"s390x/groovy:6.0.2-jdk17",
 					"s390x/groovy:6.0-jdk17",
 					"s390x/groovy:6-jdk17",
 					"s390x/groovy:jdk17",
-					"s390x/groovy:6.0.0-jdk17-noble",
+					"s390x/groovy:6.0.2-jdk17-noble",
 					"s390x/groovy:6.0-jdk17-noble",
 					"s390x/groovy:6-jdk17-noble",
 					"s390x/groovy:jdk17-noble"
@@ -135530,30 +136445,30 @@
 			}
 		}
 	},
-	"d730de48d2d34b6c8b46065c783daa038691a0c9f9799b443df577ccd5c6bf39": {
-		"sourceId": "d730de48d2d34b6c8b46065c783daa038691a0c9f9799b443df577ccd5c6bf39",
-		"reproducibleGitChecksum": "2dc452e705ce967a7960e4a84110ae80ed0e02487ee9b41e59e86ae420d224d6",
+	"7624d803c36931f5022d6beb6459104e8bc816c76bc09369d67803149019a088": {
+		"sourceId": "7624d803c36931f5022d6beb6459104e8bc816c76bc09369d67803149019a088",
+		"reproducibleGitChecksum": "2072ab1c21663ce7c5c9dc86ca2b9bac1af6461f93d324e41137c5d47fde2c89",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-6/jdk17-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:6.0.0-jdk17-alpine",
+					"groovy:6.0.2-jdk17-alpine",
 					"groovy:6.0-jdk17-alpine",
 					"groovy:6-jdk17-alpine",
 					"groovy:jdk17-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:6.0.0-jdk17-alpine",
+					"amd64/groovy:6.0.2-jdk17-alpine",
 					"amd64/groovy:6.0-jdk17-alpine",
 					"amd64/groovy:6-jdk17-alpine",
 					"amd64/groovy:jdk17-alpine"
@@ -135576,38 +136491,38 @@
 			}
 		}
 	},
-	"084c437e1809925e4ad44d46980293bde5154b0e4b74d184a552613606898a67": {
-		"sourceId": "084c437e1809925e4ad44d46980293bde5154b0e4b74d184a552613606898a67",
-		"reproducibleGitChecksum": "f43e217395a7e9c989292f12d6faaee9be40b638b58257deaa2305c368ba81a7",
+	"3bfcca15f053edcf5ca82a793c86c792e67f53426a0aab02499c6bb861eba9d0": {
+		"sourceId": "3bfcca15f053edcf5ca82a793c86c792e67f53426a0aab02499c6bb861eba9d0",
+		"reproducibleGitChecksum": "c3c357fddac0c63005770cf08464d505621269a101e39e31fe71361b8a5596cb",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-6/jdk25",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:6.0.0-jdk25",
+					"groovy:6.0.2-jdk25",
 					"groovy:6.0-jdk25",
 					"groovy:6-jdk25",
 					"groovy:jdk25",
-					"groovy:6.0.0-jdk25-noble",
+					"groovy:6.0.2-jdk25-noble",
 					"groovy:6.0-jdk25-noble",
 					"groovy:6-jdk25-noble",
 					"groovy:jdk25-noble"
 				],
 				"archTags": [
-					"amd64/groovy:6.0.0-jdk25",
+					"amd64/groovy:6.0.2-jdk25",
 					"amd64/groovy:6.0-jdk25",
 					"amd64/groovy:6-jdk25",
 					"amd64/groovy:jdk25",
-					"amd64/groovy:6.0.0-jdk25-noble",
+					"amd64/groovy:6.0.2-jdk25-noble",
 					"amd64/groovy:6.0-jdk25-noble",
 					"amd64/groovy:6-jdk25-noble",
 					"amd64/groovy:jdk25-noble"
@@ -135630,21 +136545,21 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:6.0.0-jdk25",
+					"groovy:6.0.2-jdk25",
 					"groovy:6.0-jdk25",
 					"groovy:6-jdk25",
 					"groovy:jdk25",
-					"groovy:6.0.0-jdk25-noble",
+					"groovy:6.0.2-jdk25-noble",
 					"groovy:6.0-jdk25-noble",
 					"groovy:6-jdk25-noble",
 					"groovy:jdk25-noble"
 				],
 				"archTags": [
-					"arm64v8/groovy:6.0.0-jdk25",
+					"arm64v8/groovy:6.0.2-jdk25",
 					"arm64v8/groovy:6.0-jdk25",
 					"arm64v8/groovy:6-jdk25",
 					"arm64v8/groovy:jdk25",
-					"arm64v8/groovy:6.0.0-jdk25-noble",
+					"arm64v8/groovy:6.0.2-jdk25-noble",
 					"arm64v8/groovy:6.0-jdk25-noble",
 					"arm64v8/groovy:6-jdk25-noble",
 					"arm64v8/groovy:jdk25-noble"
@@ -135668,21 +136583,21 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:6.0.0-jdk25",
+					"groovy:6.0.2-jdk25",
 					"groovy:6.0-jdk25",
 					"groovy:6-jdk25",
 					"groovy:jdk25",
-					"groovy:6.0.0-jdk25-noble",
+					"groovy:6.0.2-jdk25-noble",
 					"groovy:6.0-jdk25-noble",
 					"groovy:6-jdk25-noble",
 					"groovy:jdk25-noble"
 				],
 				"archTags": [
-					"ppc64le/groovy:6.0.0-jdk25",
+					"ppc64le/groovy:6.0.2-jdk25",
 					"ppc64le/groovy:6.0-jdk25",
 					"ppc64le/groovy:6-jdk25",
 					"ppc64le/groovy:jdk25",
-					"ppc64le/groovy:6.0.0-jdk25-noble",
+					"ppc64le/groovy:6.0.2-jdk25-noble",
 					"ppc64le/groovy:6.0-jdk25-noble",
 					"ppc64le/groovy:6-jdk25-noble",
 					"ppc64le/groovy:jdk25-noble"
@@ -135705,21 +136620,21 @@
 			},
 			"riscv64": {
 				"tags": [
-					"groovy:6.0.0-jdk25",
+					"groovy:6.0.2-jdk25",
 					"groovy:6.0-jdk25",
 					"groovy:6-jdk25",
 					"groovy:jdk25",
-					"groovy:6.0.0-jdk25-noble",
+					"groovy:6.0.2-jdk25-noble",
 					"groovy:6.0-jdk25-noble",
 					"groovy:6-jdk25-noble",
 					"groovy:jdk25-noble"
 				],
 				"archTags": [
-					"riscv64/groovy:6.0.0-jdk25",
+					"riscv64/groovy:6.0.2-jdk25",
 					"riscv64/groovy:6.0-jdk25",
 					"riscv64/groovy:6-jdk25",
 					"riscv64/groovy:jdk25",
-					"riscv64/groovy:6.0.0-jdk25-noble",
+					"riscv64/groovy:6.0.2-jdk25-noble",
 					"riscv64/groovy:6.0-jdk25-noble",
 					"riscv64/groovy:6-jdk25-noble",
 					"riscv64/groovy:jdk25-noble"
@@ -135742,21 +136657,21 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:6.0.0-jdk25",
+					"groovy:6.0.2-jdk25",
 					"groovy:6.0-jdk25",
 					"groovy:6-jdk25",
 					"groovy:jdk25",
-					"groovy:6.0.0-jdk25-noble",
+					"groovy:6.0.2-jdk25-noble",
 					"groovy:6.0-jdk25-noble",
 					"groovy:6-jdk25-noble",
 					"groovy:jdk25-noble"
 				],
 				"archTags": [
-					"s390x/groovy:6.0.0-jdk25",
+					"s390x/groovy:6.0.2-jdk25",
 					"s390x/groovy:6.0-jdk25",
 					"s390x/groovy:6-jdk25",
 					"s390x/groovy:jdk25",
-					"s390x/groovy:6.0.0-jdk25-noble",
+					"s390x/groovy:6.0.2-jdk25-noble",
 					"s390x/groovy:6.0-jdk25-noble",
 					"s390x/groovy:6-jdk25-noble",
 					"s390x/groovy:jdk25-noble"
@@ -135779,30 +136694,30 @@
 			}
 		}
 	},
-	"3a777269c97710276e6754fba4026c8a5be0d57d8cd5250268c1c9d5dcd512c4": {
-		"sourceId": "3a777269c97710276e6754fba4026c8a5be0d57d8cd5250268c1c9d5dcd512c4",
-		"reproducibleGitChecksum": "c7ef0d62197d0875360d500ca03ca94e45d0c53d54f8e3b189a0d5023a303c90",
+	"4f67f85811031712942b18fe26d2f0ec3f549ff4291a70746cb704fea414fd5d": {
+		"sourceId": "4f67f85811031712942b18fe26d2f0ec3f549ff4291a70746cb704fea414fd5d",
+		"reproducibleGitChecksum": "be1c36ea8e77ffc64ada8a9d93548a4e93255d135e8f115f939666619224897e",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-6/jdk25-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:6.0.0-jdk25-alpine",
+					"groovy:6.0.2-jdk25-alpine",
 					"groovy:6.0-jdk25-alpine",
 					"groovy:6-jdk25-alpine",
 					"groovy:jdk25-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:6.0.0-jdk25-alpine",
+					"amd64/groovy:6.0.2-jdk25-alpine",
 					"amd64/groovy:6.0-jdk25-alpine",
 					"amd64/groovy:6-jdk25-alpine",
 					"amd64/groovy:jdk25-alpine"
@@ -135825,13 +136740,13 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:6.0.0-jdk25-alpine",
+					"groovy:6.0.2-jdk25-alpine",
 					"groovy:6.0-jdk25-alpine",
 					"groovy:6-jdk25-alpine",
 					"groovy:jdk25-alpine"
 				],
 				"archTags": [
-					"arm64v8/groovy:6.0.0-jdk25-alpine",
+					"arm64v8/groovy:6.0.2-jdk25-alpine",
 					"arm64v8/groovy:6.0-jdk25-alpine",
 					"arm64v8/groovy:6-jdk25-alpine",
 					"arm64v8/groovy:jdk25-alpine"
@@ -135855,61 +136770,61 @@
 			}
 		}
 	},
-	"87098044ac3b538e0797445dd878a51a3afd59462991a2384b6e639c8476e46c": {
-		"sourceId": "87098044ac3b538e0797445dd878a51a3afd59462991a2384b6e639c8476e46c",
-		"reproducibleGitChecksum": "8f36eededc90ae1d5538be270d44d294d71573811f0bd730b580f277ac920609",
+	"8ad8aa6d275e1c20c49fd0797aaaf13945a38e674589c6a80906f34ba4eeb05b": {
+		"sourceId": "8ad8aa6d275e1c20c49fd0797aaaf13945a38e674589c6a80906f34ba4eeb05b",
+		"reproducibleGitChecksum": "0317d433d33da2af824217be326eb43b6c1a2546e0e91ca52ecbe951b33a4dd9",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-5/jdk21",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:5.1.3-jdk21",
+					"groovy:5.1.5-jdk21",
 					"groovy:5.1-jdk21",
 					"groovy:5-jdk21",
-					"groovy:5.1.3-jdk21-noble",
+					"groovy:5.1.5-jdk21-noble",
 					"groovy:5.1-jdk21-noble",
 					"groovy:5-jdk21-noble",
 					"groovy:latest",
-					"groovy:5.1.3-jdk",
+					"groovy:5.1.5-jdk",
 					"groovy:5.1-jdk",
 					"groovy:5-jdk",
-					"groovy:5.1.3",
+					"groovy:5.1.5",
 					"groovy:5.1",
 					"groovy:5",
-					"groovy:5.1.3-jdk-noble",
+					"groovy:5.1.5-jdk-noble",
 					"groovy:5.1-jdk-noble",
 					"groovy:5-jdk-noble",
-					"groovy:5.1.3-noble",
+					"groovy:5.1.5-noble",
 					"groovy:5.1-noble",
 					"groovy:5-noble"
 				],
 				"archTags": [
-					"amd64/groovy:5.1.3-jdk21",
+					"amd64/groovy:5.1.5-jdk21",
 					"amd64/groovy:5.1-jdk21",
 					"amd64/groovy:5-jdk21",
-					"amd64/groovy:5.1.3-jdk21-noble",
+					"amd64/groovy:5.1.5-jdk21-noble",
 					"amd64/groovy:5.1-jdk21-noble",
 					"amd64/groovy:5-jdk21-noble",
 					"amd64/groovy:latest",
-					"amd64/groovy:5.1.3-jdk",
+					"amd64/groovy:5.1.5-jdk",
 					"amd64/groovy:5.1-jdk",
 					"amd64/groovy:5-jdk",
-					"amd64/groovy:5.1.3",
+					"amd64/groovy:5.1.5",
 					"amd64/groovy:5.1",
 					"amd64/groovy:5",
-					"amd64/groovy:5.1.3-jdk-noble",
+					"amd64/groovy:5.1.5-jdk-noble",
 					"amd64/groovy:5.1-jdk-noble",
 					"amd64/groovy:5-jdk-noble",
-					"amd64/groovy:5.1.3-noble",
+					"amd64/groovy:5.1.5-noble",
 					"amd64/groovy:5.1-noble",
 					"amd64/groovy:5-noble"
 				],
@@ -135931,44 +136846,44 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:5.1.3-jdk21",
+					"groovy:5.1.5-jdk21",
 					"groovy:5.1-jdk21",
 					"groovy:5-jdk21",
-					"groovy:5.1.3-jdk21-noble",
+					"groovy:5.1.5-jdk21-noble",
 					"groovy:5.1-jdk21-noble",
 					"groovy:5-jdk21-noble",
 					"groovy:latest",
-					"groovy:5.1.3-jdk",
+					"groovy:5.1.5-jdk",
 					"groovy:5.1-jdk",
 					"groovy:5-jdk",
-					"groovy:5.1.3",
+					"groovy:5.1.5",
 					"groovy:5.1",
 					"groovy:5",
-					"groovy:5.1.3-jdk-noble",
+					"groovy:5.1.5-jdk-noble",
 					"groovy:5.1-jdk-noble",
 					"groovy:5-jdk-noble",
-					"groovy:5.1.3-noble",
+					"groovy:5.1.5-noble",
 					"groovy:5.1-noble",
 					"groovy:5-noble"
 				],
 				"archTags": [
-					"arm64v8/groovy:5.1.3-jdk21",
+					"arm64v8/groovy:5.1.5-jdk21",
 					"arm64v8/groovy:5.1-jdk21",
 					"arm64v8/groovy:5-jdk21",
-					"arm64v8/groovy:5.1.3-jdk21-noble",
+					"arm64v8/groovy:5.1.5-jdk21-noble",
 					"arm64v8/groovy:5.1-jdk21-noble",
 					"arm64v8/groovy:5-jdk21-noble",
 					"arm64v8/groovy:latest",
-					"arm64v8/groovy:5.1.3-jdk",
+					"arm64v8/groovy:5.1.5-jdk",
 					"arm64v8/groovy:5.1-jdk",
 					"arm64v8/groovy:5-jdk",
-					"arm64v8/groovy:5.1.3",
+					"arm64v8/groovy:5.1.5",
 					"arm64v8/groovy:5.1",
 					"arm64v8/groovy:5",
-					"arm64v8/groovy:5.1.3-jdk-noble",
+					"arm64v8/groovy:5.1.5-jdk-noble",
 					"arm64v8/groovy:5.1-jdk-noble",
 					"arm64v8/groovy:5-jdk-noble",
-					"arm64v8/groovy:5.1.3-noble",
+					"arm64v8/groovy:5.1.5-noble",
 					"arm64v8/groovy:5.1-noble",
 					"arm64v8/groovy:5-noble"
 				],
@@ -135991,44 +136906,44 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:5.1.3-jdk21",
+					"groovy:5.1.5-jdk21",
 					"groovy:5.1-jdk21",
 					"groovy:5-jdk21",
-					"groovy:5.1.3-jdk21-noble",
+					"groovy:5.1.5-jdk21-noble",
 					"groovy:5.1-jdk21-noble",
 					"groovy:5-jdk21-noble",
 					"groovy:latest",
-					"groovy:5.1.3-jdk",
+					"groovy:5.1.5-jdk",
 					"groovy:5.1-jdk",
 					"groovy:5-jdk",
-					"groovy:5.1.3",
+					"groovy:5.1.5",
 					"groovy:5.1",
 					"groovy:5",
-					"groovy:5.1.3-jdk-noble",
+					"groovy:5.1.5-jdk-noble",
 					"groovy:5.1-jdk-noble",
 					"groovy:5-jdk-noble",
-					"groovy:5.1.3-noble",
+					"groovy:5.1.5-noble",
 					"groovy:5.1-noble",
 					"groovy:5-noble"
 				],
 				"archTags": [
-					"ppc64le/groovy:5.1.3-jdk21",
+					"ppc64le/groovy:5.1.5-jdk21",
 					"ppc64le/groovy:5.1-jdk21",
 					"ppc64le/groovy:5-jdk21",
-					"ppc64le/groovy:5.1.3-jdk21-noble",
+					"ppc64le/groovy:5.1.5-jdk21-noble",
 					"ppc64le/groovy:5.1-jdk21-noble",
 					"ppc64le/groovy:5-jdk21-noble",
 					"ppc64le/groovy:latest",
-					"ppc64le/groovy:5.1.3-jdk",
+					"ppc64le/groovy:5.1.5-jdk",
 					"ppc64le/groovy:5.1-jdk",
 					"ppc64le/groovy:5-jdk",
-					"ppc64le/groovy:5.1.3",
+					"ppc64le/groovy:5.1.5",
 					"ppc64le/groovy:5.1",
 					"ppc64le/groovy:5",
-					"ppc64le/groovy:5.1.3-jdk-noble",
+					"ppc64le/groovy:5.1.5-jdk-noble",
 					"ppc64le/groovy:5.1-jdk-noble",
 					"ppc64le/groovy:5-jdk-noble",
-					"ppc64le/groovy:5.1.3-noble",
+					"ppc64le/groovy:5.1.5-noble",
 					"ppc64le/groovy:5.1-noble",
 					"ppc64le/groovy:5-noble"
 				],
@@ -136050,44 +136965,44 @@
 			},
 			"riscv64": {
 				"tags": [
-					"groovy:5.1.3-jdk21",
+					"groovy:5.1.5-jdk21",
 					"groovy:5.1-jdk21",
 					"groovy:5-jdk21",
-					"groovy:5.1.3-jdk21-noble",
+					"groovy:5.1.5-jdk21-noble",
 					"groovy:5.1-jdk21-noble",
 					"groovy:5-jdk21-noble",
 					"groovy:latest",
-					"groovy:5.1.3-jdk",
+					"groovy:5.1.5-jdk",
 					"groovy:5.1-jdk",
 					"groovy:5-jdk",
-					"groovy:5.1.3",
+					"groovy:5.1.5",
 					"groovy:5.1",
 					"groovy:5",
-					"groovy:5.1.3-jdk-noble",
+					"groovy:5.1.5-jdk-noble",
 					"groovy:5.1-jdk-noble",
 					"groovy:5-jdk-noble",
-					"groovy:5.1.3-noble",
+					"groovy:5.1.5-noble",
 					"groovy:5.1-noble",
 					"groovy:5-noble"
 				],
 				"archTags": [
-					"riscv64/groovy:5.1.3-jdk21",
+					"riscv64/groovy:5.1.5-jdk21",
 					"riscv64/groovy:5.1-jdk21",
 					"riscv64/groovy:5-jdk21",
-					"riscv64/groovy:5.1.3-jdk21-noble",
+					"riscv64/groovy:5.1.5-jdk21-noble",
 					"riscv64/groovy:5.1-jdk21-noble",
 					"riscv64/groovy:5-jdk21-noble",
 					"riscv64/groovy:latest",
-					"riscv64/groovy:5.1.3-jdk",
+					"riscv64/groovy:5.1.5-jdk",
 					"riscv64/groovy:5.1-jdk",
 					"riscv64/groovy:5-jdk",
-					"riscv64/groovy:5.1.3",
+					"riscv64/groovy:5.1.5",
 					"riscv64/groovy:5.1",
 					"riscv64/groovy:5",
-					"riscv64/groovy:5.1.3-jdk-noble",
+					"riscv64/groovy:5.1.5-jdk-noble",
 					"riscv64/groovy:5.1-jdk-noble",
 					"riscv64/groovy:5-jdk-noble",
-					"riscv64/groovy:5.1.3-noble",
+					"riscv64/groovy:5.1.5-noble",
 					"riscv64/groovy:5.1-noble",
 					"riscv64/groovy:5-noble"
 				],
@@ -136109,44 +137024,44 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:5.1.3-jdk21",
+					"groovy:5.1.5-jdk21",
 					"groovy:5.1-jdk21",
 					"groovy:5-jdk21",
-					"groovy:5.1.3-jdk21-noble",
+					"groovy:5.1.5-jdk21-noble",
 					"groovy:5.1-jdk21-noble",
 					"groovy:5-jdk21-noble",
 					"groovy:latest",
-					"groovy:5.1.3-jdk",
+					"groovy:5.1.5-jdk",
 					"groovy:5.1-jdk",
 					"groovy:5-jdk",
-					"groovy:5.1.3",
+					"groovy:5.1.5",
 					"groovy:5.1",
 					"groovy:5",
-					"groovy:5.1.3-jdk-noble",
+					"groovy:5.1.5-jdk-noble",
 					"groovy:5.1-jdk-noble",
 					"groovy:5-jdk-noble",
-					"groovy:5.1.3-noble",
+					"groovy:5.1.5-noble",
 					"groovy:5.1-noble",
 					"groovy:5-noble"
 				],
 				"archTags": [
-					"s390x/groovy:5.1.3-jdk21",
+					"s390x/groovy:5.1.5-jdk21",
 					"s390x/groovy:5.1-jdk21",
 					"s390x/groovy:5-jdk21",
-					"s390x/groovy:5.1.3-jdk21-noble",
+					"s390x/groovy:5.1.5-jdk21-noble",
 					"s390x/groovy:5.1-jdk21-noble",
 					"s390x/groovy:5-jdk21-noble",
 					"s390x/groovy:latest",
-					"s390x/groovy:5.1.3-jdk",
+					"s390x/groovy:5.1.5-jdk",
 					"s390x/groovy:5.1-jdk",
 					"s390x/groovy:5-jdk",
-					"s390x/groovy:5.1.3",
+					"s390x/groovy:5.1.5",
 					"s390x/groovy:5.1",
 					"s390x/groovy:5",
-					"s390x/groovy:5.1.3-jdk-noble",
+					"s390x/groovy:5.1.5-jdk-noble",
 					"s390x/groovy:5.1-jdk-noble",
 					"s390x/groovy:5-jdk-noble",
-					"s390x/groovy:5.1.3-noble",
+					"s390x/groovy:5.1.5-noble",
 					"s390x/groovy:5.1-noble",
 					"s390x/groovy:5-noble"
 				],
@@ -136168,41 +137083,41 @@
 			}
 		}
 	},
-	"e54b54b69d05f7faddcf1056aecd77ec09a874412027f2f824290c3ceafaf6d9": {
-		"sourceId": "e54b54b69d05f7faddcf1056aecd77ec09a874412027f2f824290c3ceafaf6d9",
-		"reproducibleGitChecksum": "60d274fc912029ba784136bd19ba7845aaba8c39414c580888c09721d3710fd9",
+	"df61056cafdd65bf09f95b20d98707eda396fe8998e322d44a2a6483295f3ee6": {
+		"sourceId": "df61056cafdd65bf09f95b20d98707eda396fe8998e322d44a2a6483295f3ee6",
+		"reproducibleGitChecksum": "f529bb349f7c03d368e52ea360b8fe396ce38e13ffc4dbf7a4f664681c3c0178",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-5/jdk21-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:5.1.3-jdk21-alpine",
+					"groovy:5.1.5-jdk21-alpine",
 					"groovy:5.1-jdk21-alpine",
 					"groovy:5-jdk21-alpine",
-					"groovy:5.1.3-jdk-alpine",
+					"groovy:5.1.5-jdk-alpine",
 					"groovy:5.1-jdk-alpine",
 					"groovy:5-jdk-alpine",
-					"groovy:5.1.3-alpine",
+					"groovy:5.1.5-alpine",
 					"groovy:5.1-alpine",
 					"groovy:5-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:5.1.3-jdk21-alpine",
+					"amd64/groovy:5.1.5-jdk21-alpine",
 					"amd64/groovy:5.1-jdk21-alpine",
 					"amd64/groovy:5-jdk21-alpine",
-					"amd64/groovy:5.1.3-jdk-alpine",
+					"amd64/groovy:5.1.5-jdk-alpine",
 					"amd64/groovy:5.1-jdk-alpine",
 					"amd64/groovy:5-jdk-alpine",
-					"amd64/groovy:5.1.3-alpine",
+					"amd64/groovy:5.1.5-alpine",
 					"amd64/groovy:5.1-alpine",
 					"amd64/groovy:5-alpine"
 				],
@@ -136224,24 +137139,24 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:5.1.3-jdk21-alpine",
+					"groovy:5.1.5-jdk21-alpine",
 					"groovy:5.1-jdk21-alpine",
 					"groovy:5-jdk21-alpine",
-					"groovy:5.1.3-jdk-alpine",
+					"groovy:5.1.5-jdk-alpine",
 					"groovy:5.1-jdk-alpine",
 					"groovy:5-jdk-alpine",
-					"groovy:5.1.3-alpine",
+					"groovy:5.1.5-alpine",
 					"groovy:5.1-alpine",
 					"groovy:5-alpine"
 				],
 				"archTags": [
-					"arm64v8/groovy:5.1.3-jdk21-alpine",
+					"arm64v8/groovy:5.1.5-jdk21-alpine",
 					"arm64v8/groovy:5.1-jdk21-alpine",
 					"arm64v8/groovy:5-jdk21-alpine",
-					"arm64v8/groovy:5.1.3-jdk-alpine",
+					"arm64v8/groovy:5.1.5-jdk-alpine",
 					"arm64v8/groovy:5.1-jdk-alpine",
 					"arm64v8/groovy:5-jdk-alpine",
-					"arm64v8/groovy:5.1.3-alpine",
+					"arm64v8/groovy:5.1.5-alpine",
 					"arm64v8/groovy:5.1-alpine",
 					"arm64v8/groovy:5-alpine"
 				],
@@ -136264,35 +137179,35 @@
 			}
 		}
 	},
-	"ec4b47943969b358258a8c8d2bdd163d4bcccd7125aac61a56004f3399160223": {
-		"sourceId": "ec4b47943969b358258a8c8d2bdd163d4bcccd7125aac61a56004f3399160223",
-		"reproducibleGitChecksum": "69b3e199c79d7f1485c8fe29be979c09c81167b2026da0d82ec5c60c73e9c1a8",
+	"44954cb45c1381e96c4280bb434a903c419f7e7df99966b328427e51eee6d52c": {
+		"sourceId": "44954cb45c1381e96c4280bb434a903c419f7e7df99966b328427e51eee6d52c",
+		"reproducibleGitChecksum": "41ffbccaba248f12c6b4fb2d768e1447dc9c0039edeb59f2c04c491e2ccc2088",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-5/jdk17",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:5.1.3-jdk17",
+					"groovy:5.1.5-jdk17",
 					"groovy:5.1-jdk17",
 					"groovy:5-jdk17",
-					"groovy:5.1.3-jdk17-noble",
+					"groovy:5.1.5-jdk17-noble",
 					"groovy:5.1-jdk17-noble",
 					"groovy:5-jdk17-noble"
 				],
 				"archTags": [
-					"amd64/groovy:5.1.3-jdk17",
+					"amd64/groovy:5.1.5-jdk17",
 					"amd64/groovy:5.1-jdk17",
 					"amd64/groovy:5-jdk17",
-					"amd64/groovy:5.1.3-jdk17-noble",
+					"amd64/groovy:5.1.5-jdk17-noble",
 					"amd64/groovy:5.1-jdk17-noble",
 					"amd64/groovy:5-jdk17-noble"
 				],
@@ -136314,18 +137229,18 @@
 			},
 			"arm32v7": {
 				"tags": [
-					"groovy:5.1.3-jdk17",
+					"groovy:5.1.5-jdk17",
 					"groovy:5.1-jdk17",
 					"groovy:5-jdk17",
-					"groovy:5.1.3-jdk17-noble",
+					"groovy:5.1.5-jdk17-noble",
 					"groovy:5.1-jdk17-noble",
 					"groovy:5-jdk17-noble"
 				],
 				"archTags": [
-					"arm32v7/groovy:5.1.3-jdk17",
+					"arm32v7/groovy:5.1.5-jdk17",
 					"arm32v7/groovy:5.1-jdk17",
 					"arm32v7/groovy:5-jdk17",
-					"arm32v7/groovy:5.1.3-jdk17-noble",
+					"arm32v7/groovy:5.1.5-jdk17-noble",
 					"arm32v7/groovy:5.1-jdk17-noble",
 					"arm32v7/groovy:5-jdk17-noble"
 				],
@@ -136348,18 +137263,18 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:5.1.3-jdk17",
+					"groovy:5.1.5-jdk17",
 					"groovy:5.1-jdk17",
 					"groovy:5-jdk17",
-					"groovy:5.1.3-jdk17-noble",
+					"groovy:5.1.5-jdk17-noble",
 					"groovy:5.1-jdk17-noble",
 					"groovy:5-jdk17-noble"
 				],
 				"archTags": [
-					"arm64v8/groovy:5.1.3-jdk17",
+					"arm64v8/groovy:5.1.5-jdk17",
 					"arm64v8/groovy:5.1-jdk17",
 					"arm64v8/groovy:5-jdk17",
-					"arm64v8/groovy:5.1.3-jdk17-noble",
+					"arm64v8/groovy:5.1.5-jdk17-noble",
 					"arm64v8/groovy:5.1-jdk17-noble",
 					"arm64v8/groovy:5-jdk17-noble"
 				],
@@ -136382,18 +137297,18 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:5.1.3-jdk17",
+					"groovy:5.1.5-jdk17",
 					"groovy:5.1-jdk17",
 					"groovy:5-jdk17",
-					"groovy:5.1.3-jdk17-noble",
+					"groovy:5.1.5-jdk17-noble",
 					"groovy:5.1-jdk17-noble",
 					"groovy:5-jdk17-noble"
 				],
 				"archTags": [
-					"ppc64le/groovy:5.1.3-jdk17",
+					"ppc64le/groovy:5.1.5-jdk17",
 					"ppc64le/groovy:5.1-jdk17",
 					"ppc64le/groovy:5-jdk17",
-					"ppc64le/groovy:5.1.3-jdk17-noble",
+					"ppc64le/groovy:5.1.5-jdk17-noble",
 					"ppc64le/groovy:5.1-jdk17-noble",
 					"ppc64le/groovy:5-jdk17-noble"
 				],
@@ -136415,18 +137330,18 @@
 			},
 			"riscv64": {
 				"tags": [
-					"groovy:5.1.3-jdk17",
+					"groovy:5.1.5-jdk17",
 					"groovy:5.1-jdk17",
 					"groovy:5-jdk17",
-					"groovy:5.1.3-jdk17-noble",
+					"groovy:5.1.5-jdk17-noble",
 					"groovy:5.1-jdk17-noble",
 					"groovy:5-jdk17-noble"
 				],
 				"archTags": [
-					"riscv64/groovy:5.1.3-jdk17",
+					"riscv64/groovy:5.1.5-jdk17",
 					"riscv64/groovy:5.1-jdk17",
 					"riscv64/groovy:5-jdk17",
-					"riscv64/groovy:5.1.3-jdk17-noble",
+					"riscv64/groovy:5.1.5-jdk17-noble",
 					"riscv64/groovy:5.1-jdk17-noble",
 					"riscv64/groovy:5-jdk17-noble"
 				],
@@ -136448,18 +137363,18 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:5.1.3-jdk17",
+					"groovy:5.1.5-jdk17",
 					"groovy:5.1-jdk17",
 					"groovy:5-jdk17",
-					"groovy:5.1.3-jdk17-noble",
+					"groovy:5.1.5-jdk17-noble",
 					"groovy:5.1-jdk17-noble",
 					"groovy:5-jdk17-noble"
 				],
 				"archTags": [
-					"s390x/groovy:5.1.3-jdk17",
+					"s390x/groovy:5.1.5-jdk17",
 					"s390x/groovy:5.1-jdk17",
 					"s390x/groovy:5-jdk17",
-					"s390x/groovy:5.1.3-jdk17-noble",
+					"s390x/groovy:5.1.5-jdk17-noble",
 					"s390x/groovy:5.1-jdk17-noble",
 					"s390x/groovy:5-jdk17-noble"
 				],
@@ -136481,29 +137396,29 @@
 			}
 		}
 	},
-	"7c648a437a61aeabd0027b6d3bc609fe7eafe67b191c1e18cbbdc44627900133": {
-		"sourceId": "7c648a437a61aeabd0027b6d3bc609fe7eafe67b191c1e18cbbdc44627900133",
-		"reproducibleGitChecksum": "ae818af08e37f7c6c450c36bf57ffc51642f87ebe42d372acb397c1f945a9918",
+	"746f435dbe1cee4be510660f61a6ceaffa0f56a7eeace91e8da0a453d178af10": {
+		"sourceId": "746f435dbe1cee4be510660f61a6ceaffa0f56a7eeace91e8da0a453d178af10",
+		"reproducibleGitChecksum": "e9ea9811d4538c43cd8a115adaf15ad88564be9141525502f42725a7b22f1dff",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-5/jdk17-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:5.1.3-jdk17-alpine",
+					"groovy:5.1.5-jdk17-alpine",
 					"groovy:5.1-jdk17-alpine",
 					"groovy:5-jdk17-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:5.1.3-jdk17-alpine",
+					"amd64/groovy:5.1.5-jdk17-alpine",
 					"amd64/groovy:5.1-jdk17-alpine",
 					"amd64/groovy:5-jdk17-alpine"
 				],
@@ -136525,54 +137440,54 @@
 			}
 		}
 	},
-	"0793c871aafde355c4b51f44e836d7d663f0a9223009b8ecf71ab630e11985de": {
-		"sourceId": "0793c871aafde355c4b51f44e836d7d663f0a9223009b8ecf71ab630e11985de",
-		"reproducibleGitChecksum": "7cdf99e6a05f316d25c47cee21ffe1711e8cf5f0c3576579b73c8ceaa00bdd4a",
+	"8c30aec3e6107a726695dd8a95dd462c364ea2407262d547a06faf7ed6dafd15": {
+		"sourceId": "8c30aec3e6107a726695dd8a95dd462c364ea2407262d547a06faf7ed6dafd15",
+		"reproducibleGitChecksum": "254ab32fb8ff30560c734fcfb158e6cb2951c9ee5f46e37b8f1d8673aadd6c1a",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-5/jdk11",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:5.1.3-jdk11",
+					"groovy:5.1.5-jdk11",
 					"groovy:5.1-jdk11",
 					"groovy:5-jdk11",
 					"groovy:jdk11",
-					"groovy:5.1.3-jdk11-jammy",
+					"groovy:5.1.5-jdk11-jammy",
 					"groovy:5.1-jdk11-jammy",
 					"groovy:5-jdk11-jammy",
 					"groovy:jdk11-jammy",
-					"groovy:5.1.3-jdk-jammy",
+					"groovy:5.1.5-jdk-jammy",
 					"groovy:5.1-jdk-jammy",
 					"groovy:5-jdk-jammy",
 					"groovy:jdk-jammy",
-					"groovy:5.1.3-jammy",
+					"groovy:5.1.5-jammy",
 					"groovy:5.1-jammy",
 					"groovy:5-jammy",
 					"groovy:jammy"
 				],
 				"archTags": [
-					"amd64/groovy:5.1.3-jdk11",
+					"amd64/groovy:5.1.5-jdk11",
 					"amd64/groovy:5.1-jdk11",
 					"amd64/groovy:5-jdk11",
 					"amd64/groovy:jdk11",
-					"amd64/groovy:5.1.3-jdk11-jammy",
+					"amd64/groovy:5.1.5-jdk11-jammy",
 					"amd64/groovy:5.1-jdk11-jammy",
 					"amd64/groovy:5-jdk11-jammy",
 					"amd64/groovy:jdk11-jammy",
-					"amd64/groovy:5.1.3-jdk-jammy",
+					"amd64/groovy:5.1.5-jdk-jammy",
 					"amd64/groovy:5.1-jdk-jammy",
 					"amd64/groovy:5-jdk-jammy",
 					"amd64/groovy:jdk-jammy",
-					"amd64/groovy:5.1.3-jammy",
+					"amd64/groovy:5.1.5-jammy",
 					"amd64/groovy:5.1-jammy",
 					"amd64/groovy:5-jammy",
 					"amd64/groovy:jammy"
@@ -136595,37 +137510,37 @@
 			},
 			"arm32v7": {
 				"tags": [
-					"groovy:5.1.3-jdk11",
+					"groovy:5.1.5-jdk11",
 					"groovy:5.1-jdk11",
 					"groovy:5-jdk11",
 					"groovy:jdk11",
-					"groovy:5.1.3-jdk11-jammy",
+					"groovy:5.1.5-jdk11-jammy",
 					"groovy:5.1-jdk11-jammy",
 					"groovy:5-jdk11-jammy",
 					"groovy:jdk11-jammy",
-					"groovy:5.1.3-jdk-jammy",
+					"groovy:5.1.5-jdk-jammy",
 					"groovy:5.1-jdk-jammy",
 					"groovy:5-jdk-jammy",
 					"groovy:jdk-jammy",
-					"groovy:5.1.3-jammy",
+					"groovy:5.1.5-jammy",
 					"groovy:5.1-jammy",
 					"groovy:5-jammy",
 					"groovy:jammy"
 				],
 				"archTags": [
-					"arm32v7/groovy:5.1.3-jdk11",
+					"arm32v7/groovy:5.1.5-jdk11",
 					"arm32v7/groovy:5.1-jdk11",
 					"arm32v7/groovy:5-jdk11",
 					"arm32v7/groovy:jdk11",
-					"arm32v7/groovy:5.1.3-jdk11-jammy",
+					"arm32v7/groovy:5.1.5-jdk11-jammy",
 					"arm32v7/groovy:5.1-jdk11-jammy",
 					"arm32v7/groovy:5-jdk11-jammy",
 					"arm32v7/groovy:jdk11-jammy",
-					"arm32v7/groovy:5.1.3-jdk-jammy",
+					"arm32v7/groovy:5.1.5-jdk-jammy",
 					"arm32v7/groovy:5.1-jdk-jammy",
 					"arm32v7/groovy:5-jdk-jammy",
 					"arm32v7/groovy:jdk-jammy",
-					"arm32v7/groovy:5.1.3-jammy",
+					"arm32v7/groovy:5.1.5-jammy",
 					"arm32v7/groovy:5.1-jammy",
 					"arm32v7/groovy:5-jammy",
 					"arm32v7/groovy:jammy"
@@ -136649,37 +137564,37 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:5.1.3-jdk11",
+					"groovy:5.1.5-jdk11",
 					"groovy:5.1-jdk11",
 					"groovy:5-jdk11",
 					"groovy:jdk11",
-					"groovy:5.1.3-jdk11-jammy",
+					"groovy:5.1.5-jdk11-jammy",
 					"groovy:5.1-jdk11-jammy",
 					"groovy:5-jdk11-jammy",
 					"groovy:jdk11-jammy",
-					"groovy:5.1.3-jdk-jammy",
+					"groovy:5.1.5-jdk-jammy",
 					"groovy:5.1-jdk-jammy",
 					"groovy:5-jdk-jammy",
 					"groovy:jdk-jammy",
-					"groovy:5.1.3-jammy",
+					"groovy:5.1.5-jammy",
 					"groovy:5.1-jammy",
 					"groovy:5-jammy",
 					"groovy:jammy"
 				],
 				"archTags": [
-					"arm64v8/groovy:5.1.3-jdk11",
+					"arm64v8/groovy:5.1.5-jdk11",
 					"arm64v8/groovy:5.1-jdk11",
 					"arm64v8/groovy:5-jdk11",
 					"arm64v8/groovy:jdk11",
-					"arm64v8/groovy:5.1.3-jdk11-jammy",
+					"arm64v8/groovy:5.1.5-jdk11-jammy",
 					"arm64v8/groovy:5.1-jdk11-jammy",
 					"arm64v8/groovy:5-jdk11-jammy",
 					"arm64v8/groovy:jdk11-jammy",
-					"arm64v8/groovy:5.1.3-jdk-jammy",
+					"arm64v8/groovy:5.1.5-jdk-jammy",
 					"arm64v8/groovy:5.1-jdk-jammy",
 					"arm64v8/groovy:5-jdk-jammy",
 					"arm64v8/groovy:jdk-jammy",
-					"arm64v8/groovy:5.1.3-jammy",
+					"arm64v8/groovy:5.1.5-jammy",
 					"arm64v8/groovy:5.1-jammy",
 					"arm64v8/groovy:5-jammy",
 					"arm64v8/groovy:jammy"
@@ -136703,37 +137618,37 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:5.1.3-jdk11",
+					"groovy:5.1.5-jdk11",
 					"groovy:5.1-jdk11",
 					"groovy:5-jdk11",
 					"groovy:jdk11",
-					"groovy:5.1.3-jdk11-jammy",
+					"groovy:5.1.5-jdk11-jammy",
 					"groovy:5.1-jdk11-jammy",
 					"groovy:5-jdk11-jammy",
 					"groovy:jdk11-jammy",
-					"groovy:5.1.3-jdk-jammy",
+					"groovy:5.1.5-jdk-jammy",
 					"groovy:5.1-jdk-jammy",
 					"groovy:5-jdk-jammy",
 					"groovy:jdk-jammy",
-					"groovy:5.1.3-jammy",
+					"groovy:5.1.5-jammy",
 					"groovy:5.1-jammy",
 					"groovy:5-jammy",
 					"groovy:jammy"
 				],
 				"archTags": [
-					"ppc64le/groovy:5.1.3-jdk11",
+					"ppc64le/groovy:5.1.5-jdk11",
 					"ppc64le/groovy:5.1-jdk11",
 					"ppc64le/groovy:5-jdk11",
 					"ppc64le/groovy:jdk11",
-					"ppc64le/groovy:5.1.3-jdk11-jammy",
+					"ppc64le/groovy:5.1.5-jdk11-jammy",
 					"ppc64le/groovy:5.1-jdk11-jammy",
 					"ppc64le/groovy:5-jdk11-jammy",
 					"ppc64le/groovy:jdk11-jammy",
-					"ppc64le/groovy:5.1.3-jdk-jammy",
+					"ppc64le/groovy:5.1.5-jdk-jammy",
 					"ppc64le/groovy:5.1-jdk-jammy",
 					"ppc64le/groovy:5-jdk-jammy",
 					"ppc64le/groovy:jdk-jammy",
-					"ppc64le/groovy:5.1.3-jammy",
+					"ppc64le/groovy:5.1.5-jammy",
 					"ppc64le/groovy:5.1-jammy",
 					"ppc64le/groovy:5-jammy",
 					"ppc64le/groovy:jammy"
@@ -136756,37 +137671,37 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:5.1.3-jdk11",
+					"groovy:5.1.5-jdk11",
 					"groovy:5.1-jdk11",
 					"groovy:5-jdk11",
 					"groovy:jdk11",
-					"groovy:5.1.3-jdk11-jammy",
+					"groovy:5.1.5-jdk11-jammy",
 					"groovy:5.1-jdk11-jammy",
 					"groovy:5-jdk11-jammy",
 					"groovy:jdk11-jammy",
-					"groovy:5.1.3-jdk-jammy",
+					"groovy:5.1.5-jdk-jammy",
 					"groovy:5.1-jdk-jammy",
 					"groovy:5-jdk-jammy",
 					"groovy:jdk-jammy",
-					"groovy:5.1.3-jammy",
+					"groovy:5.1.5-jammy",
 					"groovy:5.1-jammy",
 					"groovy:5-jammy",
 					"groovy:jammy"
 				],
 				"archTags": [
-					"s390x/groovy:5.1.3-jdk11",
+					"s390x/groovy:5.1.5-jdk11",
 					"s390x/groovy:5.1-jdk11",
 					"s390x/groovy:5-jdk11",
 					"s390x/groovy:jdk11",
-					"s390x/groovy:5.1.3-jdk11-jammy",
+					"s390x/groovy:5.1.5-jdk11-jammy",
 					"s390x/groovy:5.1-jdk11-jammy",
 					"s390x/groovy:5-jdk11-jammy",
 					"s390x/groovy:jdk11-jammy",
-					"s390x/groovy:5.1.3-jdk-jammy",
+					"s390x/groovy:5.1.5-jdk-jammy",
 					"s390x/groovy:5.1-jdk-jammy",
 					"s390x/groovy:5-jdk-jammy",
 					"s390x/groovy:jdk-jammy",
-					"s390x/groovy:5.1.3-jammy",
+					"s390x/groovy:5.1.5-jammy",
 					"s390x/groovy:5.1-jammy",
 					"s390x/groovy:5-jammy",
 					"s390x/groovy:jammy"
@@ -136809,30 +137724,30 @@
 			}
 		}
 	},
-	"077be7ad05621b84eab52e4cde6ac4414c9d47f7149272e433216e822309aeb1": {
-		"sourceId": "077be7ad05621b84eab52e4cde6ac4414c9d47f7149272e433216e822309aeb1",
-		"reproducibleGitChecksum": "789c8aef68a217e8644a0ce194e7a257bcc8f78b8a5b2ac1f4ecc4fcf182a525",
+	"2553a06c5e48a52928132142b743269ce36eed9d56b13a3e3e5fe98ec7f0a18c": {
+		"sourceId": "2553a06c5e48a52928132142b743269ce36eed9d56b13a3e3e5fe98ec7f0a18c",
+		"reproducibleGitChecksum": "fd5c4ed3b33004e29da2cb99fb62ed96979db62355c745579d2dc156f3d936b0",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-5/jdk11-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:5.1.3-jdk11-alpine",
+					"groovy:5.1.5-jdk11-alpine",
 					"groovy:5.1-jdk11-alpine",
 					"groovy:5-jdk11-alpine",
 					"groovy:jdk11-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:5.1.3-jdk11-alpine",
+					"amd64/groovy:5.1.5-jdk11-alpine",
 					"amd64/groovy:5.1-jdk11-alpine",
 					"amd64/groovy:5-jdk11-alpine",
 					"amd64/groovy:jdk11-alpine"
@@ -136855,35 +137770,35 @@
 			}
 		}
 	},
-	"f0d5b9e48ebac762a7aa8acdfc3d51ae83e62a8fa464aa6404a595fb57045e60": {
-		"sourceId": "f0d5b9e48ebac762a7aa8acdfc3d51ae83e62a8fa464aa6404a595fb57045e60",
-		"reproducibleGitChecksum": "6f08583e2fe73cb1f335ee6bfaef0f34e185c40bb1db3b9ed64e1199d357d4f7",
+	"093f8f17ca9118fab26ca7e8e184136fbe9cfc6d476e81669775ea0f41d04904": {
+		"sourceId": "093f8f17ca9118fab26ca7e8e184136fbe9cfc6d476e81669775ea0f41d04904",
+		"reproducibleGitChecksum": "b4bac287dedc5a177de6da87cea56eeb182c4652c9ea63f4269242196e9ca9f3",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-5/jdk25",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:5.1.3-jdk25",
+					"groovy:5.1.5-jdk25",
 					"groovy:5.1-jdk25",
 					"groovy:5-jdk25",
-					"groovy:5.1.3-jdk25-noble",
+					"groovy:5.1.5-jdk25-noble",
 					"groovy:5.1-jdk25-noble",
 					"groovy:5-jdk25-noble"
 				],
 				"archTags": [
-					"amd64/groovy:5.1.3-jdk25",
+					"amd64/groovy:5.1.5-jdk25",
 					"amd64/groovy:5.1-jdk25",
 					"amd64/groovy:5-jdk25",
-					"amd64/groovy:5.1.3-jdk25-noble",
+					"amd64/groovy:5.1.5-jdk25-noble",
 					"amd64/groovy:5.1-jdk25-noble",
 					"amd64/groovy:5-jdk25-noble"
 				],
@@ -136905,18 +137820,18 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:5.1.3-jdk25",
+					"groovy:5.1.5-jdk25",
 					"groovy:5.1-jdk25",
 					"groovy:5-jdk25",
-					"groovy:5.1.3-jdk25-noble",
+					"groovy:5.1.5-jdk25-noble",
 					"groovy:5.1-jdk25-noble",
 					"groovy:5-jdk25-noble"
 				],
 				"archTags": [
-					"arm64v8/groovy:5.1.3-jdk25",
+					"arm64v8/groovy:5.1.5-jdk25",
 					"arm64v8/groovy:5.1-jdk25",
 					"arm64v8/groovy:5-jdk25",
-					"arm64v8/groovy:5.1.3-jdk25-noble",
+					"arm64v8/groovy:5.1.5-jdk25-noble",
 					"arm64v8/groovy:5.1-jdk25-noble",
 					"arm64v8/groovy:5-jdk25-noble"
 				],
@@ -136939,18 +137854,18 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:5.1.3-jdk25",
+					"groovy:5.1.5-jdk25",
 					"groovy:5.1-jdk25",
 					"groovy:5-jdk25",
-					"groovy:5.1.3-jdk25-noble",
+					"groovy:5.1.5-jdk25-noble",
 					"groovy:5.1-jdk25-noble",
 					"groovy:5-jdk25-noble"
 				],
 				"archTags": [
-					"ppc64le/groovy:5.1.3-jdk25",
+					"ppc64le/groovy:5.1.5-jdk25",
 					"ppc64le/groovy:5.1-jdk25",
 					"ppc64le/groovy:5-jdk25",
-					"ppc64le/groovy:5.1.3-jdk25-noble",
+					"ppc64le/groovy:5.1.5-jdk25-noble",
 					"ppc64le/groovy:5.1-jdk25-noble",
 					"ppc64le/groovy:5-jdk25-noble"
 				],
@@ -136972,18 +137887,18 @@
 			},
 			"riscv64": {
 				"tags": [
-					"groovy:5.1.3-jdk25",
+					"groovy:5.1.5-jdk25",
 					"groovy:5.1-jdk25",
 					"groovy:5-jdk25",
-					"groovy:5.1.3-jdk25-noble",
+					"groovy:5.1.5-jdk25-noble",
 					"groovy:5.1-jdk25-noble",
 					"groovy:5-jdk25-noble"
 				],
 				"archTags": [
-					"riscv64/groovy:5.1.3-jdk25",
+					"riscv64/groovy:5.1.5-jdk25",
 					"riscv64/groovy:5.1-jdk25",
 					"riscv64/groovy:5-jdk25",
-					"riscv64/groovy:5.1.3-jdk25-noble",
+					"riscv64/groovy:5.1.5-jdk25-noble",
 					"riscv64/groovy:5.1-jdk25-noble",
 					"riscv64/groovy:5-jdk25-noble"
 				],
@@ -137005,18 +137920,18 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:5.1.3-jdk25",
+					"groovy:5.1.5-jdk25",
 					"groovy:5.1-jdk25",
 					"groovy:5-jdk25",
-					"groovy:5.1.3-jdk25-noble",
+					"groovy:5.1.5-jdk25-noble",
 					"groovy:5.1-jdk25-noble",
 					"groovy:5-jdk25-noble"
 				],
 				"archTags": [
-					"s390x/groovy:5.1.3-jdk25",
+					"s390x/groovy:5.1.5-jdk25",
 					"s390x/groovy:5.1-jdk25",
 					"s390x/groovy:5-jdk25",
-					"s390x/groovy:5.1.3-jdk25-noble",
+					"s390x/groovy:5.1.5-jdk25-noble",
 					"s390x/groovy:5.1-jdk25-noble",
 					"s390x/groovy:5-jdk25-noble"
 				],
@@ -137038,29 +137953,29 @@
 			}
 		}
 	},
-	"26ee1174a18b6c68f2552e185953ad56b2d61b36ab20703fef353c81d94a3a6e": {
-		"sourceId": "26ee1174a18b6c68f2552e185953ad56b2d61b36ab20703fef353c81d94a3a6e",
-		"reproducibleGitChecksum": "8a00afd66e059db03f0dc92863b00bc42f66bd821eda5f19ac7216665b0bd079",
+	"6fa2c4006aaf9804f7e395b7fad4f6d8ea23eb075c146c874676cde3ed93be61": {
+		"sourceId": "6fa2c4006aaf9804f7e395b7fad4f6d8ea23eb075c146c874676cde3ed93be61",
+		"reproducibleGitChecksum": "b2812b133431ea40269ecd2df6efc04538088a5feb22544dff3b5dea380444d5",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-5/jdk25-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:5.1.3-jdk25-alpine",
+					"groovy:5.1.5-jdk25-alpine",
 					"groovy:5.1-jdk25-alpine",
 					"groovy:5-jdk25-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:5.1.3-jdk25-alpine",
+					"amd64/groovy:5.1.5-jdk25-alpine",
 					"amd64/groovy:5.1-jdk25-alpine",
 					"amd64/groovy:5-jdk25-alpine"
 				],
@@ -137082,12 +137997,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:5.1.3-jdk25-alpine",
+					"groovy:5.1.5-jdk25-alpine",
 					"groovy:5.1-jdk25-alpine",
 					"groovy:5-jdk25-alpine"
 				],
 				"archTags": [
-					"arm64v8/groovy:5.1.3-jdk25-alpine",
+					"arm64v8/groovy:5.1.5-jdk25-alpine",
 					"arm64v8/groovy:5.1-jdk25-alpine",
 					"arm64v8/groovy:5-jdk25-alpine"
 				],
@@ -137110,59 +138025,59 @@
 			}
 		}
 	},
-	"157b6671d5e71aefa51a1552aa20ff766f601531a4c96662b6690a95fd5ac920": {
-		"sourceId": "157b6671d5e71aefa51a1552aa20ff766f601531a4c96662b6690a95fd5ac920",
-		"reproducibleGitChecksum": "9bb9e41a929afb67f6a9763a32babe3673ece99abf5ca125acef4870e803376a",
+	"7262a7fc9d16eb223de803ed845db7fcb48b695fc29955d80b9ff923733346a3": {
+		"sourceId": "7262a7fc9d16eb223de803ed845db7fcb48b695fc29955d80b9ff923733346a3",
+		"reproducibleGitChecksum": "86a155c536d0dc46afc518fde49db6b946a4c8c2c174e84484c4e32a94f57db5",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk21",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk21",
+					"groovy:4.0.34-jdk21",
 					"groovy:4.0-jdk21",
 					"groovy:4-jdk21",
-					"groovy:4.0.33-jdk21-noble",
+					"groovy:4.0.34-jdk21-noble",
 					"groovy:4.0-jdk21-noble",
 					"groovy:4-jdk21-noble",
-					"groovy:4.0.33-jdk",
+					"groovy:4.0.34-jdk",
 					"groovy:4.0-jdk",
 					"groovy:4-jdk",
-					"groovy:4.0.33",
+					"groovy:4.0.34",
 					"groovy:4.0",
 					"groovy:4",
-					"groovy:4.0.33-jdk-noble",
+					"groovy:4.0.34-jdk-noble",
 					"groovy:4.0-jdk-noble",
 					"groovy:4-jdk-noble",
-					"groovy:4.0.33-noble",
+					"groovy:4.0.34-noble",
 					"groovy:4.0-noble",
 					"groovy:4-noble"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk21",
+					"amd64/groovy:4.0.34-jdk21",
 					"amd64/groovy:4.0-jdk21",
 					"amd64/groovy:4-jdk21",
-					"amd64/groovy:4.0.33-jdk21-noble",
+					"amd64/groovy:4.0.34-jdk21-noble",
 					"amd64/groovy:4.0-jdk21-noble",
 					"amd64/groovy:4-jdk21-noble",
-					"amd64/groovy:4.0.33-jdk",
+					"amd64/groovy:4.0.34-jdk",
 					"amd64/groovy:4.0-jdk",
 					"amd64/groovy:4-jdk",
-					"amd64/groovy:4.0.33",
+					"amd64/groovy:4.0.34",
 					"amd64/groovy:4.0",
 					"amd64/groovy:4",
-					"amd64/groovy:4.0.33-jdk-noble",
+					"amd64/groovy:4.0.34-jdk-noble",
 					"amd64/groovy:4.0-jdk-noble",
 					"amd64/groovy:4-jdk-noble",
-					"amd64/groovy:4.0.33-noble",
+					"amd64/groovy:4.0.34-noble",
 					"amd64/groovy:4.0-noble",
 					"amd64/groovy:4-noble"
 				],
@@ -137184,42 +138099,42 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:4.0.33-jdk21",
+					"groovy:4.0.34-jdk21",
 					"groovy:4.0-jdk21",
 					"groovy:4-jdk21",
-					"groovy:4.0.33-jdk21-noble",
+					"groovy:4.0.34-jdk21-noble",
 					"groovy:4.0-jdk21-noble",
 					"groovy:4-jdk21-noble",
-					"groovy:4.0.33-jdk",
+					"groovy:4.0.34-jdk",
 					"groovy:4.0-jdk",
 					"groovy:4-jdk",
-					"groovy:4.0.33",
+					"groovy:4.0.34",
 					"groovy:4.0",
 					"groovy:4",
-					"groovy:4.0.33-jdk-noble",
+					"groovy:4.0.34-jdk-noble",
 					"groovy:4.0-jdk-noble",
 					"groovy:4-jdk-noble",
-					"groovy:4.0.33-noble",
+					"groovy:4.0.34-noble",
 					"groovy:4.0-noble",
 					"groovy:4-noble"
 				],
 				"archTags": [
-					"arm64v8/groovy:4.0.33-jdk21",
+					"arm64v8/groovy:4.0.34-jdk21",
 					"arm64v8/groovy:4.0-jdk21",
 					"arm64v8/groovy:4-jdk21",
-					"arm64v8/groovy:4.0.33-jdk21-noble",
+					"arm64v8/groovy:4.0.34-jdk21-noble",
 					"arm64v8/groovy:4.0-jdk21-noble",
 					"arm64v8/groovy:4-jdk21-noble",
-					"arm64v8/groovy:4.0.33-jdk",
+					"arm64v8/groovy:4.0.34-jdk",
 					"arm64v8/groovy:4.0-jdk",
 					"arm64v8/groovy:4-jdk",
-					"arm64v8/groovy:4.0.33",
+					"arm64v8/groovy:4.0.34",
 					"arm64v8/groovy:4.0",
 					"arm64v8/groovy:4",
-					"arm64v8/groovy:4.0.33-jdk-noble",
+					"arm64v8/groovy:4.0.34-jdk-noble",
 					"arm64v8/groovy:4.0-jdk-noble",
 					"arm64v8/groovy:4-jdk-noble",
-					"arm64v8/groovy:4.0.33-noble",
+					"arm64v8/groovy:4.0.34-noble",
 					"arm64v8/groovy:4.0-noble",
 					"arm64v8/groovy:4-noble"
 				],
@@ -137242,42 +138157,42 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:4.0.33-jdk21",
+					"groovy:4.0.34-jdk21",
 					"groovy:4.0-jdk21",
 					"groovy:4-jdk21",
-					"groovy:4.0.33-jdk21-noble",
+					"groovy:4.0.34-jdk21-noble",
 					"groovy:4.0-jdk21-noble",
 					"groovy:4-jdk21-noble",
-					"groovy:4.0.33-jdk",
+					"groovy:4.0.34-jdk",
 					"groovy:4.0-jdk",
 					"groovy:4-jdk",
-					"groovy:4.0.33",
+					"groovy:4.0.34",
 					"groovy:4.0",
 					"groovy:4",
-					"groovy:4.0.33-jdk-noble",
+					"groovy:4.0.34-jdk-noble",
 					"groovy:4.0-jdk-noble",
 					"groovy:4-jdk-noble",
-					"groovy:4.0.33-noble",
+					"groovy:4.0.34-noble",
 					"groovy:4.0-noble",
 					"groovy:4-noble"
 				],
 				"archTags": [
-					"ppc64le/groovy:4.0.33-jdk21",
+					"ppc64le/groovy:4.0.34-jdk21",
 					"ppc64le/groovy:4.0-jdk21",
 					"ppc64le/groovy:4-jdk21",
-					"ppc64le/groovy:4.0.33-jdk21-noble",
+					"ppc64le/groovy:4.0.34-jdk21-noble",
 					"ppc64le/groovy:4.0-jdk21-noble",
 					"ppc64le/groovy:4-jdk21-noble",
-					"ppc64le/groovy:4.0.33-jdk",
+					"ppc64le/groovy:4.0.34-jdk",
 					"ppc64le/groovy:4.0-jdk",
 					"ppc64le/groovy:4-jdk",
-					"ppc64le/groovy:4.0.33",
+					"ppc64le/groovy:4.0.34",
 					"ppc64le/groovy:4.0",
 					"ppc64le/groovy:4",
-					"ppc64le/groovy:4.0.33-jdk-noble",
+					"ppc64le/groovy:4.0.34-jdk-noble",
 					"ppc64le/groovy:4.0-jdk-noble",
 					"ppc64le/groovy:4-jdk-noble",
-					"ppc64le/groovy:4.0.33-noble",
+					"ppc64le/groovy:4.0.34-noble",
 					"ppc64le/groovy:4.0-noble",
 					"ppc64le/groovy:4-noble"
 				],
@@ -137299,42 +138214,42 @@
 			},
 			"riscv64": {
 				"tags": [
-					"groovy:4.0.33-jdk21",
+					"groovy:4.0.34-jdk21",
 					"groovy:4.0-jdk21",
 					"groovy:4-jdk21",
-					"groovy:4.0.33-jdk21-noble",
+					"groovy:4.0.34-jdk21-noble",
 					"groovy:4.0-jdk21-noble",
 					"groovy:4-jdk21-noble",
-					"groovy:4.0.33-jdk",
+					"groovy:4.0.34-jdk",
 					"groovy:4.0-jdk",
 					"groovy:4-jdk",
-					"groovy:4.0.33",
+					"groovy:4.0.34",
 					"groovy:4.0",
 					"groovy:4",
-					"groovy:4.0.33-jdk-noble",
+					"groovy:4.0.34-jdk-noble",
 					"groovy:4.0-jdk-noble",
 					"groovy:4-jdk-noble",
-					"groovy:4.0.33-noble",
+					"groovy:4.0.34-noble",
 					"groovy:4.0-noble",
 					"groovy:4-noble"
 				],
 				"archTags": [
-					"riscv64/groovy:4.0.33-jdk21",
+					"riscv64/groovy:4.0.34-jdk21",
 					"riscv64/groovy:4.0-jdk21",
 					"riscv64/groovy:4-jdk21",
-					"riscv64/groovy:4.0.33-jdk21-noble",
+					"riscv64/groovy:4.0.34-jdk21-noble",
 					"riscv64/groovy:4.0-jdk21-noble",
 					"riscv64/groovy:4-jdk21-noble",
-					"riscv64/groovy:4.0.33-jdk",
+					"riscv64/groovy:4.0.34-jdk",
 					"riscv64/groovy:4.0-jdk",
 					"riscv64/groovy:4-jdk",
-					"riscv64/groovy:4.0.33",
+					"riscv64/groovy:4.0.34",
 					"riscv64/groovy:4.0",
 					"riscv64/groovy:4",
-					"riscv64/groovy:4.0.33-jdk-noble",
+					"riscv64/groovy:4.0.34-jdk-noble",
 					"riscv64/groovy:4.0-jdk-noble",
 					"riscv64/groovy:4-jdk-noble",
-					"riscv64/groovy:4.0.33-noble",
+					"riscv64/groovy:4.0.34-noble",
 					"riscv64/groovy:4.0-noble",
 					"riscv64/groovy:4-noble"
 				],
@@ -137356,42 +138271,42 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:4.0.33-jdk21",
+					"groovy:4.0.34-jdk21",
 					"groovy:4.0-jdk21",
 					"groovy:4-jdk21",
-					"groovy:4.0.33-jdk21-noble",
+					"groovy:4.0.34-jdk21-noble",
 					"groovy:4.0-jdk21-noble",
 					"groovy:4-jdk21-noble",
-					"groovy:4.0.33-jdk",
+					"groovy:4.0.34-jdk",
 					"groovy:4.0-jdk",
 					"groovy:4-jdk",
-					"groovy:4.0.33",
+					"groovy:4.0.34",
 					"groovy:4.0",
 					"groovy:4",
-					"groovy:4.0.33-jdk-noble",
+					"groovy:4.0.34-jdk-noble",
 					"groovy:4.0-jdk-noble",
 					"groovy:4-jdk-noble",
-					"groovy:4.0.33-noble",
+					"groovy:4.0.34-noble",
 					"groovy:4.0-noble",
 					"groovy:4-noble"
 				],
 				"archTags": [
-					"s390x/groovy:4.0.33-jdk21",
+					"s390x/groovy:4.0.34-jdk21",
 					"s390x/groovy:4.0-jdk21",
 					"s390x/groovy:4-jdk21",
-					"s390x/groovy:4.0.33-jdk21-noble",
+					"s390x/groovy:4.0.34-jdk21-noble",
 					"s390x/groovy:4.0-jdk21-noble",
 					"s390x/groovy:4-jdk21-noble",
-					"s390x/groovy:4.0.33-jdk",
+					"s390x/groovy:4.0.34-jdk",
 					"s390x/groovy:4.0-jdk",
 					"s390x/groovy:4-jdk",
-					"s390x/groovy:4.0.33",
+					"s390x/groovy:4.0.34",
 					"s390x/groovy:4.0",
 					"s390x/groovy:4",
-					"s390x/groovy:4.0.33-jdk-noble",
+					"s390x/groovy:4.0.34-jdk-noble",
 					"s390x/groovy:4.0-jdk-noble",
 					"s390x/groovy:4-jdk-noble",
-					"s390x/groovy:4.0.33-noble",
+					"s390x/groovy:4.0.34-noble",
 					"s390x/groovy:4.0-noble",
 					"s390x/groovy:4-noble"
 				],
@@ -137413,41 +138328,41 @@
 			}
 		}
 	},
-	"ece7044544ef2a2b9a9ec7367236ad86298db61519ec217952a1eeec4cabe5cf": {
-		"sourceId": "ece7044544ef2a2b9a9ec7367236ad86298db61519ec217952a1eeec4cabe5cf",
-		"reproducibleGitChecksum": "f3a45f7c2fd783af5691d4b61769d7f3a77c375f36b5422da207bf51d49e45f2",
+	"0a34fb047d37623ed17b010fc2bfd28f2f80fe368fcdd309c983fbdcaf29e4ee": {
+		"sourceId": "0a34fb047d37623ed17b010fc2bfd28f2f80fe368fcdd309c983fbdcaf29e4ee",
+		"reproducibleGitChecksum": "ddfcb6a49018b024db8eacbd1eb691619ffe0fde5f598d44cd7fbcca706ab81f",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk21-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk21-alpine",
+					"groovy:4.0.34-jdk21-alpine",
 					"groovy:4.0-jdk21-alpine",
 					"groovy:4-jdk21-alpine",
-					"groovy:4.0.33-jdk-alpine",
+					"groovy:4.0.34-jdk-alpine",
 					"groovy:4.0-jdk-alpine",
 					"groovy:4-jdk-alpine",
-					"groovy:4.0.33-alpine",
+					"groovy:4.0.34-alpine",
 					"groovy:4.0-alpine",
 					"groovy:4-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk21-alpine",
+					"amd64/groovy:4.0.34-jdk21-alpine",
 					"amd64/groovy:4.0-jdk21-alpine",
 					"amd64/groovy:4-jdk21-alpine",
-					"amd64/groovy:4.0.33-jdk-alpine",
+					"amd64/groovy:4.0.34-jdk-alpine",
 					"amd64/groovy:4.0-jdk-alpine",
 					"amd64/groovy:4-jdk-alpine",
-					"amd64/groovy:4.0.33-alpine",
+					"amd64/groovy:4.0.34-alpine",
 					"amd64/groovy:4.0-alpine",
 					"amd64/groovy:4-alpine"
 				],
@@ -137469,24 +138384,24 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:4.0.33-jdk21-alpine",
+					"groovy:4.0.34-jdk21-alpine",
 					"groovy:4.0-jdk21-alpine",
 					"groovy:4-jdk21-alpine",
-					"groovy:4.0.33-jdk-alpine",
+					"groovy:4.0.34-jdk-alpine",
 					"groovy:4.0-jdk-alpine",
 					"groovy:4-jdk-alpine",
-					"groovy:4.0.33-alpine",
+					"groovy:4.0.34-alpine",
 					"groovy:4.0-alpine",
 					"groovy:4-alpine"
 				],
 				"archTags": [
-					"arm64v8/groovy:4.0.33-jdk21-alpine",
+					"arm64v8/groovy:4.0.34-jdk21-alpine",
 					"arm64v8/groovy:4.0-jdk21-alpine",
 					"arm64v8/groovy:4-jdk21-alpine",
-					"arm64v8/groovy:4.0.33-jdk-alpine",
+					"arm64v8/groovy:4.0.34-jdk-alpine",
 					"arm64v8/groovy:4.0-jdk-alpine",
 					"arm64v8/groovy:4-jdk-alpine",
-					"arm64v8/groovy:4.0.33-alpine",
+					"arm64v8/groovy:4.0.34-alpine",
 					"arm64v8/groovy:4.0-alpine",
 					"arm64v8/groovy:4-alpine"
 				],
@@ -137509,35 +138424,35 @@
 			}
 		}
 	},
-	"b4a0625d2814e7265f3fd4a410ade095d151e86af997ff000f2432ae5abba4b3": {
-		"sourceId": "b4a0625d2814e7265f3fd4a410ade095d151e86af997ff000f2432ae5abba4b3",
-		"reproducibleGitChecksum": "a637b0f7d7bc11e9988c232f5b799cc016468ef39a047704978ab6cf840a9d3f",
+	"510676e8d2c44d010f28fa788402043a7466e6c09b077ba21fca4d8f05493aa0": {
+		"sourceId": "510676e8d2c44d010f28fa788402043a7466e6c09b077ba21fca4d8f05493aa0",
+		"reproducibleGitChecksum": "7ed705608f3ba9483e916acf29ca721f92ff86586a2f35611e0b8b6f5de4be61",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk17",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk17",
+					"groovy:4.0.34-jdk17",
 					"groovy:4.0-jdk17",
 					"groovy:4-jdk17",
-					"groovy:4.0.33-jdk17-noble",
+					"groovy:4.0.34-jdk17-noble",
 					"groovy:4.0-jdk17-noble",
 					"groovy:4-jdk17-noble"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk17",
+					"amd64/groovy:4.0.34-jdk17",
 					"amd64/groovy:4.0-jdk17",
 					"amd64/groovy:4-jdk17",
-					"amd64/groovy:4.0.33-jdk17-noble",
+					"amd64/groovy:4.0.34-jdk17-noble",
 					"amd64/groovy:4.0-jdk17-noble",
 					"amd64/groovy:4-jdk17-noble"
 				],
@@ -137559,18 +138474,18 @@
 			},
 			"arm32v7": {
 				"tags": [
-					"groovy:4.0.33-jdk17",
+					"groovy:4.0.34-jdk17",
 					"groovy:4.0-jdk17",
 					"groovy:4-jdk17",
-					"groovy:4.0.33-jdk17-noble",
+					"groovy:4.0.34-jdk17-noble",
 					"groovy:4.0-jdk17-noble",
 					"groovy:4-jdk17-noble"
 				],
 				"archTags": [
-					"arm32v7/groovy:4.0.33-jdk17",
+					"arm32v7/groovy:4.0.34-jdk17",
 					"arm32v7/groovy:4.0-jdk17",
 					"arm32v7/groovy:4-jdk17",
-					"arm32v7/groovy:4.0.33-jdk17-noble",
+					"arm32v7/groovy:4.0.34-jdk17-noble",
 					"arm32v7/groovy:4.0-jdk17-noble",
 					"arm32v7/groovy:4-jdk17-noble"
 				],
@@ -137593,18 +138508,18 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:4.0.33-jdk17",
+					"groovy:4.0.34-jdk17",
 					"groovy:4.0-jdk17",
 					"groovy:4-jdk17",
-					"groovy:4.0.33-jdk17-noble",
+					"groovy:4.0.34-jdk17-noble",
 					"groovy:4.0-jdk17-noble",
 					"groovy:4-jdk17-noble"
 				],
 				"archTags": [
-					"arm64v8/groovy:4.0.33-jdk17",
+					"arm64v8/groovy:4.0.34-jdk17",
 					"arm64v8/groovy:4.0-jdk17",
 					"arm64v8/groovy:4-jdk17",
-					"arm64v8/groovy:4.0.33-jdk17-noble",
+					"arm64v8/groovy:4.0.34-jdk17-noble",
 					"arm64v8/groovy:4.0-jdk17-noble",
 					"arm64v8/groovy:4-jdk17-noble"
 				],
@@ -137627,18 +138542,18 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:4.0.33-jdk17",
+					"groovy:4.0.34-jdk17",
 					"groovy:4.0-jdk17",
 					"groovy:4-jdk17",
-					"groovy:4.0.33-jdk17-noble",
+					"groovy:4.0.34-jdk17-noble",
 					"groovy:4.0-jdk17-noble",
 					"groovy:4-jdk17-noble"
 				],
 				"archTags": [
-					"ppc64le/groovy:4.0.33-jdk17",
+					"ppc64le/groovy:4.0.34-jdk17",
 					"ppc64le/groovy:4.0-jdk17",
 					"ppc64le/groovy:4-jdk17",
-					"ppc64le/groovy:4.0.33-jdk17-noble",
+					"ppc64le/groovy:4.0.34-jdk17-noble",
 					"ppc64le/groovy:4.0-jdk17-noble",
 					"ppc64le/groovy:4-jdk17-noble"
 				],
@@ -137660,18 +138575,18 @@
 			},
 			"riscv64": {
 				"tags": [
-					"groovy:4.0.33-jdk17",
+					"groovy:4.0.34-jdk17",
 					"groovy:4.0-jdk17",
 					"groovy:4-jdk17",
-					"groovy:4.0.33-jdk17-noble",
+					"groovy:4.0.34-jdk17-noble",
 					"groovy:4.0-jdk17-noble",
 					"groovy:4-jdk17-noble"
 				],
 				"archTags": [
-					"riscv64/groovy:4.0.33-jdk17",
+					"riscv64/groovy:4.0.34-jdk17",
 					"riscv64/groovy:4.0-jdk17",
 					"riscv64/groovy:4-jdk17",
-					"riscv64/groovy:4.0.33-jdk17-noble",
+					"riscv64/groovy:4.0.34-jdk17-noble",
 					"riscv64/groovy:4.0-jdk17-noble",
 					"riscv64/groovy:4-jdk17-noble"
 				],
@@ -137693,18 +138608,18 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:4.0.33-jdk17",
+					"groovy:4.0.34-jdk17",
 					"groovy:4.0-jdk17",
 					"groovy:4-jdk17",
-					"groovy:4.0.33-jdk17-noble",
+					"groovy:4.0.34-jdk17-noble",
 					"groovy:4.0-jdk17-noble",
 					"groovy:4-jdk17-noble"
 				],
 				"archTags": [
-					"s390x/groovy:4.0.33-jdk17",
+					"s390x/groovy:4.0.34-jdk17",
 					"s390x/groovy:4.0-jdk17",
 					"s390x/groovy:4-jdk17",
-					"s390x/groovy:4.0.33-jdk17-noble",
+					"s390x/groovy:4.0.34-jdk17-noble",
 					"s390x/groovy:4.0-jdk17-noble",
 					"s390x/groovy:4-jdk17-noble"
 				],
@@ -137726,29 +138641,29 @@
 			}
 		}
 	},
-	"cd010d390921746e048e95f8b74c3b4c1ea07d409a5084b05a478d67d520112c": {
-		"sourceId": "cd010d390921746e048e95f8b74c3b4c1ea07d409a5084b05a478d67d520112c",
-		"reproducibleGitChecksum": "6ee1325e8df9e1a95f4395a37d6956ed9cd2949a2f565079da04d614256a543d",
+	"f1d98218f133d52d96414f9a7790896f25b6eec3e963ac5477c61c150617ea10": {
+		"sourceId": "f1d98218f133d52d96414f9a7790896f25b6eec3e963ac5477c61c150617ea10",
+		"reproducibleGitChecksum": "b67ecbacf748387a721222f4f8b18cc6654ba0959a715a40a2e44e578d8e593c",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk17-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk17-alpine",
+					"groovy:4.0.34-jdk17-alpine",
 					"groovy:4.0-jdk17-alpine",
 					"groovy:4-jdk17-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk17-alpine",
+					"amd64/groovy:4.0.34-jdk17-alpine",
 					"amd64/groovy:4.0-jdk17-alpine",
 					"amd64/groovy:4-jdk17-alpine"
 				],
@@ -137770,47 +138685,47 @@
 			}
 		}
 	},
-	"180ed69f9cd62de16a4ecf8c979a2fe45eaec1f65b56d3840d74a0b243293964": {
-		"sourceId": "180ed69f9cd62de16a4ecf8c979a2fe45eaec1f65b56d3840d74a0b243293964",
-		"reproducibleGitChecksum": "a1a7408c2031bae11cdcae72788eda2ea5c001b35bdadeb7fa3ed04f5dfb5ff9",
+	"968ef2db28052bd8b287c3d3614797c25e1db78144a353b801b30238b73de871": {
+		"sourceId": "968ef2db28052bd8b287c3d3614797c25e1db78144a353b801b30238b73de871",
+		"reproducibleGitChecksum": "cafebbef0808265e23270fabee7b1a37972a3361dde787f9a93ba11c853633a3",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk11",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk11",
+					"groovy:4.0.34-jdk11",
 					"groovy:4.0-jdk11",
 					"groovy:4-jdk11",
-					"groovy:4.0.33-jdk11-jammy",
+					"groovy:4.0.34-jdk11-jammy",
 					"groovy:4.0-jdk11-jammy",
 					"groovy:4-jdk11-jammy",
-					"groovy:4.0.33-jdk-jammy",
+					"groovy:4.0.34-jdk-jammy",
 					"groovy:4.0-jdk-jammy",
 					"groovy:4-jdk-jammy",
-					"groovy:4.0.33-jammy",
+					"groovy:4.0.34-jammy",
 					"groovy:4.0-jammy",
 					"groovy:4-jammy"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk11",
+					"amd64/groovy:4.0.34-jdk11",
 					"amd64/groovy:4.0-jdk11",
 					"amd64/groovy:4-jdk11",
-					"amd64/groovy:4.0.33-jdk11-jammy",
+					"amd64/groovy:4.0.34-jdk11-jammy",
 					"amd64/groovy:4.0-jdk11-jammy",
 					"amd64/groovy:4-jdk11-jammy",
-					"amd64/groovy:4.0.33-jdk-jammy",
+					"amd64/groovy:4.0.34-jdk-jammy",
 					"amd64/groovy:4.0-jdk-jammy",
 					"amd64/groovy:4-jdk-jammy",
-					"amd64/groovy:4.0.33-jammy",
+					"amd64/groovy:4.0.34-jammy",
 					"amd64/groovy:4.0-jammy",
 					"amd64/groovy:4-jammy"
 				],
@@ -137832,30 +138747,30 @@
 			},
 			"arm32v7": {
 				"tags": [
-					"groovy:4.0.33-jdk11",
+					"groovy:4.0.34-jdk11",
 					"groovy:4.0-jdk11",
 					"groovy:4-jdk11",
-					"groovy:4.0.33-jdk11-jammy",
+					"groovy:4.0.34-jdk11-jammy",
 					"groovy:4.0-jdk11-jammy",
 					"groovy:4-jdk11-jammy",
-					"groovy:4.0.33-jdk-jammy",
+					"groovy:4.0.34-jdk-jammy",
 					"groovy:4.0-jdk-jammy",
 					"groovy:4-jdk-jammy",
-					"groovy:4.0.33-jammy",
+					"groovy:4.0.34-jammy",
 					"groovy:4.0-jammy",
 					"groovy:4-jammy"
 				],
 				"archTags": [
-					"arm32v7/groovy:4.0.33-jdk11",
+					"arm32v7/groovy:4.0.34-jdk11",
 					"arm32v7/groovy:4.0-jdk11",
 					"arm32v7/groovy:4-jdk11",
-					"arm32v7/groovy:4.0.33-jdk11-jammy",
+					"arm32v7/groovy:4.0.34-jdk11-jammy",
 					"arm32v7/groovy:4.0-jdk11-jammy",
 					"arm32v7/groovy:4-jdk11-jammy",
-					"arm32v7/groovy:4.0.33-jdk-jammy",
+					"arm32v7/groovy:4.0.34-jdk-jammy",
 					"arm32v7/groovy:4.0-jdk-jammy",
 					"arm32v7/groovy:4-jdk-jammy",
-					"arm32v7/groovy:4.0.33-jammy",
+					"arm32v7/groovy:4.0.34-jammy",
 					"arm32v7/groovy:4.0-jammy",
 					"arm32v7/groovy:4-jammy"
 				],
@@ -137878,30 +138793,30 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:4.0.33-jdk11",
+					"groovy:4.0.34-jdk11",
 					"groovy:4.0-jdk11",
 					"groovy:4-jdk11",
-					"groovy:4.0.33-jdk11-jammy",
+					"groovy:4.0.34-jdk11-jammy",
 					"groovy:4.0-jdk11-jammy",
 					"groovy:4-jdk11-jammy",
-					"groovy:4.0.33-jdk-jammy",
+					"groovy:4.0.34-jdk-jammy",
 					"groovy:4.0-jdk-jammy",
 					"groovy:4-jdk-jammy",
-					"groovy:4.0.33-jammy",
+					"groovy:4.0.34-jammy",
 					"groovy:4.0-jammy",
 					"groovy:4-jammy"
 				],
 				"archTags": [
-					"arm64v8/groovy:4.0.33-jdk11",
+					"arm64v8/groovy:4.0.34-jdk11",
 					"arm64v8/groovy:4.0-jdk11",
 					"arm64v8/groovy:4-jdk11",
-					"arm64v8/groovy:4.0.33-jdk11-jammy",
+					"arm64v8/groovy:4.0.34-jdk11-jammy",
 					"arm64v8/groovy:4.0-jdk11-jammy",
 					"arm64v8/groovy:4-jdk11-jammy",
-					"arm64v8/groovy:4.0.33-jdk-jammy",
+					"arm64v8/groovy:4.0.34-jdk-jammy",
 					"arm64v8/groovy:4.0-jdk-jammy",
 					"arm64v8/groovy:4-jdk-jammy",
-					"arm64v8/groovy:4.0.33-jammy",
+					"arm64v8/groovy:4.0.34-jammy",
 					"arm64v8/groovy:4.0-jammy",
 					"arm64v8/groovy:4-jammy"
 				],
@@ -137924,30 +138839,30 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:4.0.33-jdk11",
+					"groovy:4.0.34-jdk11",
 					"groovy:4.0-jdk11",
 					"groovy:4-jdk11",
-					"groovy:4.0.33-jdk11-jammy",
+					"groovy:4.0.34-jdk11-jammy",
 					"groovy:4.0-jdk11-jammy",
 					"groovy:4-jdk11-jammy",
-					"groovy:4.0.33-jdk-jammy",
+					"groovy:4.0.34-jdk-jammy",
 					"groovy:4.0-jdk-jammy",
 					"groovy:4-jdk-jammy",
-					"groovy:4.0.33-jammy",
+					"groovy:4.0.34-jammy",
 					"groovy:4.0-jammy",
 					"groovy:4-jammy"
 				],
 				"archTags": [
-					"ppc64le/groovy:4.0.33-jdk11",
+					"ppc64le/groovy:4.0.34-jdk11",
 					"ppc64le/groovy:4.0-jdk11",
 					"ppc64le/groovy:4-jdk11",
-					"ppc64le/groovy:4.0.33-jdk11-jammy",
+					"ppc64le/groovy:4.0.34-jdk11-jammy",
 					"ppc64le/groovy:4.0-jdk11-jammy",
 					"ppc64le/groovy:4-jdk11-jammy",
-					"ppc64le/groovy:4.0.33-jdk-jammy",
+					"ppc64le/groovy:4.0.34-jdk-jammy",
 					"ppc64le/groovy:4.0-jdk-jammy",
 					"ppc64le/groovy:4-jdk-jammy",
-					"ppc64le/groovy:4.0.33-jammy",
+					"ppc64le/groovy:4.0.34-jammy",
 					"ppc64le/groovy:4.0-jammy",
 					"ppc64le/groovy:4-jammy"
 				],
@@ -137969,30 +138884,30 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:4.0.33-jdk11",
+					"groovy:4.0.34-jdk11",
 					"groovy:4.0-jdk11",
 					"groovy:4-jdk11",
-					"groovy:4.0.33-jdk11-jammy",
+					"groovy:4.0.34-jdk11-jammy",
 					"groovy:4.0-jdk11-jammy",
 					"groovy:4-jdk11-jammy",
-					"groovy:4.0.33-jdk-jammy",
+					"groovy:4.0.34-jdk-jammy",
 					"groovy:4.0-jdk-jammy",
 					"groovy:4-jdk-jammy",
-					"groovy:4.0.33-jammy",
+					"groovy:4.0.34-jammy",
 					"groovy:4.0-jammy",
 					"groovy:4-jammy"
 				],
 				"archTags": [
-					"s390x/groovy:4.0.33-jdk11",
+					"s390x/groovy:4.0.34-jdk11",
 					"s390x/groovy:4.0-jdk11",
 					"s390x/groovy:4-jdk11",
-					"s390x/groovy:4.0.33-jdk11-jammy",
+					"s390x/groovy:4.0.34-jdk11-jammy",
 					"s390x/groovy:4.0-jdk11-jammy",
 					"s390x/groovy:4-jdk11-jammy",
-					"s390x/groovy:4.0.33-jdk-jammy",
+					"s390x/groovy:4.0.34-jdk-jammy",
 					"s390x/groovy:4.0-jdk-jammy",
 					"s390x/groovy:4-jdk-jammy",
-					"s390x/groovy:4.0.33-jammy",
+					"s390x/groovy:4.0.34-jammy",
 					"s390x/groovy:4.0-jammy",
 					"s390x/groovy:4-jammy"
 				],
@@ -138014,29 +138929,29 @@
 			}
 		}
 	},
-	"5329ee3bea436cb6c9ec2bb28a527b1dbecba0256ccd7cedea4df537f7f8d741": {
-		"sourceId": "5329ee3bea436cb6c9ec2bb28a527b1dbecba0256ccd7cedea4df537f7f8d741",
-		"reproducibleGitChecksum": "580ce6d6c6e02e06756683f6c66a75b5b89bef57f911c2375ba6a3d51fac959c",
+	"67a4d7413febda71040fc3953bac1e4a18b996a8c14fd7355db8507b1b51fcb3": {
+		"sourceId": "67a4d7413febda71040fc3953bac1e4a18b996a8c14fd7355db8507b1b51fcb3",
+		"reproducibleGitChecksum": "9c93f84909ca4c14d002016b79903c6a77ec7acd74e26f585c9b5c4374de0041",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk11-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk11-alpine",
+					"groovy:4.0.34-jdk11-alpine",
 					"groovy:4.0-jdk11-alpine",
 					"groovy:4-jdk11-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk11-alpine",
+					"amd64/groovy:4.0.34-jdk11-alpine",
 					"amd64/groovy:4.0-jdk11-alpine",
 					"amd64/groovy:4-jdk11-alpine"
 				],
@@ -138058,38 +138973,38 @@
 			}
 		}
 	},
-	"17146e5e139821ef2dd5d1ac5f0c16461b54b7e859e86d749bc03cc8d435eb8c": {
-		"sourceId": "17146e5e139821ef2dd5d1ac5f0c16461b54b7e859e86d749bc03cc8d435eb8c",
-		"reproducibleGitChecksum": "946debb26b920864480499ab80d032952827987c0f682114198604b51b468095",
+	"e43246a40e928062a6fe2f414fbb4e82ceedc60d1b9d80e03ae301c7d9fe2ae1": {
+		"sourceId": "e43246a40e928062a6fe2f414fbb4e82ceedc60d1b9d80e03ae301c7d9fe2ae1",
+		"reproducibleGitChecksum": "1be4df155a55b846678e232a5dd01d733eb63052e79b8c9d38171743faef22fd",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk8",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk8",
+					"groovy:4.0.34-jdk8",
 					"groovy:4.0-jdk8",
 					"groovy:4-jdk8",
 					"groovy:jdk8",
-					"groovy:4.0.33-jdk8-jammy",
+					"groovy:4.0.34-jdk8-jammy",
 					"groovy:4.0-jdk8-jammy",
 					"groovy:4-jdk8-jammy",
 					"groovy:jdk8-jammy"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk8",
+					"amd64/groovy:4.0.34-jdk8",
 					"amd64/groovy:4.0-jdk8",
 					"amd64/groovy:4-jdk8",
 					"amd64/groovy:jdk8",
-					"amd64/groovy:4.0.33-jdk8-jammy",
+					"amd64/groovy:4.0.34-jdk8-jammy",
 					"amd64/groovy:4.0-jdk8-jammy",
 					"amd64/groovy:4-jdk8-jammy",
 					"amd64/groovy:jdk8-jammy"
@@ -138110,23 +139025,61 @@
 					}
 				}
 			},
-			"arm64v8": {
+			"arm32v7": {
 				"tags": [
-					"groovy:4.0.33-jdk8",
+					"groovy:4.0.34-jdk8",
 					"groovy:4.0-jdk8",
 					"groovy:4-jdk8",
 					"groovy:jdk8",
-					"groovy:4.0.33-jdk8-jammy",
+					"groovy:4.0.34-jdk8-jammy",
 					"groovy:4.0-jdk8-jammy",
 					"groovy:4-jdk8-jammy",
 					"groovy:jdk8-jammy"
 				],
 				"archTags": [
-					"arm64v8/groovy:4.0.33-jdk8",
+					"arm32v7/groovy:4.0.34-jdk8",
+					"arm32v7/groovy:4.0-jdk8",
+					"arm32v7/groovy:4-jdk8",
+					"arm32v7/groovy:jdk8",
+					"arm32v7/groovy:4.0.34-jdk8-jammy",
+					"arm32v7/groovy:4.0-jdk8-jammy",
+					"arm32v7/groovy:4-jdk8-jammy",
+					"arm32v7/groovy:jdk8-jammy"
+				],
+				"froms": [
+					"eclipse-temurin:8-jdk-jammy"
+				],
+				"lastStageFrom": "eclipse-temurin:8-jdk-jammy",
+				"platformString": "linux/arm/v7",
+				"platform": {
+					"architecture": "arm",
+					"os": "linux",
+					"variant": "v7"
+				},
+				"parents": {
+					"eclipse-temurin:8-jdk-jammy": {
+						"sourceId": "db954101fb5d02e4adddde192b2f2015576b55da4c864f260e9b557d73d59fc1",
+						"pin": null
+					}
+				}
+			},
+			"arm64v8": {
+				"tags": [
+					"groovy:4.0.34-jdk8",
+					"groovy:4.0-jdk8",
+					"groovy:4-jdk8",
+					"groovy:jdk8",
+					"groovy:4.0.34-jdk8-jammy",
+					"groovy:4.0-jdk8-jammy",
+					"groovy:4-jdk8-jammy",
+					"groovy:jdk8-jammy"
+				],
+				"archTags": [
+					"arm64v8/groovy:4.0.34-jdk8",
 					"arm64v8/groovy:4.0-jdk8",
 					"arm64v8/groovy:4-jdk8",
 					"arm64v8/groovy:jdk8",
-					"arm64v8/groovy:4.0.33-jdk8-jammy",
+					"arm64v8/groovy:4.0.34-jdk8-jammy",
 					"arm64v8/groovy:4.0-jdk8-jammy",
 					"arm64v8/groovy:4-jdk8-jammy",
 					"arm64v8/groovy:jdk8-jammy"
@@ -138150,21 +139103,21 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:4.0.33-jdk8",
+					"groovy:4.0.34-jdk8",
 					"groovy:4.0-jdk8",
 					"groovy:4-jdk8",
 					"groovy:jdk8",
-					"groovy:4.0.33-jdk8-jammy",
+					"groovy:4.0.34-jdk8-jammy",
 					"groovy:4.0-jdk8-jammy",
 					"groovy:4-jdk8-jammy",
 					"groovy:jdk8-jammy"
 				],
 				"archTags": [
-					"ppc64le/groovy:4.0.33-jdk8",
+					"ppc64le/groovy:4.0.34-jdk8",
 					"ppc64le/groovy:4.0-jdk8",
 					"ppc64le/groovy:4-jdk8",
 					"ppc64le/groovy:jdk8",
-					"ppc64le/groovy:4.0.33-jdk8-jammy",
+					"ppc64le/groovy:4.0.34-jdk8-jammy",
 					"ppc64le/groovy:4.0-jdk8-jammy",
 					"ppc64le/groovy:4-jdk8-jammy",
 					"ppc64le/groovy:jdk8-jammy"
@@ -138187,30 +139140,30 @@
 			}
 		}
 	},
-	"505dec16ac5f73bdeb3ef40bb11860b59e9623552e856c3f36fdf1a4a3391b82": {
-		"sourceId": "505dec16ac5f73bdeb3ef40bb11860b59e9623552e856c3f36fdf1a4a3391b82",
-		"reproducibleGitChecksum": "5810e6c857513ae225354893cf10065970f4ff2d782407f0a2b9e875c63731ba",
+	"fd94c4dfddf0cdf6b3150b0b4af079532101ccef4bc44ad0fdb5dedd648978e2": {
+		"sourceId": "fd94c4dfddf0cdf6b3150b0b4af079532101ccef4bc44ad0fdb5dedd648978e2",
+		"reproducibleGitChecksum": "5b3c67ad796339b1b9f9585baf8f2a6573f4a43b2b3ecd59357a507fd8b641cd",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk8-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk8-alpine",
+					"groovy:4.0.34-jdk8-alpine",
 					"groovy:4.0-jdk8-alpine",
 					"groovy:4-jdk8-alpine",
 					"groovy:jdk8-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk8-alpine",
+					"amd64/groovy:4.0.34-jdk8-alpine",
 					"amd64/groovy:4.0-jdk8-alpine",
 					"amd64/groovy:4-jdk8-alpine",
 					"amd64/groovy:jdk8-alpine"
@@ -138233,13 +139186,13 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:4.0.33-jdk8-alpine",
+					"groovy:4.0.34-jdk8-alpine",
 					"groovy:4.0-jdk8-alpine",
 					"groovy:4-jdk8-alpine",
 					"groovy:jdk8-alpine"
 				],
 				"archTags": [
-					"arm64v8/groovy:4.0.33-jdk8-alpine",
+					"arm64v8/groovy:4.0.34-jdk8-alpine",
 					"arm64v8/groovy:4.0-jdk8-alpine",
 					"arm64v8/groovy:4-jdk8-alpine",
 					"arm64v8/groovy:jdk8-alpine"
@@ -138263,35 +139216,35 @@
 			}
 		}
 	},
-	"f3ff5b7810679d5a0b4cf42eebeb0afb6bd0563d8c4fa2fb9e0e539114efa45b": {
-		"sourceId": "f3ff5b7810679d5a0b4cf42eebeb0afb6bd0563d8c4fa2fb9e0e539114efa45b",
-		"reproducibleGitChecksum": "989ab78e105932f78f2c6ec2bbd0defe8fb85f2786b358c9ddf9b681c97ec753",
+	"1121a241ffe6a95ca37dedeb0ec7c8518cf4092762bf69a6f162358277ccd874": {
+		"sourceId": "1121a241ffe6a95ca37dedeb0ec7c8518cf4092762bf69a6f162358277ccd874",
+		"reproducibleGitChecksum": "6867eedc0f9476de72748917215062e38aca2c415e685bf587b1e439b0837742",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk25",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk25",
+					"groovy:4.0.34-jdk25",
 					"groovy:4.0-jdk25",
 					"groovy:4-jdk25",
-					"groovy:4.0.33-jdk25-noble",
+					"groovy:4.0.34-jdk25-noble",
 					"groovy:4.0-jdk25-noble",
 					"groovy:4-jdk25-noble"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk25",
+					"amd64/groovy:4.0.34-jdk25",
 					"amd64/groovy:4.0-jdk25",
 					"amd64/groovy:4-jdk25",
-					"amd64/groovy:4.0.33-jdk25-noble",
+					"amd64/groovy:4.0.34-jdk25-noble",
 					"amd64/groovy:4.0-jdk25-noble",
 					"amd64/groovy:4-jdk25-noble"
 				],
@@ -138313,18 +139266,18 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:4.0.33-jdk25",
+					"groovy:4.0.34-jdk25",
 					"groovy:4.0-jdk25",
 					"groovy:4-jdk25",
-					"groovy:4.0.33-jdk25-noble",
+					"groovy:4.0.34-jdk25-noble",
 					"groovy:4.0-jdk25-noble",
 					"groovy:4-jdk25-noble"
 				],
 				"archTags": [
-					"arm64v8/groovy:4.0.33-jdk25",
+					"arm64v8/groovy:4.0.34-jdk25",
 					"arm64v8/groovy:4.0-jdk25",
 					"arm64v8/groovy:4-jdk25",
-					"arm64v8/groovy:4.0.33-jdk25-noble",
+					"arm64v8/groovy:4.0.34-jdk25-noble",
 					"arm64v8/groovy:4.0-jdk25-noble",
 					"arm64v8/groovy:4-jdk25-noble"
 				],
@@ -138347,18 +139300,18 @@
 			},
 			"ppc64le": {
 				"tags": [
-					"groovy:4.0.33-jdk25",
+					"groovy:4.0.34-jdk25",
 					"groovy:4.0-jdk25",
 					"groovy:4-jdk25",
-					"groovy:4.0.33-jdk25-noble",
+					"groovy:4.0.34-jdk25-noble",
 					"groovy:4.0-jdk25-noble",
 					"groovy:4-jdk25-noble"
 				],
 				"archTags": [
-					"ppc64le/groovy:4.0.33-jdk25",
+					"ppc64le/groovy:4.0.34-jdk25",
 					"ppc64le/groovy:4.0-jdk25",
 					"ppc64le/groovy:4-jdk25",
-					"ppc64le/groovy:4.0.33-jdk25-noble",
+					"ppc64le/groovy:4.0.34-jdk25-noble",
 					"ppc64le/groovy:4.0-jdk25-noble",
 					"ppc64le/groovy:4-jdk25-noble"
 				],
@@ -138380,18 +139333,18 @@
 			},
 			"riscv64": {
 				"tags": [
-					"groovy:4.0.33-jdk25",
+					"groovy:4.0.34-jdk25",
 					"groovy:4.0-jdk25",
 					"groovy:4-jdk25",
-					"groovy:4.0.33-jdk25-noble",
+					"groovy:4.0.34-jdk25-noble",
 					"groovy:4.0-jdk25-noble",
 					"groovy:4-jdk25-noble"
 				],
 				"archTags": [
-					"riscv64/groovy:4.0.33-jdk25",
+					"riscv64/groovy:4.0.34-jdk25",
 					"riscv64/groovy:4.0-jdk25",
 					"riscv64/groovy:4-jdk25",
-					"riscv64/groovy:4.0.33-jdk25-noble",
+					"riscv64/groovy:4.0.34-jdk25-noble",
 					"riscv64/groovy:4.0-jdk25-noble",
 					"riscv64/groovy:4-jdk25-noble"
 				],
@@ -138413,18 +139366,18 @@
 			},
 			"s390x": {
 				"tags": [
-					"groovy:4.0.33-jdk25",
+					"groovy:4.0.34-jdk25",
 					"groovy:4.0-jdk25",
 					"groovy:4-jdk25",
-					"groovy:4.0.33-jdk25-noble",
+					"groovy:4.0.34-jdk25-noble",
 					"groovy:4.0-jdk25-noble",
 					"groovy:4-jdk25-noble"
 				],
 				"archTags": [
-					"s390x/groovy:4.0.33-jdk25",
+					"s390x/groovy:4.0.34-jdk25",
 					"s390x/groovy:4.0-jdk25",
 					"s390x/groovy:4-jdk25",
-					"s390x/groovy:4.0.33-jdk25-noble",
+					"s390x/groovy:4.0.34-jdk25-noble",
 					"s390x/groovy:4.0-jdk25-noble",
 					"s390x/groovy:4-jdk25-noble"
 				],
@@ -138446,29 +139399,29 @@
 			}
 		}
 	},
-	"a17445310f49a4fd0e66b5c6f6b1eb567c987bff417fbea3caaa5fcb41761a5f": {
-		"sourceId": "a17445310f49a4fd0e66b5c6f6b1eb567c987bff417fbea3caaa5fcb41761a5f",
-		"reproducibleGitChecksum": "696e75841b2296ac51924182784b1f81c315da62f53b8f3c6d35557876eeb70e",
+	"a6c9110e5d8f6d2c2ddc14e80302f040d30f4d80b98df9bc7bdf0ac98ab2ca35": {
+		"sourceId": "a6c9110e5d8f6d2c2ddc14e80302f040d30f4d80b98df9bc7bdf0ac98ab2ca35",
+		"reproducibleGitChecksum": "3329fca8724f89302f63c341fdd7d67b78e13c0fa19e68f9c9f8d66303d63cdc",
 		"entries": [
 			{
 				"GitRepo": "https://github.com/groovy/docker-groovy.git",
 				"GitFetch": "refs/heads/master",
-				"GitCommit": "65664ae079b398fe7f9a30781593540d76c9dedd",
+				"GitCommit": "aa6f19b98984bc1daeb25e55339f589ef3ad8051",
 				"Directory": "groovy-4/jdk25-alpine",
 				"File": "Dockerfile",
 				"Builder": "",
-				"SOURCE_DATE_EPOCH": 1790180263
+				"SOURCE_DATE_EPOCH": 1798742453
 			}
 		],
 		"arches": {
 			"amd64": {
 				"tags": [
-					"groovy:4.0.33-jdk25-alpine",
+					"groovy:4.0.34-jdk25-alpine",
 					"groovy:4.0-jdk25-alpine",
 					"groovy:4-jdk25-alpine"
 				],
 				"archTags": [
-					"amd64/groovy:4.0.33-jdk25-alpine",
+					"amd64/groovy:4.0.34-jdk25-alpine",
 					"amd64/groovy:4.0-jdk25-alpine",
 					"amd64/groovy:4-jdk25-alpine"
 				],
@@ -138490,12 +139443,12 @@
 			},
 			"arm64v8": {
 				"tags": [
-					"groovy:4.0.33-jdk25-alpine",
+					"groovy:4.0.34-jdk25-alpine",
 					"groovy:4.0-jdk25-alpine",
 					"groovy:4-jdk25-alpine"
 				],
 				"archTags": [
-					"arm64v8/groovy:4.0.33-jdk25-alpine",
+					"arm64v8/groovy:4.0.34-jdk25-alpine",
 					"arm64v8/groovy:4.0-jdk25-alpine",
 					"arm64v8/groovy:4-jdk25-alpine"
 				],
@@ -139506,6 +140459,40 @@
 				"platform": {
 					"architecture": "amd64",
 					"os": "linux"
+				},
+				"parents": {
+					"eclipse-temurin:8-jdk-jammy": {
+						"sourceId": "db954101fb5d02e4adddde192b2f2015576b55da4c864f260e9b557d73d59fc1",
+						"pin": null
+					}
+				}
+			},
+			"arm32v7": {
+				"tags": [
+					"groovy:3.0.25-jdk8",
+					"groovy:3.0-jdk8",
+					"groovy:3-jdk8",
+					"groovy:3.0.25-jdk8-jammy",
+					"groovy:3.0-jdk8-jammy",
+					"groovy:3-jdk8-jammy"
+				],
+				"archTags": [
+					"arm32v7/groovy:3.0.25-jdk8",
+					"arm32v7/groovy:3.0-jdk8",
+					"arm32v7/groovy:3-jdk8",
+					"arm32v7/groovy:3.0.25-jdk8-jammy",
+					"arm32v7/groovy:3.0-jdk8-jammy",
+					"arm32v7/groovy:3-jdk8-jammy"
+				],
+				"froms": [
+					"eclipse-temurin:8-jdk-jammy"
+				],
+				"lastStageFrom": "eclipse-temurin:8-jdk-jammy",
+				"platformString": "linux/arm/v7",
+				"platform": {
+					"architecture": "arm",
+					"os": "linux",
+					"variant": "v7"
 				},
 				"parents": {
 					"eclipse-temurin:8-jdk-jammy": {
